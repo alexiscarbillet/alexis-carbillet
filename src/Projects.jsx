@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Navbar from './components/Navbar';
 import SEO from './components/SEO';
 import { useTranslation } from 'react-i18next';
@@ -8,52 +9,22 @@ export default function Projects() {
 
   const projects = [
     {
-      key: 'android',
-      title: t('projects.androidApps'),
-      description: t('overviews.projects.android'),
-      url: '/projects/android'
+      key: 'homelab',
+      title: t('homelab.header'),
+      description: t('homelab.summary'),
+      url: '/projects/homelab'
     },
     {
-      key: 'docker',
-      title: t('projects.dockerContainers'),
-      description: t('overviews.projects.docker'),
-      url: '/projects/docker'
+      key: 'ai',
+      title: t('aiProjects.header'),
+      description: t('aiProjects.description'),
+      url: '/projects/ai'
     },
     {
-      key: 'firefox',
-      title: t('projects.firefoxPlugins'),
-      description: t('overviews.projects.firefox'),
-      url: '/projects/firefox'
-    },
-    {
-      key: 'helm',
-      title: t('projects.helmCharts'),
-      description: t('overviews.projects.helm'),
-      url: '/projects/helm'
-    },
-    {
-      key: 'scripts',
-      title: t('projects.scripts'),
-      description: t('overviews.projects.scripts'),
-      url: '/projects/scripts'
-    },
-    {
-      key: 'vscode',
-      title: t('projects.vscodeExtensions'),
-      description: t('overviews.projects.vscode'),
-      url: '/projects/vscode'
-    },
-    {
-      key: 'ai-newsletter',
-      title: t('projects.aiNewsletter.title'),
-      description: t('projects.aiNewsletter.description'),
-      url: '/projects/ai-newsletter'
-    },
-    {
-      key: 'invest-tools',
-      title: t('projects.investTools.title'),
-      description: t('overviews.projects.investTools'),
-      url: '/projects/invest-tools'
+      key: 'archive',
+      title: t('archive.header'),
+      description: t('archive.summary'),
+      url: '/projects/archive'
     }
   ];
 
@@ -72,13 +43,13 @@ export default function Projects() {
           <div className="columns is-multiline">
             {projects.map((project) => (
               <div className="column is-one-third" key={project.key}>
-                <div className="card">
-                  <div className="card-content">
+                <div className="card" style={{ height: '100%', display: 'flex', flexDirection: 'column' }}>
+                  <div className="card-content" style={{ display: 'flex', flexDirection: 'column', flexGrow: 1 }}>
                     <p className="title is-4">{project.title}</p>
                     <p className="subtitle is-6">{project.description}</p>
-                    <a className="button is-primary" href={project.url}>
-                      {t("buttons.website")}
-                    </a>
+                    <Link className="button is-primary" to={project.url} style={{ marginTop: 'auto', alignSelf: 'flex-start' }}>
+                      {t("buttons.details")}
+                    </Link>
                   </div>
                 </div>
               </div>

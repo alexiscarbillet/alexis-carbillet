@@ -7,8 +7,8 @@ export default function ProjectsVSCode() {
   const { t } = useTranslation();
 
   const vscodeExtensions = [
-    { title: "coding-time-tracker-by-alexiscarbillet", url: "https://marketplace.visualstudio.com/items?itemName=AlexisCarbillet.coding-time-tracker-by-alexiscarbillet", url2: "https://github.com/alexiscarbillet/vscode_extension/tree/main/coding-time-tracker", descriptionKey: "projects.desc.vscode.codingTimeTracker" },
-    { title: "seo-audit-for-html", url: "https://marketplace.visualstudio.com/items?itemName=AlexisCarbillet.seo-audit-for-html", url2: "https://github.com/alexiscarbillet/vscode_extension/tree/main/seo-audit-for-html", descriptionKey: "projects.desc.vscode.seoAudit" },
+    { title: "coding-time-tracker-by-alexiscarbillet", url: "https://marketplace.visualstudio.com/items?itemName=AlexisCarbillet.coding-time-tracker-by-alexiscarbillet", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/vscode_extension/coding-time-tracker", descriptionKey: "projects.desc.vscode.codingTimeTracker" },
+    { title: "seo-audit-for-html", url: "https://marketplace.visualstudio.com/items?itemName=AlexisCarbillet.seo-audit-for-html", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/vscode_extension/seo-audit-for-html", descriptionKey: "projects.desc.vscode.seoAudit" },
   ];
 
   return (

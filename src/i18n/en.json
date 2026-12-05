@@ -12,6 +12,7 @@
     "language": "Language"
   },
   "buttons": {
+    "details": "Details",
     "website": "Website",
     "github": "Github",
     "spotify": "Listen on Spotify",
@@ -19,6 +20,7 @@
     "playing": "Playing"
   },
   "badges": {
+    "completed": "Completed",
     "archived": "Archived"
   },
   "filters": {
@@ -405,7 +407,7 @@
       "helm": "Kubernetes Helm charts for deployment.",
       "scripts": "Useful scripts in various languages.",
       "vscode": "Extensions for Visual Studio Code.",
-      "aiNewsletter": "Automated AI-powered newsletter generation.",
+      "aiNewsletter": "AI-generated newsletters on cloud, Kubernetes, Linux, Python, hardware and more, produced automatically.",
       "investTools": "Automated daily stock market briefing and Forex conversion matrix powered by Yahoo Finance and Google Gemini AI."
     },
     "training": {
@@ -562,5 +564,86 @@
     "contactCta": "Interested in working together? Check out my",
     "contactCtaLink": "consulting services",
     "orConnect": "or connect directly on"
+  },
+  "homelab": {
+    "header": "Homelab",
+    "summary": "A low-power, encrypted single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing, local AI and custom apps.",
+    "description": "A fully built and running homelab on a Lenovo Tiny PC and a Raspberry Pi, organized by domain.",
+    "categories": {
+      "host": {
+        "title": "Hardware & Host",
+        "summary": "Lenovo Tiny PC running an encrypted, hardened Ubuntu Server.",
+        "text": "The cluster runs on a single Lenovo ThinkCentre M75q-1 Tiny, a quiet PC drawing about 35W. Ubuntu Server LTS is installed with LUKS full-disk encryption, and Clevis with Tang unlocks the disk automatically on the home network. The host is hardened with SSH keys only, a UFW firewall, automatic security updates and a systemd watchdog that reboots it if it ever hangs."
+      },
+      "raspberry": {
+        "title": "Raspberry Pi",
+        "summary": "Pi Zero W running Pi-hole, Unbound with DNSSEC and a VPN.",
+        "text": "A Raspberry Pi Zero W acts as a tiny companion node, kept outside Kubernetes to avoid circular dependencies. It runs Pi-hole for ad blocking and local DNS, backed by Unbound as a recursive resolver with DNSSEC validation, so DNS queries never depend on a third-party provider. It also hosts the WireGuard VPN and the Tang server that unlocks the main host's encrypted disk, all configured as code with Ansible."
+      },
+      "gitops": {
+        "title": "Kubernetes & GitOps",
+        "summary": "K3s provisioned by Ansible, then managed entirely from Git.",
+        "text": "Ansible prepares the host, installs K3s and bootstraps Argo CD once. From then on, Argo CD manages everything from Git, including its own upgrades, with an App-of-Apps structure. Every custom app shares one reusable Helm chart, Argo CD Image Updater rolls out new versions, and Sealed Secrets keeps secrets safely in the repository."
+      },
+      "networking": {
+        "title": "Networking",
+        "summary": "eBPF networking, private DNS and device authentication with mTLS.",
+        "text": "Cilium replaces the default Kubernetes networking with eBPF and enforces network policies between namespaces. Traefik exposes the services on a private domain, with certificates from cert-manager's internal CA and DNS records pushed to Pi-hole by External-DNS. Only our own phones and laptops can connect: access requires an mTLS client certificate, and remote access goes through Tailscale with no open ports."
+      },
+      "observability": {
+        "title": "Observability",
+        "summary": "Metrics, logs, alerting and dashboards as code.",
+        "text": "VictoriaMetrics and VictoriaLogs collect metrics and logs from the cluster, the Raspberry Pi and even the TV, using far less memory than a classic Prometheus stack. vmalert evaluates the alert rules and Alertmanager sends notifications to my phone. Every Grafana dashboard is versioned in Git, and Hubble shows the network traffic seen by Cilium."
+      },
+      "security": {
+        "title": "Security",
+        "summary": "Runtime security, vulnerability scanning and supply-chain attestation.",
+        "text": "Security is layered from build to runtime. in-toto attestations prove where each container image comes from, and Trivy Operator scans the running images for vulnerabilities. Falco and Tetragon watch system calls with eBPF to detect suspicious behavior, while Pod Security Standards and Cilium network policies keep workloads isolated."
+      },
+      "selfhealing": {
+        "title": "Self-Healing",
+        "summary": "Event-driven workflows that fix common issues on their own.",
+        "text": "Alerts trigger Argo Events, which start Argo Workflows to fix common problems automatically: stuck pods, a full disk, a lost Wi-Fi connection. Issues are handled in three escalation levels, from silently fixed, to an enriched notification, to an immediate alert for critical or security events. Every runbook and procedure is documented in a dedicated homelab-docs repository."
+      },
+      "ai": {
+        "title": "AI",
+        "summary": "A local Ollama model that triages alerts using the homelab runbooks.",
+        "text": "When a workflow cannot fix a problem on its own, a small local model served by Ollama takes over. It reads the alert, checks the matching runbook from homelab-docs and summarizes what was tried before sending the notification to my phone. Everything runs locally on the same machine, and the model is unloaded from memory when idle."
+      },
+      "backups": {
+        "title": "Backups",
+        "summary": "Nightly encrypted restic backups, tested with restore drills.",
+        "text": "Every night, restic takes encrypted snapshots of the application data and prunes old ones to fit on the local SSD. The apps use SQLite, so data is flushed cleanly before a pod stops. Backups stay strictly local, and restores are tested regularly with drills."
+      },
+      "apps": {
+        "title": "Custom Apps",
+        "summary": "Homemade apps for recipes, notes, journal, workouts, travels and more.",
+        "text": "A home dashboard links to a set of custom apps built for our household: recipes, a personal library and a home inventory, shared notes, a monthly journal, a workout notebook, a career timeline, a bucket list, a travel map and a TV series watch tracker. Each app has its own repository, is built by GitHub Actions and published to GHCR. They all run as non-root containers with SQLite, and expose metrics and structured logs."
+      }
+    }
+  },
+  "teaching": {
+    "description": "Interactive training scenarios and podcasts to learn cloud, Kubernetes, Linux and AI."
+  },
+  "aiProjects": {
+    "header": "AI",
+    "description": "Projects built with artificial intelligence: automated newsletters and investment tools."
+  },
+  "archive": {
+    "header": "Archive",
+    "summary": "Past projects: websites, DevOps tooling and Android apps.",
+    "description": "Projects that are no longer actively developed but remain available.",
+    "websites": {
+      "title": "Websites",
+      "description": "Blogs and websites on tech, cats, coding, electricity and hardware."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Docker images, Helm charts, browser and editor extensions, and scripts."
+    },
+    "android": {
+      "title": "Android",
+      "description": "Native Android and Flutter mobile applications."
+    }
   }
 }

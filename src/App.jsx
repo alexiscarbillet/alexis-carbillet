@@ -44,7 +44,9 @@ export default function ExperienceTimeline() {
 
               <p dangerouslySetInnerHTML={{ __html: t("hero.linksDescription") }}></p>
 
-              <Social />
+              <div style={{ marginTop: "1.5rem" }}>
+                <Social />
+              </div>
             </div>
 
 

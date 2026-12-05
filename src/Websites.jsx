@@ -9,27 +9,27 @@ export default function Websites() {
   const websites = [
     {
       key: 'blog',
-      url: 'https://blog.alexis-carbillet.com/blog/category/tech/',
+      repo: 'https://github.com/alexiscarbillet/archive_code/tree/main/websites/blog',
       image: '/assets/images/blog.png' // Assuming we have images
     },
     {
       key: 'cats',
-      url: 'https://cats.alexis-carbillet.com/',
+      repo: 'https://github.com/alexiscarbillet/archive_code/tree/main/websites/cats',
       image: '/assets/images/cats.png'
     },
     {
       key: 'coding',
-      url: 'https://coding.alexis-carbillet.com/',
+      repo: 'https://github.com/alexiscarbillet/archive_code/tree/main/websites/ac-programming',
       image: '/assets/images/coding.png'
     },
     {
       key: 'electricity',
-      url: 'https://electricity.alexis-carbillet.com/',
+      repo: 'https://github.com/alexiscarbillet/archive_code/tree/main/websites/ac-electricity',
       image: '/assets/images/electricity.png'
     },
     {
       key: 'hardware',
-      url: 'https://hardware.alexis-carbillet.com/',
+      repo: 'https://github.com/alexiscarbillet/archive_code/tree/main/websites/serverhub',
       image: '/assets/images/hardware.png'
     }
   ];
@@ -49,12 +49,17 @@ export default function Websites() {
           <div className="columns is-multiline">
             {websites.map((site) => (
               <div className="column is-one-third" key={site.key}>
-                <div className="card">
+                <div className="card" style={{ height: '100%' }}>
                   <div className="card-content">
-                    <p className="title is-4">{t(`websites.${site.key}.title`)}</p>
+                    <p className="title is-4">
+                      {t(`websites.${site.key}.title`)}
+                      <span className="tag is-warning is-light" style={{ marginLeft: '10px', verticalAlign: 'middle' }}>
+                        {t("badges.archived")}
+                      </span>
+                    </p>
                     <p className="subtitle is-6">{t(`websites.${site.key}.description`)}</p>
-                    <a className="button is-primary" href={site.url} target="_blank" rel="noopener noreferrer">
-                      {t("buttons.website")}
+                    <a className="button is-info is-outlined" href={site.repo} target="_blank" rel="noopener noreferrer">
+                      {t("buttons.github")}
                     </a>
                   </div>
                 </div>

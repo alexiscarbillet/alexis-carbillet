@@ -12,6 +12,7 @@
     "language": "Idioma"
   },
   "buttons": {
+    "details": "Detalles",
     "website": "Sitio web",
     "github": "Github",
     "spotify": "Escuchar en Spotify",
@@ -19,6 +20,7 @@
     "playing": "Reproduciendo"
   },
   "badges": {
+    "completed": "Completado",
     "archived": "Archivado"
   },
   "filters": {
@@ -272,7 +274,8 @@
         "network": "Resuelve problemas de servicios y configuraciones de red.",
         "sshHardening": "Mejora la configuración y seguridad de SSH.",
         "logMining": "Extrae información útil de los registros.",
-        "firewallTroubleshooting": "Repara reglas de firewall que bloquean un servicio local."
+        "firewallTroubleshooting": "Repara reglas de firewall que bloquean un servicio local.",
+        "backupRestore": "Soluciona problemas de scripts de copia de seguridad y realiza restauraciones de datos."
       }
     }
   },
@@ -404,7 +407,7 @@
       "helm": "Charts Helm de Kubernetes para despliegues.",
       "scripts": "Scripts útiles en varios lenguajes.",
       "vscode": "Extensiones para Visual Studio Code.",
-      "aiNewsletter": "Generación automatizada de boletines informativos con IA.",
+      "aiNewsletter": "Boletines generados por IA sobre cloud, Kubernetes, Linux, Python, hardware y más, producidos automáticamente.",
       "investTools": "Informe diario automatizado del mercado de valores y matriz Forex, impulsados por Yahoo Finance y Google Gemini AI."
     },
     "training": {
@@ -561,5 +564,86 @@
     "contactCta": "¿Interesado en colaborar? Conozca mis",
     "contactCtaLink": "servicios de consultoría",
     "orConnect": "o contácteme en"
+  },
+  "homelab": {
+    "header": "Homelab",
+    "summary": "Un homelab Kubernetes de un solo nodo, cifrado y de bajo consumo, gestionado por completo con Ansible y GitOps, con autorreparación, IA local y aplicaciones propias.",
+    "description": "Un homelab completamente construido y en funcionamiento sobre un mini PC Lenovo y una Raspberry Pi, organizado por dominio.",
+    "categories": {
+      "host": {
+        "title": "Hardware y Host",
+        "summary": "Mini PC Lenovo con Ubuntu Server cifrado y reforzado.",
+        "text": "El clúster funciona en un único Lenovo ThinkCentre M75q-1 Tiny, un PC silencioso de unos 35 W. Ubuntu Server LTS está instalado con cifrado completo de disco LUKS, y Clevis con Tang desbloquea el disco automáticamente en la red de casa. El host está reforzado: SSH solo con claves, cortafuegos UFW, actualizaciones de seguridad automáticas y un watchdog de systemd que lo reinicia si se bloquea."
+      },
+      "raspberry": {
+        "title": "Raspberry Pi",
+        "summary": "Pi Zero W con Pi-hole, Unbound con DNSSEC y una VPN.",
+        "text": "Una Raspberry Pi Zero W actúa como un pequeño nodo complementario, fuera de Kubernetes para evitar dependencias circulares. Ejecuta Pi-hole para el bloqueo de anuncios y el DNS local, respaldado por Unbound como resolvedor recursivo con validación DNSSEC, para no depender de ningún proveedor DNS externo. También aloja la VPN WireGuard y el servidor Tang que desbloquea el disco cifrado del host principal, todo configurado como código con Ansible."
+      },
+      "gitops": {
+        "title": "Kubernetes y GitOps",
+        "summary": "K3s aprovisionado con Ansible y luego gestionado por completo desde Git.",
+        "text": "Ansible prepara el host, instala K3s e inicializa Argo CD una sola vez. A partir de ahí, Argo CD gestiona todo desde Git, incluidas sus propias actualizaciones, con una estructura App-of-Apps. Todas las aplicaciones propias comparten un mismo chart de Helm reutilizable, Argo CD Image Updater despliega las nuevas versiones y Sealed Secrets guarda los secretos de forma segura en el repositorio."
+      },
+      "networking": {
+        "title": "Redes",
+        "summary": "Red eBPF, DNS privado y autenticación de dispositivos con mTLS.",
+        "text": "Cilium reemplaza la red por defecto de Kubernetes con eBPF y aplica políticas de red entre namespaces. Traefik expone los servicios en un dominio privado, con certificados de la CA interna de cert-manager y registros DNS enviados a Pi-hole por External-DNS. Solo nuestros teléfonos y portátiles pueden conectarse: el acceso exige un certificado de cliente mTLS, y el acceso remoto pasa por Tailscale, sin puertos abiertos."
+      },
+      "observability": {
+        "title": "Observabilidad",
+        "summary": "Métricas, logs, alertas y paneles como código.",
+        "text": "VictoriaMetrics y VictoriaLogs recopilan métricas y logs del clúster, de la Raspberry Pi e incluso del televisor, con mucha menos memoria que una plataforma Prometheus clásica. vmalert evalúa las reglas de alerta y Alertmanager envía las notificaciones a mi teléfono. Cada panel de Grafana está versionado en Git, y Hubble muestra el tráfico de red visto por Cilium."
+      },
+      "security": {
+        "title": "Seguridad",
+        "summary": "Seguridad en ejecución, escaneo de vulnerabilidades y atestación de la cadena de suministro.",
+        "text": "La seguridad se organiza en capas, desde la compilación hasta la ejecución. Las atestaciones in-toto demuestran el origen de cada imagen de contenedor, y Trivy Operator analiza las imágenes en ejecución. Falco y Tetragon vigilan las llamadas al sistema con eBPF para detectar comportamientos sospechosos, mientras que los Pod Security Standards y las políticas de red de Cilium aíslan las cargas de trabajo."
+      },
+      "selfhealing": {
+        "title": "Autorreparación",
+        "summary": "Flujos de trabajo basados en eventos que corrigen solos los problemas comunes.",
+        "text": "Las alertas activan Argo Events, que lanza Argo Workflows para corregir automáticamente los problemas comunes: pods bloqueados, disco lleno o pérdida del Wi-Fi. Las incidencias se gestionan en tres niveles de escalado: corregidas en silencio, notificación enriquecida o alerta inmediata para eventos críticos y de seguridad. Cada runbook y procedimiento está documentado en un repositorio dedicado, homelab-docs."
+      },
+      "ai": {
+        "title": "IA",
+        "summary": "Un modelo local de Ollama que clasifica las alertas con los runbooks del homelab.",
+        "text": "Cuando un flujo de trabajo no logra resolver un problema por sí solo, un pequeño modelo local servido por Ollama toma el relevo. Lee la alerta, consulta el runbook correspondiente en homelab-docs y resume lo que se intentó antes de enviar la notificación a mi teléfono. Todo se ejecuta localmente en la misma máquina, y el modelo se descarga de la memoria cuando no se usa."
+      },
+      "backups": {
+        "title": "Copias de seguridad",
+        "summary": "Copias restic cifradas cada noche, probadas con simulacros de restauración.",
+        "text": "Cada noche, restic toma instantáneas cifradas de los datos de las aplicaciones y elimina las antiguas para caber en el SSD local. Las aplicaciones usan SQLite, y los datos se guardan correctamente antes de detener un pod. Las copias se quedan estrictamente en local, y las restauraciones se prueban con regularidad."
+      },
+      "apps": {
+        "title": "Aplicaciones propias",
+        "summary": "Aplicaciones para recetas, notas, diario, entrenamiento, viajes y más.",
+        "text": "Un panel de inicio da acceso a aplicaciones creadas para nuestro hogar: recetas, biblioteca personal e inventario de la casa, notas compartidas, diario mensual, cuaderno de entrenamiento, línea de tiempo profesional, lista de deseos, mapa de viajes y seguimiento de una serie de televisión. Cada aplicación tiene su propio repositorio, se compila con GitHub Actions y se publica en GHCR. Todas se ejecutan como contenedores no root con SQLite, y exponen métricas y logs estructurados."
+      }
+    }
+  },
+  "teaching": {
+    "description": "Escenarios de formación interactivos y podcasts para aprender cloud, Kubernetes, Linux e IA."
+  },
+  "aiProjects": {
+    "header": "IA",
+    "description": "Proyectos construidos con inteligencia artificial: boletines automatizados y herramientas de inversión."
+  },
+  "archive": {
+    "header": "Archivo",
+    "summary": "Proyectos pasados: sitios web, herramientas DevOps y aplicaciones Android.",
+    "description": "Proyectos que ya no se desarrollan activamente pero siguen disponibles.",
+    "websites": {
+      "title": "Sitios web",
+      "description": "Blogs y sitios sobre tecnología, gatos, programación, electricidad y hardware."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Imágenes Docker, charts de Helm, extensiones de navegador y editor, y scripts."
+    },
+    "android": {
+      "title": "Android",
+      "description": "Aplicaciones móviles Android nativas y Flutter."
+    }
   }
 }

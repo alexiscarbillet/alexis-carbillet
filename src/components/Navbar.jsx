@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSun, faMoon } from "@fortawesome/free-solid-svg-icons";
+import { homelabCategories } from "../homelabData";
 
 function ThemeSwitcher() {
   const [theme, setTheme] = useState(() => {
@@ -56,6 +57,8 @@ function LangSwitcher() {
         <a className="navbar-item" role="button" onClick={() => changeLanguage("en")}>EN</a>
         <a className="navbar-item" role="button" onClick={() => changeLanguage("fr")}>FR</a>
         <a className="navbar-item" role="button" onClick={() => changeLanguage("es")}>ES</a>
+        <a className="navbar-item" role="button" onClick={() => changeLanguage("it")}>IT</a>
+        <a className="navbar-item" role="button" onClick={() => changeLanguage("ru")}>RU</a>
       </div>
     </div>
   );
@@ -104,17 +107,17 @@ export default function Navbar() {
           </Link>
 
           <div className="navbar-item has-dropdown is-hoverable">
-            <a className="navbar-link" role="button" aria-haspopup="true">{t("nav.teaching")}</a>
+            <Link className="navbar-link" to="/teaching" onClick={closeMenu}>{t("nav.teaching")}</Link>
             <div className="navbar-dropdown">
               <div className="navbar-item has-dropdown is-hoverable">
-                <a className="navbar-link" role="button" aria-haspopup="true">{t("nav.killercoda")}</a>
+                <Link className="navbar-link" to="/teaching/killercoda" onClick={closeMenu}>{t("nav.killercoda")}</Link>
                 <div className="navbar-dropdown navbar-nested-dropdown">
                   <Link className="navbar-item" to="/training/cka" onClick={closeMenu}>CKA</Link>
                   <Link className="navbar-item" to="/training/linux" onClick={closeMenu}>Linux</Link>
                 </div>
               </div>
               <div className="navbar-item has-dropdown is-hoverable">
-                <a className="navbar-link" role="button" aria-haspopup="true">{t("nav.podcasts")}</a>
+                <Link className="navbar-link" to="/teaching/podcasts" onClick={closeMenu}>{t("nav.podcasts")}</Link>
                 <div className="navbar-dropdown navbar-nested-dropdown">
                   <Link className="navbar-item" to="/ai-podcasts" onClick={closeMenu}>{t("nav.podcasts.ai")}</Link>
                   <Link className="navbar-item" to="/cloud-podcasts" onClick={closeMenu}>{t("nav.podcasts.cloud")}</Link>
@@ -127,31 +130,46 @@ export default function Navbar() {
             <Link className="navbar-link" to="/projects" onClick={closeMenu}>{t("nav.projects")}</Link>
             <div className="navbar-dropdown">
               <div className="navbar-item has-dropdown is-hoverable">
-                <a className="navbar-link" role="button" aria-haspopup="true">AI</a>
+                <Link className="navbar-link" to="/projects/ai" onClick={closeMenu}>{t("aiProjects.header")}</Link>
                 <div className="navbar-dropdown navbar-nested-dropdown">
                   <Link className="navbar-item" to="/projects/ai-newsletter" onClick={closeMenu}>AI Newsletter</Link>
                   <Link className="navbar-item" to="/projects/invest-tools" onClick={closeMenu}>Invest Tools</Link>
                 </div>
               </div>
-              <Link className="navbar-item" to="/projects/android" onClick={closeMenu}>Android</Link>
               <div className="navbar-item has-dropdown is-hoverable">
-                <a className="navbar-link" role="button" aria-haspopup="true">DevOps</a>
+                <Link className="navbar-link" to="/projects/homelab" onClick={closeMenu}>{t("homelab.header")}</Link>
                 <div className="navbar-dropdown navbar-nested-dropdown">
-                  <Link className="navbar-item" to="/projects/docker" onClick={closeMenu}>Docker</Link>
-                  <Link className="navbar-item" to="/projects/helm" onClick={closeMenu}>Helm</Link>
-                  <Link className="navbar-item" to="/projects/firefox" onClick={closeMenu}>Firefox</Link>
-                  <Link className="navbar-item" to="/projects/vscode" onClick={closeMenu}>VSCode</Link>
-                  <Link className="navbar-item" to="/projects/scripts" onClick={closeMenu}>Scripts</Link>
+                  {homelabCategories.map((cat) => (
+                    <Link key={cat.key} className="navbar-item" to={`/projects/homelab/${cat.key}`} onClick={closeMenu}>
+                      {t(`homelab.categories.${cat.key}.title`)}
+                    </Link>
+                  ))}
                 </div>
               </div>
               <div className="navbar-item has-dropdown is-hoverable">
-                <a className="navbar-link" role="button" aria-haspopup="true">Websites</a>
+                <Link className="navbar-link" to="/projects/archive" onClick={closeMenu}>{t("archive.header")}</Link>
                 <div className="navbar-dropdown navbar-nested-dropdown">
-                  <a className="navbar-item" href="https://blog.alexis-carbillet.com/blog/category/tech/" target="_blank" rel="noopener noreferrer">{t("websites.blog.title")}</a>
-                  <a className="navbar-item" href="https://cats.alexis-carbillet.com/" target="_blank" rel="noopener noreferrer">{t("websites.cats.title")}</a>
-                  <a className="navbar-item" href="https://coding.alexis-carbillet.com/" target="_blank" rel="noopener noreferrer">{t("websites.coding.title")}</a>
-                  <a className="navbar-item" href="https://electricity.alexis-carbillet.com/" target="_blank" rel="noopener noreferrer">{t("websites.electricity.title")}</a>
-                  <a className="navbar-item" href="https://hardware.alexis-carbillet.com/" target="_blank" rel="noopener noreferrer">{t("websites.hardware.title")}</a>
+                  <div className="navbar-item has-dropdown is-hoverable">
+                    <Link className="navbar-link" to="/websites" onClick={closeMenu}>{t("archive.websites.title")}</Link>
+                    <div className="navbar-dropdown navbar-nested-dropdown">
+                      <Link className="navbar-item" to="/websites" onClick={closeMenu}>{t("websites.blog.title")}</Link>
+                      <Link className="navbar-item" to="/websites" onClick={closeMenu}>{t("websites.cats.title")}</Link>
+                      <Link className="navbar-item" to="/websites" onClick={closeMenu}>{t("websites.coding.title")}</Link>
+                      <Link className="navbar-item" to="/websites" onClick={closeMenu}>{t("websites.electricity.title")}</Link>
+                      <Link className="navbar-item" to="/websites" onClick={closeMenu}>{t("websites.hardware.title")}</Link>
+                    </div>
+                  </div>
+                  <div className="navbar-item has-dropdown is-hoverable">
+                    <Link className="navbar-link" to="/projects/devops" onClick={closeMenu}>{t("archive.devops.title")}</Link>
+                    <div className="navbar-dropdown navbar-nested-dropdown">
+                      <Link className="navbar-item" to="/projects/docker" onClick={closeMenu}>Docker</Link>
+                      <Link className="navbar-item" to="/projects/helm" onClick={closeMenu}>Helm</Link>
+                      <Link className="navbar-item" to="/projects/firefox" onClick={closeMenu}>Firefox</Link>
+                      <Link className="navbar-item" to="/projects/vscode" onClick={closeMenu}>VSCode</Link>
+                      <Link className="navbar-item" to="/projects/scripts" onClick={closeMenu}>Scripts</Link>
+                    </div>
+                  </div>
+                  <Link className="navbar-item" to="/projects/android" onClick={closeMenu}>{t("archive.android.title")}</Link>
                 </div>
               </div>
             </div>

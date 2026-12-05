@@ -12,6 +12,12 @@ import ProjectsScripts from './ProjectsScripts.jsx';
 import ProjectsHelm from './ProjectsHelm.jsx';
 import ProjectsAINewsletter from './ProjectsAINewsletter.jsx';
 import ProjectsInvestTools from './ProjectsInvestTools.jsx';
+import ProjectsHomelab from './ProjectsHomelab.jsx';
+import ProjectsHomelabCategory from './ProjectsHomelabCategory.jsx';
+import ProjectsArchive from './ProjectsArchive.jsx';
+import ProjectsDevOps from './ProjectsDevOps.jsx';
+import ProjectsAI from './ProjectsAI.jsx';
+import Teaching from './Teaching.jsx';
 import TrainingCKA from './TrainingCKA.jsx';
 import TrainingLinux from './TrainingLinux.jsx';
 import PodcastsAI from './PodcastsAI.jsx';
@@ -51,6 +57,14 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/projects/helm" element={<ProjectsHelm />} />
         <Route path="/projects/ai-newsletter" element={<ProjectsAINewsletter />} />
         <Route path="/projects/invest-tools" element={<ProjectsInvestTools />} />
+        <Route path="/projects/homelab" element={<ProjectsHomelab />} />
+        <Route path="/projects/homelab/:category" element={<ProjectsHomelabCategory />} />
+        <Route path="/projects/archive" element={<ProjectsArchive />} />
+        <Route path="/projects/devops" element={<ProjectsDevOps />} />
+        <Route path="/projects/ai" element={<ProjectsAI />} />
+        <Route path="/teaching" element={<Teaching />} />
+        <Route path="/teaching/killercoda" element={<Killercoda />} />
+        <Route path="/teaching/podcasts" element={<Podcasts />} />
         <Route path="/diplomas" element={<Diplomas />} />
         <Route path="/certifications" element={<Certifications />} />
         <Route path="/ai-podcasts" element={<PodcastsAI />} />

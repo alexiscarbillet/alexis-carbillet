@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Navbar from './components/Navbar';
 import SEO from './components/SEO';
 import { useTranslation } from 'react-i18next';
@@ -26,7 +27,7 @@ export default function Podcasts() {
       <SEO
         title="Podcasts"
         description="Explore my podcasts on AI and Cloud Computing."
-        url="https://alexis-carbillet.com/podcasts"
+        url="https://alexis-carbillet.com/teaching/podcasts"
       />
       <Navbar />
       <section className="section" style={{ marginTop: '50px' }}>
@@ -40,9 +41,9 @@ export default function Podcasts() {
                   <div className="card-content">
                     <p className="title is-4">{podcast.title}</p>
                     <p className="subtitle is-6">{podcast.description}</p>
-                    <a className="button is-primary" href={podcast.url}>
+                    <Link className="button is-primary" to={podcast.url}>
                       {t("buttons.play")}
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

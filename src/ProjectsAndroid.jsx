@@ -10,21 +10,21 @@ export default function ProjectsAndroid() {
   const [filter, setFilter] = useState('flutter');
 
   const androidApps = [
-    { title: "Unit converter", url: "https://coding.alexis-carbillet.com/apps/unit-converter/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/unit%20converter", descriptionKey: "projects.desc.android.unitConverter", tech: "android", archived: true },
-    { title: "Canadian animals", url: "https://coding.alexis-carbillet.com/apps/canadian-animals/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/canadiananimals", descriptionKey: "projects.desc.android.canadianAnimals", tech: "android", archived: true },
-    { title: "Tic Tac Toe", url: "https://coding.alexis-carbillet.com/apps/tic-tac-toe/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/tictactoe", descriptionKey: "projects.desc.android.ticTacToe", tech: "android", archived: true },
-    { title: "Span sheets", url: "https://coding.alexis-carbillet.com/apps/spansheets/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/SpanSheets", descriptionKey: "projects.desc.android.spanSheets", tech: "android", archived: true },
-    { title: "HTML colors", url: "https://coding.alexis-carbillet.com/apps/html-colors/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/htmlcolorguess", descriptionKey: "projects.desc.android.htmlColors", tech: "android", archived: true },
-    { title: "Fun with capitals", url: "https://coding.alexis-carbillet.com/apps/fun-with-capitals/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/Funwithcapitals", descriptionKey: "projects.desc.android.funWithCapitals", tech: "android", archived: true },
-    { title: "Fun with flags", url: "https://coding.alexis-carbillet.com/apps/fun-with-flags/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/funwithflags", descriptionKey: "projects.desc.android.funWithFlags", tech: "android", archived: true },
-    { title: "Training Canadian Citizenship", url: "https://coding.alexis-carbillet.com/apps/training-citizenship/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/trainingcanadiancitizen", descriptionKey: "projects.desc.android.trainingCanadianCitizenship", tech: "android", archived: true },
-    { title: "Random words", url: "https://coding.alexis-carbillet.com/apps/random-words/app.html", url2: "https://github.com/alexiscarbillet/android-apps-archive/tree/main/advancedwords", descriptionKey: "projects.desc.android.randomWords", tech: "android", archived: true },
-    { title: "Language Flashcards", url: "https://coding.alexis-carbillet.com/apps/language-flashcards/app.html", url2: "https://github.com/alexiscarbillet/flutter-apps-archive/tree/main/language_flashcards", descriptionKey: "projects.desc.android.languageFlashcards", tech: "flutter", archived: true },
-    { title: "Scavenger hunt", url: "https://coding.alexis-carbillet.com/apps/scavenger-hunt/app.html", url2: "https://github.com/alexiscarbillet/flutter-apps-archive/tree/main/scavenger-hunt", descriptionKey: "projects.desc.android.scavengerHunt", tech: "flutter", archived: true },
-    { title: "LearnIT", url: "https://coding.alexis-carbillet.com/apps/learn-it/app.html", url2: "https://github.com/alexiscarbillet/flutter-apps-archive/tree/main/learn_it", descriptionKey: "projects.desc.android.learnIT", tech: "flutter", archived: true },
-    { title: "LearnHardware", url: "https://coding.alexis-carbillet.com/apps/learn-hardware/app.html", url2: "https://github.com/alexiscarbillet/flutter-apps-archive/tree/main/learn_hardware", descriptionKey: "projects.desc.android.learnHardware", tech: "flutter", archived: true },
-    { title: "Chess Puzzles", url: "https://coding.alexis-carbillet.com/apps/chess-puzzles/app.html", url2: "https://github.com/alexiscarbillet/flutter-apps-archive/tree/main/chess_puzzles", descriptionKey: "projects.desc.android.chessPuzzles", tech: "flutter", archived: true },
-    { title: "BrainCare", url: "https://coding.alexis-carbillet.com/apps/brain-care/app.html", url2: "https://github.com/alexiscarbillet/flutter-apps-archive/tree/main/brain-care", descriptionKey: "projects.desc.android.brainCare", tech: "flutter", archived: true },
+    { title: "Unit converter", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/unit%20converter", descriptionKey: "projects.desc.android.unitConverter", tech: "android", archived: true },
+    { title: "Canadian animals", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/canadiananimals", descriptionKey: "projects.desc.android.canadianAnimals", tech: "android", archived: true },
+    { title: "Tic Tac Toe", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/tictactoe", descriptionKey: "projects.desc.android.ticTacToe", tech: "android", archived: true },
+    { title: "Span sheets", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/SpanSheets", descriptionKey: "projects.desc.android.spanSheets", tech: "android", archived: true },
+    { title: "HTML colors", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/htmlcolorguess", descriptionKey: "projects.desc.android.htmlColors", tech: "android", archived: true },
+    { title: "Fun with capitals", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/Funwithcapitals", descriptionKey: "projects.desc.android.funWithCapitals", tech: "android", archived: true },
+    { title: "Fun with flags", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/funwithflags", descriptionKey: "projects.desc.android.funWithFlags", tech: "android", archived: true },
+    { title: "Training Canadian Citizenship", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/trainingcanadiancitizen", descriptionKey: "projects.desc.android.trainingCanadianCitizenship", tech: "android", archived: true },
+    { title: "Random words", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/android_apps_archive/advancedwords", descriptionKey: "projects.desc.android.randomWords", tech: "android", archived: true },
+    { title: "Language Flashcards", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/flutter_apps_archive/language_flashcards", descriptionKey: "projects.desc.android.languageFlashcards", tech: "flutter", archived: true },
+    { title: "Scavenger hunt", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/flutter_apps_archive/scavenger-hunt", descriptionKey: "projects.desc.android.scavengerHunt", tech: "flutter", archived: true },
+    { title: "LearnIT", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/flutter_apps_archive/learn_it", descriptionKey: "projects.desc.android.learnIT", tech: "flutter", archived: true },
+    { title: "LearnHardware", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/flutter_apps_archive/learn_hardware", descriptionKey: "projects.desc.android.learnHardware", tech: "flutter", archived: true },
+    { title: "Chess Puzzles", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/flutter_apps_archive/chess_puzzles", descriptionKey: "projects.desc.android.chessPuzzles", tech: "flutter", archived: true },
+    { title: "BrainCare", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/flutter_apps_archive/brain-care", descriptionKey: "projects.desc.android.brainCare", tech: "flutter", archived: true },
   ];
 
   // Filter the list based on state
@@ -85,7 +85,7 @@ export default function ProjectsAndroid() {
                       </a>
                     )}
                     {item.url2 && (
-                      <a className="button is-info is-outlined" href={item.url2} target="_blank" rel="noopener noreferrer" style={{ marginLeft: '10px' }}>
+                      <a className="button is-info is-outlined" href={item.url2} target="_blank" rel="noopener noreferrer" style={item.url ? { marginLeft: '10px' } : undefined}>
                         {t("buttons.github")}
                       </a>
                     )}

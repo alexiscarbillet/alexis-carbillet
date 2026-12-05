@@ -7,8 +7,8 @@ export default function ProjectsHelm() {
   const { t } = useTranslation();
 
   const helmCharts = [
-    { title: "Monitoring stack", url: "https://artifacthub.io/packages/helm/helm-charts-alexis-carbillet/monitoring-stack", url2: "https://github.com/alexiscarbillet/helm-charts/tree/main/charts/monitoring-stack", descriptionKey: "projects.desc.helm.monitoringStack" },
-    { title: "Logging stack", url: "https://artifacthub.io/packages/helm/helm-charts-alexis-carbillet/logging-stack", url2: "https://github.com/alexiscarbillet/helm-charts/tree/main/charts/logging-stack", descriptionKey: "projects.desc.helm.loggingStack" },
+    { title: "Monitoring stack", url: "https://artifacthub.io/packages/helm/helm-charts-alexis-carbillet/monitoring-stack", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/helm_charts/charts/monitoring-stack", descriptionKey: "projects.desc.helm.monitoringStack" },
+    { title: "Logging stack", url: "https://artifacthub.io/packages/helm/helm-charts-alexis-carbillet/logging-stack", url2: "https://github.com/alexiscarbillet/archive_code/tree/main/helm_charts/charts/logging-stack", descriptionKey: "projects.desc.helm.loggingStack" },
   ];
 
   return (

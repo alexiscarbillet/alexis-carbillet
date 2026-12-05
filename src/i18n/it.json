@@ -1,0 +1,649 @@
+{
+  "nav": {
+    "home": "Home",
+    "resume": "Curriculum",
+    "consulting": "Consulenza",
+    "teaching": "Formazione",
+    "killercoda": "Killercoda",
+    "projects": "Progetti",
+    "podcasts": "Podcast",
+    "podcasts.ai": "Intelligenza Artificiale",
+    "podcasts.cloud": "Cloud Computing",
+    "language": "Lingua"
+  },
+  "buttons": {
+    "details": "Dettagli",
+    "website": "Sito web",
+    "github": "Github",
+    "spotify": "Ascolta su Spotify",
+    "play": "Riproduci episodio",
+    "playing": "In riproduzione"
+  },
+  "badges": {
+    "completed": "Completato",
+    "archived": "Archiviato"
+  },
+  "filters": {
+    "all": "Tutti",
+    "androidNative": "Android (Nativo - Archiviato)",
+    "flutter": "Flutter (Archiviato)"
+  },
+  "footer": {
+    "more": "Puoi trovare anche tutti i miei",
+    "and": "e",
+    "aboutTitle": "Informazioni sul sito",
+    "aboutText": "Un semplice portfolio e centro di risorse per formazione, progetti e podcast.",
+    "copyright": "© {{year}} Alexis Carbillet. Tutti i diritti riservati.",
+    "siteLinks": "Link rapidi",
+    "sitemapTitle": "Mappa del sito"
+  },
+  "projects": {
+    "websites": "Siti web",
+    "androidApps": "Applicazioni Android",
+    "dockerContainers": "Container su DockerHub",
+    "firefoxPlugins": "Plugin per Mozilla Firefox",
+    "vscodeExtensions": "Estensioni VSCode",
+    "scripts": "Script",
+    "helmCharts": "Chart Helm",
+    "desc": {
+      "android": {
+        "description": "Una raccolta di applicazioni mobili. Sia le applicazioni Android native sia quelle Flutter sono ora archiviate e conservate come portfolio e riferimento storico.",
+        "unitConverter": "Converti rapidamente tra unità di misura.",
+        "canadianAnimals": "Scopri gli animali del Canada.",
+        "ticTacToe": "Il classico gioco del tris.",
+        "spanSheets": "Semplice app in stile foglio di calcolo.",
+        "htmlColors": "Sfoglia i nomi e i codici dei colori HTML.",
+        "funWithCapitals": "Quiz sulle capitali dei paesi.",
+        "funWithFlags": "Riconosci le bandiere di tutto il mondo.",
+        "trainingCanadianCitizenship": "Esercitati per il test di cittadinanza canadese.",
+        "randomWords": "Genera parole casuali per esercitarti.",
+        "languageFlashcards": "Esercita il vocabolario con un'app di flashcard linguistiche. Realizzata con Flutter.",
+        "scavengerHunt": "App di caccia al tesoro con indizi basati sulla posizione. Realizzata con Flutter.",
+        "learnIT": "LearnIT è un'app di apprendimento generale dedicata a software, cloud, reti, IA e argomenti tecnici pratici. Realizzata con Flutter.",
+        "learnHardware": "LearnHardware è un'app di studio dedicata alle basi dell'hardware: CPU, memoria, archiviazione, schede madri e raffreddamento. Realizzata con Flutter.",
+        "chessPuzzles": "Un'app Flutter personale con 5.334 problemi di scacchi tratti dalla collezione Polgar.",
+        "brainCare": "Un'app Flutter di allenamento cerebrale con esercizi cognitivi vari e progressi salvati in locale. È pensata per l'esercizio, non per diagnosi o trattamenti medici."
+      },
+      "docker": {
+        "description": "Immagini Docker per lo sviluppo e la data science. Il codice si trova in un repository GitHub privato.",
+        "dataScience39": "Immagine Docker preconfigurata per la data science (Python 3.9).",
+        "python311": "Immagine di sviluppo con Python 3.11 e strumenti.",
+        "python312": "Immagine di sviluppo Python 3.12.",
+        "python313": "Immagine di sviluppo Python 3.13.",
+        "node16": "Container per lo sviluppo web basato su Node.",
+        "go120": "Container di sviluppo Go (1.20).",
+        "go125": "Container di sviluppo Go (1.25).",
+        "dataScience313": "Container di data science per Python 3.13.",
+        "node22": "Immagine di sviluppo web Node 22."
+      },
+      "firefox": {
+        "description": "Estensioni e componenti aggiuntivi per Mozilla Firefox. Il codice si trova in un repository GitHub privato.",
+        "bookmarkUsageChecker": "Analizza l'uso dei segnalibri e suggerisce una pulizia.",
+        "top10Domains": "Mostra i domini più visitati dalla cronologia.",
+        "pinkTheme": "Un tema rosa chiaro per Firefox."
+      },
+      "vscode": {
+        "description": "Estensioni per migliorare l'esperienza di sviluppo in VSCode.",
+        "codingTimeTracker": "Registra il tempo di programmazione in VSCode.",
+        "seoAudit": "Esegui rapidi audit SEO dei file HTML."
+      },
+      "scripts": {
+        "description": "Esempi di codice e script in vari linguaggi di programmazione.",
+        "python": "Script ed esempi in Python.",
+        "htmlCss": "Esempi di HTML e CSS.",
+        "javascript": "Snippet e demo in JavaScript.",
+        "go": "Esempi nel linguaggio Go.",
+        "react": "Esempi di componenti React.",
+        "bash": "Script e utility Bash."
+      },
+      "helm": {
+        "description": "Chart Helm di Kubernetes per il deployment.",
+        "monitoringStack": "Chart Helm che raggruppa lo stack Prometheus/Grafana.",
+        "loggingStack": "Chart Helm per lo stack di logging ELK/EFK."
+      }
+    },
+    "aiNewsletter": {
+      "title": "Newsletter IA",
+      "subtitle": "Motore di generazione di newsletter multi-tema basato sull'IA",
+      "description": "AI Newsletter è una piattaforma avanzata che genera automaticamente più newsletter specializzate in ambiti diversi: infrastruttura cloud (AWS/GCP/Azure), progetti CNCF, consigli SQL, amministrazione Linux, scripting Bash, programmazione Python, ingegneria elettrica, hardware e investimenti in carte collezionabili Pokémon. Ogni newsletter è generata in modo indipendente dall'IA per offrire approfondimenti pertinenti e aggiornati senza intervento manuale.",
+      "featuresTitle": "Funzionalità principali:",
+      "features": [
+        "Analisi automatizzata delle piattaforme cloud (AWS, GCP, Azure) con rotazione dei provider",
+        "Monitoraggio dei progetti CNCF con logica di deduplicazione su 6 mesi",
+        "Consigli SQL settimanali: query, ottimizzazione e buone pratiche sui database",
+        "Consigli di amministrazione Linux: comandi, ottimizzazione del sistema e risoluzione dei problemi",
+        "Tecniche di scripting Bash: automazione, one-liner e trucchi della shell",
+        "Consigli Python: pattern di codice, librerie e tecniche di produttività",
+        "Formazione su ingegneria elettrica e componenti elettronici",
+        "Analisi delle tendenze e delle specifiche dell'hardware",
+        "Monitoraggio degli investimenti nel mercato delle carte Pokémon e analisi del ROI",
+        "Generazione di contenuti basata sull'IA con elaborazione del linguaggio naturale",
+        "Cronologia automatica per evitare argomenti duplicati"
+      ],
+      "conclusion": "Questo progetto dimostra applicazioni avanzate dell'IA in più ambiti, combinando integrazione di API in tempo reale, analisi di mercato e creazione intelligente di contenuti per offrire approfondimenti specializzati a professionisti e appassionati di infrastruttura cloud, Linux, SQL, scripting, elettronica, hardware e investimenti in oggetti da collezione.",
+      "privateNote": "🔒 Il codice sorgente è attualmente privato."
+    },
+    "investTools": {
+      "title": "Invest Tools",
+      "subtitle": "Briefing giornaliero automatizzato sul mercato azionario e matrice di conversione Forex basati su Yahoo Finance e Google Gemini AI.",
+      "privateLabel": "Repository privato",
+      "overviewTitle": "Panoramica del progetto",
+      "overview": "<strong>Invest Tools</strong> è una piattaforma serverless di intelligence finanziaria personale pensata per le decisioni di investimento quotidiane. Ogni sera dopo la chiusura dei mercati (alle <strong>19:00 EST</strong>), le <strong>GitHub Actions</strong> pianificate avviano una pipeline Python automatizzata che interroga dati di mercato gratuiti tramite Yahoo Finance, calcola matrici di rendimento su più periodi per una watchlist personalizzata di oltre 30 titoli, genera raccomandazioni IA con <strong>Google Gemini</strong> e invia briefing HTML responsive direttamente via email.",
+      "featuresTitle": "Funzionalità e moduli principali",
+      "features": [
+        {
+          "title": "📊 Matrice azionaria multi-periodo",
+          "description": "Monitora oltre 30 titoli sulle borse statunitensi e canadesi (TSX, TSX-V) su 5 periodi (<strong>1 giorno</strong>, <strong>1 settimana</strong>, <strong>1 mese</strong>, <strong>3 mesi</strong>, <strong>da inizio anno</strong>), confrontando l'Alpha con S&amp;P 500, TSX Composite e Nasdaq 100."
+        },
+        {
+          "title": "⚡ Consulente IA Google Gemini",
+          "description": "Analizza le tabelle per individuare i titoli con il maggiore slancio, i possibili rimbalzi da ipervenduto e i fattori di rischio, formulando una checklist operativa per il giorno successivo con fallback su più modelli e tentativi esponenziali integrati."
+        },
+        {
+          "title": "💱 Matrice Forex multi-valuta",
+          "description": "Calcola matrici complete di cambi incrociati in tempo reale tra <strong>EUR</strong>, <strong>CAD</strong> e <strong>USD</strong> con intervalli a 52 settimane, conversioni rapide standard e analisi macro delle banche centrali."
+        },
+        {
+          "title": "🕒 Automazione pianificata a costo zero",
+          "description": "Architettura completamente serverless che sfrutta i cron job di GitHub Actions, i dati pubblici di Yahoo Finance e il livello gratuito di Google AI Studio per funzionare ogni giorno senza costi di hosting o di API."
+        }
+      ],
+      "architectureTitle": "Architettura del sistema",
+      "privateNote": "🔒 Repository privato: il codice sorgente di questo progetto è mantenuto in un repository privato per proteggere le configurazioni API personali, gli endpoint di invio email e le strategie della watchlist."
+    }
+  },
+  "hero": {
+    "title": "Ciao, sono Alexis Carbillet",
+    "intro": "Sono un ingegnere cloud e IA, appassionato di sistemi scalabili ed esperienze utente piacevoli.",
+    "resumeText": "Il mio curriculum professionale è disponibile",
+    "resumeLink": "qui",
+    "consultingText": "Offro anche servizi di consulenza in architettura cloud, SRE e ingegneria dell'IA. Scopri di più sui miei",
+    "consultingLink": "servizi di consulenza",
+    "githubText": "Per i più curiosi, ecco il mio",
+    "linkedinText": "e il mio",
+    "killercodaText": "Ho anche scritto diversi scenari per preparare alla certificazione CKA e per imparare a usare Linux. Ecco il mio",
+    "linksDescription": "Qui sotto trovi i miei link: nella prima riga gli altri miei siti web, nella seconda le piattaforme dove è disponibile il mio lavoro."
+  },
+  "sections": {
+    "experiences": "Esperienze:",
+    "certifications": "Certificazioni",
+    "diplomas": "Titoli di studio"
+  },
+  "experiences": [
+    {
+      "title": "Principal SRE presso ARTM",
+      "date": "2025-07",
+      "description": [
+        "Progettato una piattaforma IAM multi-ambiente su Azure e GCP con Terraform e GitHub Actions. Implementato Microsoft Entra ID, Workforce Identity Federation e Google Cloud IAM per applicare rigorosamente il principio del privilegio minimo.",
+        "Progettato e distribuito uno strumento di monitoraggio unificato che copre GitHub, Azure Sentinel, BitLocker, Entra ID e Google Cloud Security Command Center (SCC), accelerando notevolmente il rilevamento delle minacce aziendali.",
+        "Progettato una piattaforma di sicurezza multi-ambiente su Azure e GCP con Terraform e GitHub Actions. Implementato Sentinel, Defender e Security Center.",
+        "Creato e distribuito un orchestratore AppSec agentico per supervisionare e semplificare lo smistamento e la risoluzione delle vulnerabilità applicative.",
+        "Sviluppato utility e strumenti di automazione su misura in Python, HTMX e Bash, eliminando colli di bottiglia ricorrenti nelle operazioni infrastrutturali."
+      ]
+    },
+    {
+      "title": "SRE presso OVHcloud",
+      "date": "2021-07",
+      "description": [
+        "Gestito l'infrastruttura di public cloud in oltre 40 regioni e 50 zone locali, con OpenStack, Kubernetes e Terraform.",
+        "Guidato numerose crisi di produzione ad alta gravità, coordinando team interfunzionali per isolare le cause e ripristinare rapidamente il servizio.",
+        "Progettato e realizzato una piattaforma di osservabilità con Prometheus, Thanos, Sentry, Percona Monitoring, OpenSearch e Grafana.",
+        "Realizzato pipeline CI/CD automatizzate e meccanismi di auto-riparazione dell'infrastruttura per mitigare i guasti più comuni e semplificare i deployment globali.",
+        "Sviluppato API interne, strumenti di sistema e database backend in Python, Go, HTMX e Bash.",
+        "Implementato modelli di IA predittiva per la pianificazione della capacità e la previsione dei guasti hardware. Addestrato un LLM sulla documentazione interna."
+      ]
+    },
+    {
+      "title": "ML engineer presso Ice Gateway GmbH",
+      "date": "2017-09",
+      "description": [
+        "Progettato ICEsecure, un sistema di riconoscimento facciale multi-camera a bassa latenza basato su TensorFlow e distribuito all'edge tramite GCP per la gestione degli accessi.",
+        "Gestito sprint di sviluppo interfunzionali, traducendo gli obiettivi di business in traguardi tecnici e riferendo i progressi alla direzione.",
+        "Guidato integrazioni strategiche presso i clienti e dimostrazioni tecniche di vendita, presentando funzionalità avanzate di IA a dirigenti non tecnici.",
+        "Progettato ICEassist, un sistema di riconoscimento vocale basato sull'IA installato nei trasporti pubblici per migliorare l'accessibilità per centinaia di utenti con disabilità; pubblicato con successo su App Store e Google Play."
+      ]
+    },
+    {
+      "title": "Sysadmin presso Ice Gateway GmbH",
+      "date": "2015-10",
+      "description": [
+        "Amministrato e mantenuto l'infrastruttura server locale, garantendo alta disponibilità e sicurezza della rete aziendale.",
+        "Realizzato dashboard di visualizzazione dati a bassa latenza per i clienti, alimentate da flussi di sensori IoT per fornire telemetria aziendale in tempo reale.",
+        "Guidato la riprogettazione completa e lo sviluppo continuo dei principali siti web aziendali, configurando l'ottimizzazione per i motori di ricerca con una crescita misurabile del traffico."
+      ]
+    }
+  ],
+  "training": {
+    "ckaHeader": "Formazione CKA su Killercoda:",
+    "linuxHeader": "Formazione Linux su Killercoda:",
+    "cka": {
+      "description": "Scenari pratici di Kubernetes per prepararsi alla certificazione CKA.",
+      "configmaps": "Esercizio CKA: ConfigMap e Secret",
+      "hpa": "Esercizio CKA: Horizontal Pod Autoscaler (HPA)",
+      "networkPolicies": "Esercizio CKA: Network Policy",
+      "nodeMaintenance": "Esercizio CKA: Manutenzione dei nodi",
+      "pvc": "Esercizio CKA: Persistent Volume e PVC",
+      "podDebugging": "Esercizio CKA: Debug dei pod",
+      "rbac": "Esercizio CKA: RBAC (controllo degli accessi basato sui ruoli)",
+      "rollingUpdates": "Esercizio CKA: Rolling update e rollback",
+      "serviceNotRouting": "Esercizio CKA: Service che non instrada il traffico",
+      "cronJob": "Esercizio CKA: Risoluzione problemi dei CronJob",
+      "resourceQuotas": "Esercizio CKA: Resource Quota e LimitRange",
+      "storageClasses": "Esercizio CKA: Risoluzione problemi di StorageClass e PVC",
+      "ingress": "Esercizio CKA: Risoluzione problemi di Ingress"
+    },
+    "linux": {
+      "description": "Scenari pratici di risoluzione problemi e amministrazione Linux.",
+      "systemdDebug": "Esercizio Linux: Debug dei servizi systemd",
+      "userGroupPermissions": "Esercizio Linux: Problemi di utenti, gruppi e permessi",
+      "diskLogManagement": "Esercizio Linux: Disco pieno e gestione dei log",
+      "processLimits": "Esercizio Linux: Gestione dei processi e limiti delle risorse",
+      "cronJob": "Esercizio Linux: Risoluzione problemi dei cron job",
+      "disks": "Esercizio Linux: Montaggio dei dischi",
+      "sed": "Esercizio Linux: Trasformazione del testo con sed",
+      "network": "Esercizio Linux: Risoluzione problemi dei servizi di rete",
+      "sshHardening": "Esercizio Linux: Hardening SSH e audit di sicurezza",
+      "logMining": "Esercizio Linux: Analisi dei log con grep e awk",
+      "firewallTroubleshooting": "Esercizio Linux: Risoluzione problemi del firewall",
+      "backupRestore": "Esercizio Linux: Risoluzione problemi di backup e ripristino"
+    },
+    "desc": {
+      "cka": {
+        "configmaps": "Esegui il debug e risolvi i problemi di ConfigMap e Secret.",
+        "hpa": "Configura l'Horizontal Pod Autoscaling.",
+        "networkPolicies": "Implementa network policy per controllare il traffico dei pod.",
+        "nodeMaintenance": "Esercitati con il drain e la manutenzione dei nodi.",
+        "pvc": "Lavora con persistent volume e claim.",
+        "podDebugging": "Risolvi i problemi dei pod e analizza i log.",
+        "rbac": "Esercitati con il controllo degli accessi basato sui ruoli.",
+        "rollingUpdates": "Esegui rolling update e rollback.",
+        "serviceNotRouting": "Esegui il debug dei service e dei problemi di connettività.",
+        "cronJob": "Crea e gestisci i CronJob.",
+        "resourceQuotas": "Applica quote e limiti alle risorse.",
+        "storageClasses": "Diagnostica i problemi di binding tra StorageClass e PVC con un PersistentVolume statico.",
+        "ingress": "Risolvi i problemi di instradamento Ingress e del controller."
+      },
+      "linux": {
+        "systemdDebug": "Risolvi i problemi ed esegui il debug dei servizi systemd.",
+        "userGroupPermissions": "Correggi i problemi di permessi di utenti e gruppi.",
+        "diskLogManagement": "Gestisci i log e l'utilizzo del disco.",
+        "processLimits": "Analizza i limiti delle risorse dei processi.",
+        "cronJob": "Esegui il debug dei cron job e della pianificazione.",
+        "disks": "Lavora con il montaggio dei dischi e i filesystem.",
+        "sed": "Esercitati con le trasformazioni di file tramite sed.",
+        "network": "Risolvi i problemi di servizi e configurazioni di rete.",
+        "sshHardening": "Migliora la configurazione e la sicurezza di SSH.",
+        "logMining": "Estrai informazioni utili dai log.",
+        "firewallTroubleshooting": "Ripara le regole del firewall che bloccano i servizi locali.",
+        "backupRestore": "Risolvi i problemi degli script di backup ed esegui il ripristino dei dati."
+      }
+    }
+  },
+  "podcast": {
+    "aiHeader": "IA per tutti:",
+    "spotifyDescription": "Scopri la serie completa su Spotify: basi dell'IA, storia, applicazioni, rischi e tendenze future.",
+    "currentlyListening": "Stai ascoltando",
+    "ai": {
+      "podcast1": "Episodio 1: Che cos'è davvero l'Intelligenza Artificiale?",
+      "podcast2": "Episodio 2: Breve storia dell'IA",
+      "podcast3": "Episodio 3: Come impara l'IA",
+      "podcast4": "Episodio 4: L'IA nella vita quotidiana",
+      "podcast5": "Episodio 5: Benefici e rischi dell'IA",
+      "podcast6": "Episodio 6: IA generativa – Il lato creativo",
+      "podcast7": "Episodio 7: L'IA nel mondo",
+      "podcast8": "Episodio 8: Il futuro dell'IA: cosa ci aspetta?"
+    },
+    "cloudHeader": "Hyperscaler Showdown:",
+    "spotifyDescriptionCloud": "Ascolta Hyperscaler Showdown su Spotify: strategie degli hyperscaler, confronti tra provider cloud e dibattiti sull'infrastruttura moderna.",
+    "currentlyListeningCloud": "Stai ascoltando",
+    "cloud": {
+      "podcast1": "Episodio 1: Il motore di calcolo",
+      "podcast2": "Episodio 2: Il data lake moderno",
+      "podcast3": "Episodio 3: IA e machine learning",
+      "podcast4": "Episodio 4: La spina dorsale dell'impresa",
+      "podcast5": "Episodio 5: Kubernetes gestito",
+      "podcast6": "Episodio 6: Rete globale ed edge",
+      "podcast7": "Episodio 7: La crisi d'identità",
+      "podcast8": "Episodio 8: Lo scudo della sicurezza",
+      "podcast9": "Episodio 9: La corsa quantistica",
+      "podcast10": "Episodio 10: Cloud sovrani e conformità"
+    }
+  },
+  "diplomas": [
+    {
+      "title": "Master in IA e Data Science",
+      "issuer": "IMT Mines Alès",
+      "url": "https://www.imt-mines-ales.fr/en"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Meta Android Developer",
+      "issuer": "Meta",
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/2QRFZWI6SKK8"
+    },
+    {
+      "title": "Meta Front-End Developer",
+      "issuer": "Meta",
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/AKWNTQX58XTD"
+    },
+    {
+      "title": "Azure Fundamentals",
+      "issuer": "Microsoft Azure",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification"
+    },
+    {
+      "title": "Cloud Digital Leader",
+      "issuer": "Google Cloud Platform",
+      "url": "https://cloud.google.com/learn/certification/cloud-digital-leader?hl=fr"
+    },
+    {
+      "title": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/5ffbeedbd537410a9cd0f1e4ed1956bc"
+    },
+    {
+      "title": "Google Cybersecurity Professional",
+      "issuer": "Google",
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/4G8V8SJ8KL43"
+    },
+    {
+      "title": "Certified Kubernetes Administrator",
+      "issuer": "Cloud Native Computing Foundation",
+      "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/"
+    },
+    {
+      "title": "Crittografia",
+      "issuer": "Stanford University",
+      "url": "https://www.coursera.org/account/accomplishments/verify/8WBQFLPL2ZAX"
+    },
+    {
+      "title": "Generative AI Leader",
+      "issuer": "Google Cloud Platform",
+      "url": "https://cloud.google.com/learn/certification/generative-ai-leader"
+    }
+  ],
+  "websites": {
+    "header": "I miei siti web",
+    "description": "Esplora i miei siti web dedicati a interessi e ambiti di competenza diversi.",
+    "blog": {
+      "title": "Blog tecnico",
+      "description": "Un blog tecnico con articoli su programmazione, IA, data engineering, grafica 3D, microservizi e altro."
+    },
+    "cats": {
+      "title": "Sito sui gatti",
+      "description": "Dedicato agli amanti dei gatti, con informazioni sulle razze, curiosità, articoli e una galleria di foto."
+    },
+    "coding": {
+      "title": "Progetti di programmazione",
+      "description": "Vetrina di progetti personali in Python, JavaScript, Go e altro, su IA, dati, amministrazione di sistemi e app Android."
+    },
+    "electricity": {
+      "title": "Guida all'elettricità",
+      "description": "Risorsa didattica su elettricità, circuiti e concetti di ingegneria elettrica."
+    },
+    "hardware": {
+      "title": "Hardware e server",
+      "description": "Informazioni e guide su hardware, server e gestione dell'infrastruttura."
+    }
+  },
+  "overviews": {
+    "education": {
+      "header": "Formazione accademica",
+      "subtitle": "Il mio percorso di studi e le mie certificazioni.",
+      "certifications": "Le mie certificazioni professionali sul cloud e altro.",
+      "diplomas": "I miei titoli di studio accademici."
+    },
+    "podcasts": {
+      "header": "Podcast",
+      "subtitle": "Ascolta i miei podcast su vari argomenti."
+    },
+    "projects": {
+      "header": "Progetti",
+      "subtitle": "Una vetrina dei miei progetti e contributi.",
+      "android": "Raccolta di applicazioni mobili, inclusi progetti Android nativi e Flutter archiviati.",
+      "docker": "Immagini Docker per lo sviluppo e la data science. Il codice si trova in un repository GitHub privato.",
+      "firefox": "Estensioni e componenti aggiuntivi per Mozilla Firefox. Il codice si trova in un repository GitHub privato.",
+      "helm": "Chart Helm di Kubernetes per il deployment.",
+      "scripts": "Script utili in vari linguaggi.",
+      "vscode": "Estensioni per Visual Studio Code.",
+      "aiNewsletter": "Newsletter generate dall'IA su cloud, Kubernetes, Linux, Python, hardware e altro, prodotte automaticamente.",
+      "investTools": "Briefing giornaliero automatizzato sul mercato azionario e matrice di conversione Forex basati su Yahoo Finance e Google Gemini AI."
+    },
+    "training": {
+      "header": "Formazione",
+      "subtitle": "Scenari di formazione interattivi per preparare le certificazioni.",
+      "cka": "Scenari di formazione per la certificazione Certified Kubernetes Administrator.",
+      "linux": "Scenari di formazione sull'amministrazione di sistemi Linux."
+    }
+  },
+  "consulting": {
+    "metaTitle": "Servizi di consulenza",
+    "metaDescription": "Servizi di consulenza Principal SRE, infrastruttura multi-cloud e ingegneria dell'IA di Alexis Carbillet. Contattami su LinkedIn.",
+    "badge": "Disponibile per progetti selezionati di consulenza",
+    "heroTitle": "Consulenza in infrastruttura cloud, SRE e ingegneria dell'IA",
+    "heroSubtitle": "Aiuto team di ingegneria e aziende a costruire piattaforme multi-cloud resilienti, osservabilità aziendale, sicurezza cloud solida e automazione con IA agentica.",
+    "ctaLinkedIn": "Contattami su LinkedIn",
+    "ctaGitHub": "Esplora il mio GitHub",
+    "stats": {
+      "experience": "10+ anni",
+      "experienceLabel": "Di esperienza in sistemi e software",
+      "regions": "40+ regioni",
+      "regionsLabel": "Regioni di public cloud e 50 zone locali gestite",
+      "certifications": "9 certificazioni",
+      "certificationsLabel": "Cloud, Kubernetes (CKA), sicurezza e IA",
+      "education": "Laurea magistrale",
+      "educationLabel": "Master in IA e Data Science (IMT Mines Alès)"
+    },
+    "servicesTitle": "Servizi e competenze di consulenza",
+    "servicesSubtitle": "Leadership tecnica operativa e consulenza strategica su misura per la tua infrastruttura e i tuoi obiettivi di business.",
+    "services": [
+      {
+        "id": "cloud-iac",
+        "title": "Architettura multi-cloud e Infrastructure as Code",
+        "tagline": "Infrastruttura multi-cloud scalabile, ripetibile ed economica.",
+        "description": "Progettare, migrare e modernizzare l'infrastruttura cloud su Azure, GCP, AWS e OVHcloud, con Terraform, Helm e GitOps per ambienti sicuri e dichiarativi.",
+        "deliverables": [
+          "Landing zone multi-cloud e architettura di base",
+          "Moduli Terraform e OpenStack / Kubernetes pronti per la produzione",
+          "Strategie di migrazione e passaggi senza interruzioni",
+          "Audit dei costi dell'infrastruttura e ottimizzazione delle risorse"
+        ],
+        "tags": ["Terraform", "Kubernetes", "AWS", "Azure", "GCP", "OVHcloud", "OpenStack"]
+      },
+      {
+        "id": "sre-observability",
+        "title": "Site Reliability Engineering e osservabilità",
+        "tagline": "Telemetria aziendale, auto-riparazione proattiva e operazioni ad alta disponibilità.",
+        "description": "Progettare e distribuire piattaforme di monitoraggio unificate per metriche, tracce e log distribuiti. Definire la governance SLO/SLI, i playbook di gestione delle crisi e la correzione automatizzata.",
+        "deliverables": [
+          "Piattaforme di osservabilità full-stack (Prometheus, Thanos, Grafana, OpenSearch)",
+          "Tracciamento degli errori e profiling delle applicazioni (Sentry, Pyrra, Percona)",
+          "Gestione delle crisi di produzione e playbook di risposta agli incidenti",
+          "Meccanismi di auto-riparazione dell'infrastruttura e chaos testing automatizzato"
+        ],
+        "tags": ["Prometheus", "Thanos", "Grafana", "OpenSearch", "Sentry", "Pyrra", "SLO / SLIs"]
+      },
+      {
+        "id": "security-iam",
+        "title": "Sicurezza cloud aziendale e governance IAM",
+        "tagline": "Architettura zero trust, federazione delle identità e rilevamento automatico delle minacce.",
+        "description": "Implementare la gestione delle identità e degli accessi su più ambienti con il principio del privilegio minimo, un monitoraggio di sicurezza unificato e lo smistamento automatico delle vulnerabilità.",
+        "deliverables": [
+          "IAM multi-cloud e Workforce Identity Federation (Entra ID + GCP IAM)",
+          "SIEM e monitoraggio di sicurezza unificati (Azure Sentinel, SCC, Defender)",
+          "Workflow agentici AppSec di smistamento e correzione automatica delle vulnerabilità",
+          "Conformità zero trust, preparazione agli audit e gestione dei segreti"
+        ],
+        "tags": ["Entra ID", "GCP IAM", "Azure Sentinel", "Defender", "SCC", "AppSec", "Zero Trust"]
+      },
+      {
+        "id": "ai-automation",
+        "title": "IA agentica e ingegneria del machine learning",
+        "tagline": "Soluzioni di IA generativa, orchestrazione di LLM e intelligenza predittiva.",
+        "description": "Sfruttare l'IA/ML moderna per risolvere veri colli di bottiglia aziendali: dai workflow agentici intelligenti agli assistenti documentali con LLM, fino alla visione artificiale all'edge e alla previsione della capacità.",
+        "deliverables": [
+          "Orchestratori agentici su misura e automazione di workflow LLM (Gemini, Claude, GPT)",
+          "Modelli di IA predittiva per la capacità dell'infrastruttura e la previsione delle anomalie",
+          "Sistemi di IA all'edge (elaborazione audio/vocale, visione artificiale a bassa latenza)",
+          "Pipeline di data science, analisi finanziaria e strumenti di market intelligence"
+        ],
+        "tags": ["GenAI", "LLMs", "Gemini AI", "Predictive ML", "Edge AI", "Python", "Data Science"]
+      },
+      {
+        "id": "devops-cicd",
+        "title": "Automazione DevOps e strumenti di piattaforma su misura",
+        "tagline": "Eliminare il lavoro operativo ripetitivo con utility su misura e pipeline serverless.",
+        "description": "Costruire piattaforme interne per sviluppatori (IDP), pipeline CI/CD automatizzate e strumenti operativi su misura con linguaggi moderni e runtime serverless.",
+        "deliverables": [
+          "Workflow GitHub Actions aziendali e pipeline di rilascio automatizzate",
+          "API interne e strumenti per sviluppatori su misura (Python, Go, HTMX, Bash)",
+          "Containerizzazione (Docker multi-stage) e packaging Helm",
+          "Automazione serverless basata su eventi e pipeline cron"
+        ],
+        "tags": ["GitHub Actions", "Python", "Go", "HTMX", "Bash", "Docker", "Helm"]
+      },
+      {
+        "id": "audits-advisory",
+        "title": "Audit tecnici, revisioni di architettura e mentoring",
+        "tagline": "Valutazioni indipendenti e roadmap concrete per la leadership tecnica.",
+        "description": "Revisioni tecniche approfondite di architetture cloud esistenti, colli di bottiglia di affidabilità, postura di sicurezza e flussi di lavoro, con roadmap chiare per la direzione e per i team.",
+        "deliverables": [
+          "Audit completi di resilienza e scalabilità dell'infrastruttura",
+          "Analisi delle lacune di affidabilità e preparazione al disaster recovery",
+          "Mentoring tecnico e formazione pratica su SRE / Kubernetes",
+          "SRE frazionale / consulenza tecnica per la direzione"
+        ],
+        "tags": ["Architecture Review", "Reliability Audit", "Mentorship", "Disaster Recovery", "Tech Advisory"]
+      }
+    ],
+    "processTitle": "Come lavoriamo insieme",
+    "processSubtitle": "Un approccio di consulenza strutturato e trasparente, pensato per offrire un valore tecnico rapido e misurabile.",
+    "processSteps": [
+      {
+        "step": "01",
+        "title": "Analisi e perimetro",
+        "description": "Primo confronto su LinkedIn o in videochiamata per valutare le sfide tecniche, lo stato dell'architettura, le tempistiche e gli obiettivi strategici."
+      },
+      {
+        "step": "02",
+        "title": "Strategia tecnica",
+        "description": "Elaborazione di una proposta su misura, di una roadmap architetturale, dei deliverable e delle tappe con criteri di successo chiari."
+      },
+      {
+        "step": "03",
+        "title": "Esecuzione e consegna",
+        "description": "Ingegneria operativa diretta, consegna del codice (Terraform, CI/CD, Python/Go), rilascio dell'infrastruttura e aggiornamenti trasparenti sullo stato."
+      },
+      {
+        "step": "04",
+        "title": "Verifica e trasferimento di competenze",
+        "description": "Validazione sulle metriche di osservabilità, documentazione completa e sessioni di trasferimento di competenze per il team interno."
+      }
+    ],
+    "contactBox": {
+      "title": "Pronto a parlare del tuo progetto?",
+      "description": "Che tu abbia bisogno di rinnovare l'infrastruttura, di una soluzione di automazione con IA o di un consulente SRE frazionale, contattami su LinkedIn per capire come posso aiutarti.",
+      "linkedinButton": "Contattami su LinkedIn",
+      "githubButton": "Vedi il profilo GitHub"
+    }
+  },
+  "resume": {
+    "metaTitle": "Curriculum - Esperienze, formazione e certificazioni",
+    "metaDescription": "Scopri il curriculum di Alexis Carbillet: esperienza come Principal SRE e ingegnere IA, Master in IA e Data Science e certificazioni cloud verificate.",
+    "header": "Curriculum",
+    "subtitle": "Esperienza professionale, percorso accademico e certificazioni verificate",
+    "sections": {
+      "summary": "Profilo professionale",
+      "experience": "Esperienza professionale",
+      "education": "Formazione e titoli di studio",
+      "certifications": "Certificazioni e attestati"
+    },
+    "filterByIssuer": "Filtra le certificazioni per ente:",
+    "allIssuers": "Tutti gli enti",
+    "contactCta": "Vuoi lavorare insieme? Scopri i miei",
+    "contactCtaLink": "servizi di consulenza",
+    "orConnect": "oppure contattami su"
+  },
+  "homelab": {
+    "header": "Homelab",
+    "summary": "Un homelab Kubernetes a nodo singolo, cifrato e a basso consumo, gestito interamente con Ansible e GitOps, con auto-riparazione, IA locale e app su misura.",
+    "description": "Un homelab completamente realizzato e operativo su un mini PC Lenovo e un Raspberry Pi, organizzato per ambito.",
+    "categories": {
+      "host": {
+        "title": "Hardware e host",
+        "summary": "Mini PC Lenovo con Ubuntu Server cifrato e protetto.",
+        "text": "Il cluster gira su un unico Lenovo ThinkCentre M75q-1 Tiny, un PC silenzioso che consuma circa 35 W. Ubuntu Server LTS è installato con la cifratura completa del disco LUKS, e Clevis con Tang sblocca il disco automaticamente sulla rete di casa. L'host è protetto con accesso SSH solo tramite chiavi, firewall UFW, aggiornamenti di sicurezza automatici e un watchdog systemd che lo riavvia in caso di blocco."
+      },
+      "raspberry": {
+        "title": "Raspberry Pi",
+        "summary": "Pi Zero W con Pi-hole, Unbound con DNSSEC e una VPN.",
+        "text": "Un Raspberry Pi Zero W funge da piccolo nodo di supporto, tenuto fuori da Kubernetes per evitare dipendenze circolari. Esegue Pi-hole per il blocco della pubblicità e il DNS locale, affiancato da Unbound come resolver ricorsivo con validazione DNSSEC, così le query DNS non dipendono da alcun provider esterno. Ospita anche la VPN WireGuard e il server Tang che sblocca il disco cifrato dell'host principale, il tutto configurato come codice con Ansible."
+      },
+      "gitops": {
+        "title": "Kubernetes e GitOps",
+        "summary": "K3s installato con Ansible, poi gestito interamente da Git.",
+        "text": "Ansible prepara l'host, installa K3s e inizializza Argo CD una sola volta. Da quel momento Argo CD gestisce tutto da Git, compresi i propri aggiornamenti, con una struttura App-of-Apps. Tutte le app su misura condividono un unico chart Helm riutilizzabile, Argo CD Image Updater distribuisce le nuove versioni e Sealed Secrets conserva i segreti in modo sicuro nel repository."
+      },
+      "networking": {
+        "title": "Rete",
+        "summary": "Rete eBPF, DNS privato e autenticazione dei dispositivi con mTLS.",
+        "text": "Cilium sostituisce la rete predefinita di Kubernetes con eBPF e applica regole di rete tra i namespace. Traefik espone i servizi su un dominio privato, con certificati emessi dalla CA interna di cert-manager e record DNS inviati a Pi-hole da External-DNS. Solo i nostri telefoni e portatili possono connettersi: l'accesso richiede un certificato client mTLS e l'accesso remoto passa da Tailscale, senza porte aperte."
+      },
+      "observability": {
+        "title": "Osservabilità",
+        "summary": "Metriche, log, allerte e dashboard come codice.",
+        "text": "VictoriaMetrics e VictoriaLogs raccolgono metriche e log dal cluster, dal Raspberry Pi e persino dalla TV, usando molta meno memoria di uno stack Prometheus classico. vmalert valuta le regole di allerta e Alertmanager invia le notifiche al mio telefono. Ogni dashboard Grafana è versionata in Git e Hubble mostra il traffico di rete visto da Cilium."
+      },
+      "security": {
+        "title": "Sicurezza",
+        "summary": "Sicurezza a runtime, scansione delle vulnerabilità e attestazione della supply chain.",
+        "text": "La sicurezza è organizzata a livelli, dalla build all'esecuzione. Le attestazioni in-toto dimostrano la provenienza di ogni immagine container e Trivy Operator analizza le immagini in esecuzione alla ricerca di vulnerabilità. Falco e Tetragon osservano le chiamate di sistema con eBPF per rilevare comportamenti sospetti, mentre i Pod Security Standards e le regole di rete di Cilium isolano i carichi di lavoro."
+      },
+      "selfhealing": {
+        "title": "Auto-riparazione",
+        "summary": "Workflow basati su eventi che risolvono da soli i problemi più comuni.",
+        "text": "Le allerte attivano Argo Events, che avvia Argo Workflows per risolvere automaticamente i problemi più comuni: pod bloccati, disco pieno, connessione Wi-Fi persa. Gli incidenti sono gestiti su tre livelli di escalation: risolti in silenzio, notifica arricchita, oppure allerta immediata per eventi critici o di sicurezza. Ogni runbook e procedura è documentato in un repository dedicato, homelab-docs."
+      },
+      "ai": {
+        "title": "IA",
+        "summary": "Un modello Ollama locale che analizza le allerte usando i runbook dell'homelab.",
+        "text": "Quando un workflow non riesce a risolvere un problema da solo, subentra un piccolo modello locale servito da Ollama. Legge l'allerta, consulta il runbook corrispondente in homelab-docs e riassume i tentativi fatti prima di inviare la notifica al mio telefono. Tutto gira in locale sulla stessa macchina e il modello viene scaricato dalla memoria quando non è in uso."
+      },
+      "backups": {
+        "title": "Backup",
+        "summary": "Backup restic cifrati ogni notte, verificati con prove di ripristino.",
+        "text": "Ogni notte restic crea snapshot cifrati dei dati delle applicazioni ed elimina quelli vecchi per restare nello spazio dell'SSD locale. Le app usano SQLite e i dati vengono scritti correttamente prima dell'arresto di un pod. I backup restano rigorosamente in locale e i ripristini vengono provati regolarmente."
+      },
+      "apps": {
+        "title": "App su misura",
+        "summary": "App fatte in casa per ricette, note, diario, allenamenti, viaggi e altro.",
+        "text": "Una dashboard di casa dà accesso a una serie di app create per la nostra famiglia: ricette, una biblioteca personale e un inventario della casa, note condivise, un diario mensile, un quaderno di allenamento, una cronologia della carriera, una lista dei desideri, una mappa dei viaggi e un tracker per una serie TV. Ogni app ha il proprio repository, viene compilata da GitHub Actions e pubblicata su GHCR. Tutte girano come container non root con SQLite ed espongono metriche e log strutturati."
+      }
+    }
+  },
+  "teaching": {
+    "description": "Scenari di formazione interattivi e podcast per imparare cloud, Kubernetes, Linux e IA."
+  },
+  "aiProjects": {
+    "header": "IA",
+    "description": "Progetti realizzati con l'intelligenza artificiale: newsletter automatizzate e strumenti di investimento."
+  },
+  "archive": {
+    "header": "Archivio",
+    "summary": "Progetti passati: siti web, strumenti DevOps e app Android.",
+    "description": "Progetti non più sviluppati attivamente ma ancora disponibili.",
+    "websites": {
+      "title": "Siti web",
+      "description": "Blog e siti su tecnologia, gatti, programmazione, elettricità e hardware."
+    },
+    "devops": {
+      "title": "DevOps",
+      "description": "Immagini Docker, chart Helm, estensioni per browser ed editor, e script."
+    },
+    "android": {
+      "title": "Android",
+      "description": "Applicazioni mobili Android native e Flutter."
+    }
+  }
+}
