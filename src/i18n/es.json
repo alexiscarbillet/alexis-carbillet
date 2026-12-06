@@ -121,12 +121,14 @@
         "Seguimiento automatizado de historial para evitar temas duplicados"
       ],
       "conclusion": "Este proyecto demuestra aplicaciones avanzadas de IA en múltiples dominios, combinando integración de API en tiempo real, análisis de mercado y creación de contenido inteligente para ofrecer información especializada a profesionales y entusiastas en infraestructura en la nube, Linux, SQL, scripting, electrónica, hardware e inversión en coleccionables.",
-      "privateNote": "🔒 El código fuente es actualmente privado."
+      "sourceNote": "🔓 El código fuente es público en GitHub.",
+      "sourceLink": "Ver en GitHub"
     },
     "investTools": {
       "title": "Invest Tools",
       "subtitle": "Informe diario automatizado del mercado de valores y matriz de conversión Forex, impulsados por Yahoo Finance y Google Gemini AI.",
-      "privateLabel": "Repositorio Privado",
+      "sourceLabel": "Código abierto",
+      "sourceLink": "Ver en GitHub",
       "overviewTitle": "Descripción del Proyecto",
       "overview": "<strong>Invest Tools</strong> es una plataforma personal de inteligencia financiera sin servidor diseñada para la toma de decisiones de inversión diaria. Cada tarde después del cierre del mercado (a las <strong>7:00 PM EST</strong>), las <strong>GitHub Actions</strong> programadas activan un pipeline Python automatizado que consulta datos de mercado 100% gratuitos a través de Yahoo Finance, calcula matrices de rendimiento multi-período sobre una lista de seguimiento personalizada de 30+ acciones, genera recomendaciones de IA a través de <strong>Google Gemini</strong> y entrega informes HTML responsivos directamente al correo electrónico.",
       "featuresTitle": "Características y Módulos Clave",
@@ -149,7 +151,7 @@
         }
       ],
       "architectureTitle": "Arquitectura del Sistema",
-      "privateNote": "🔒 Repositorio Privado: El código fuente de este proyecto se mantiene en un repositorio privado para proteger las configuraciones de API personales, los puntos de entrega por correo electrónico y las estrategias de lista de seguimiento personalizadas."
+      "sourceNote": "🔓 Código abierto: el código es público en GitHub. Las claves de API y la configuración del correo se guardan en los secretos de GitHub Actions, nunca en el repositorio."
     }
   },
   "hero": {

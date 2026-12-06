@@ -121,12 +121,14 @@
         "Suivi automatisé de l'historique pour éviter les sujets dupliqués"
       ],
       "conclusion": "Ce projet démontre des applications avancées de l'IA dans plusieurs domaines, combinant l'intégration API en temps réel, l'analyse de marché, et la création de contenu intelligent pour fournir des insights spécialisés aux professionnels et passionnés dans l'infrastructure cloud, Linux, SQL, les scripts, l'électronique, le matériel informatique, et l'investissement en objets de collection.",
-      "privateNote": "🔒 Le code source est actuellement privé."
+      "sourceNote": "🔓 Le code source est public sur GitHub.",
+      "sourceLink": "Voir sur GitHub"
     },
     "investTools": {
       "title": "Invest Tools",
       "subtitle": "Briefing quotidien automatisé des marchés boursiers et matrice de conversion Forex, alimentés par Yahoo Finance et Google Gemini AI.",
-      "privateLabel": "Référentiel Privé",
+      "sourceLabel": "Open source",
+      "sourceLink": "Voir sur GitHub",
       "overviewTitle": "Présentation du Projet",
       "overview": "<strong>Invest Tools</strong> est une plateforme personnelle d'intelligence financière sans serveur conçue pour la prise de décision d'investissement quotidienne. Chaque soir après la clôture des marchés (à <strong>19h00 EST</strong>), des <strong>GitHub Actions</strong> planifiées déclenchent un pipeline Python automatisé qui interroge des données de marché 100 % gratuites via Yahoo Finance, calcule des matrices de rendement multi-périodes sur une liste de surveillance personnalisée de 30+ actions, génère des recommandations IA via <strong>Google Gemini</strong>, et livre des briefings HTML réactifs directement par e-mail.",
       "featuresTitle": "Fonctionnalités & Modules Clés",
@@ -149,7 +151,7 @@
         }
       ],
       "architectureTitle": "Architecture du Système",
-      "privateNote": "🔒 Référentiel Privé : Le code source de ce projet est conservé dans un référentiel privé pour protéger les configurations d'API personnelles, les points de livraison par e-mail et les stratégies de liste de surveillance personnalisées."
+      "sourceNote": "🔓 Open source : le code est public sur GitHub. Les clés d'API et les paramètres d'e-mail restent dans les secrets GitHub Actions, jamais dans le dépôt."
     }
   },
   "hero": {

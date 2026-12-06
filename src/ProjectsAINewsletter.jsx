@@ -33,8 +33,11 @@ export default function ProjectsAINewsletter() {
             <p>
               {t("projects.aiNewsletter.conclusion")}
             </p>
-            <div className="notification is-warning is-light" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginTop: '1rem' }}>
-              <span>{t("projects.aiNewsletter.privateNote")}</span>
+            <div className="notification is-success is-light" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginTop: '1rem' }}>
+              <span>{t("projects.aiNewsletter.sourceNote")}</span>
+              <a href="https://github.com/alexiscarbillet/info_invest" target="_blank" rel="noopener noreferrer">
+                {t("projects.aiNewsletter.sourceLink")}
+              </a>
             </div>
           </div>
         </div>

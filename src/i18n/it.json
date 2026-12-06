@@ -121,12 +121,14 @@
         "Cronologia automatica per evitare argomenti duplicati"
       ],
       "conclusion": "Questo progetto dimostra applicazioni avanzate dell'IA in più ambiti, combinando integrazione di API in tempo reale, analisi di mercato e creazione intelligente di contenuti per offrire approfondimenti specializzati a professionisti e appassionati di infrastruttura cloud, Linux, SQL, scripting, elettronica, hardware e investimenti in oggetti da collezione.",
-      "privateNote": "🔒 Il codice sorgente è attualmente privato."
+      "sourceNote": "🔓 Il codice sorgente è pubblico su GitHub.",
+      "sourceLink": "Vedi su GitHub"
     },
     "investTools": {
       "title": "Invest Tools",
       "subtitle": "Briefing giornaliero automatizzato sul mercato azionario e matrice di conversione Forex basati su Yahoo Finance e Google Gemini AI.",
-      "privateLabel": "Repository privato",
+      "sourceLabel": "Open source",
+      "sourceLink": "Vedi su GitHub",
       "overviewTitle": "Panoramica del progetto",
       "overview": "<strong>Invest Tools</strong> è una piattaforma serverless di intelligence finanziaria personale pensata per le decisioni di investimento quotidiane. Ogni sera dopo la chiusura dei mercati (alle <strong>19:00 EST</strong>), le <strong>GitHub Actions</strong> pianificate avviano una pipeline Python automatizzata che interroga dati di mercato gratuiti tramite Yahoo Finance, calcola matrici di rendimento su più periodi per una watchlist personalizzata di oltre 30 titoli, genera raccomandazioni IA con <strong>Google Gemini</strong> e invia briefing HTML responsive direttamente via email.",
       "featuresTitle": "Funzionalità e moduli principali",
@@ -149,7 +151,7 @@
         }
       ],
       "architectureTitle": "Architettura del sistema",
-      "privateNote": "🔒 Repository privato: il codice sorgente di questo progetto è mantenuto in un repository privato per proteggere le configurazioni API personali, gli endpoint di invio email e le strategie della watchlist."
+      "sourceNote": "🔓 Open source: il codice è pubblico su GitHub. Le chiavi API e le impostazioni email restano nei secret di GitHub Actions, mai nel repository."
     }
   },
   "hero": {

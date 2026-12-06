@@ -121,12 +121,14 @@
         "Automated history tracking to avoid duplicate topics"
       ],
       "conclusion": "This project demonstrates advanced applications of AI across multiple domains, combining real-time API integration, market analysis, and intelligent content creation to deliver specialized insights for professionals and enthusiasts in cloud infrastructure, Linux, SQL, scripting, electronics, hardware, and collectibles investment.",
-      "privateNote": "🔒 The source code is currently private."
+      "sourceNote": "🔓 The source code is public on GitHub.",
+      "sourceLink": "View on GitHub"
     },
     "investTools": {
       "title": "Invest Tools",
       "subtitle": "Automated Daily Stock Market Briefing & Forex Conversion Matrix powered by Yahoo Finance and Google Gemini AI.",
-      "privateLabel": "Private Repository",
+      "sourceLabel": "Open Source",
+      "sourceLink": "View on GitHub",
       "overviewTitle": "Project Overview",
       "overview": "<strong>Invest Tools</strong> is a serverless personal financial intelligence platform designed for daily investment decision-making. Every evening after market close (at <strong>7:00 PM EST</strong>), scheduled <strong>GitHub Actions</strong> trigger an automated Python pipeline that queries 100% free market data via Yahoo Finance, computes multi-period return matrices across a custom 30+ stock watchlist, generates AI recommendations via <strong>Google Gemini</strong>, and delivers responsive HTML briefings directly to email.",
       "featuresTitle": "Key Features & Modules",
@@ -149,7 +151,7 @@
         }
       ],
       "architectureTitle": "System Architecture",
-      "privateNote": "🔒 Private Repository: The source code for this project is maintained in a private repository to protect personal API configurations, email delivery endpoints, and custom watchlist strategies."
+      "sourceNote": "🔓 Open source: the code is public on GitHub. API keys and email settings stay in GitHub Actions secrets, never in the repository."
     }
   },
   "hero": {

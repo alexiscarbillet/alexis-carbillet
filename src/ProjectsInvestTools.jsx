@@ -21,9 +21,14 @@ export default function ProjectsInvestTools() {
                         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">
                             📈 {t("projects.investTools.title")}
                         </h1>
-                        <span className="inline-flex items-center px-3 py-1 text-xs font-semibold text-amber-800 bg-amber-100 rounded-full border border-amber-300 dark:bg-amber-950 dark:text-amber-300 dark:border-amber-800">
-                            🔒 {t("projects.investTools.privateLabel")}
-                        </span>
+                        <a
+                            href="https://github.com/alexiscarbillet/invest-tools"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center px-3 py-1 text-xs font-semibold text-emerald-800 bg-emerald-100 rounded-full border border-emerald-300 hover:bg-emerald-200 dark:bg-emerald-950 dark:text-emerald-300 dark:border-emerald-800"
+                        >
+                            🔓 {t("projects.investTools.sourceLabel")}
+                        </a>
                     </div>
                     <p className="text-lg text-slate-600 dark:text-slate-300">
                         {t("projects.investTools.subtitle")}
@@ -96,9 +101,17 @@ export default function ProjectsInvestTools() {
                     </div>
                 </section>
 
-                {/* Private Repo Notice */}
-                <section className="p-4 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900 rounded-lg text-sm text-amber-800 dark:text-amber-300">
-                    {t("projects.investTools.privateNote")}
+                {/* Open Source Notice */}
+                <section className="p-4 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900 rounded-lg text-sm text-emerald-800 dark:text-emerald-300">
+                    {t("projects.investTools.sourceNote")}{" "}
+                    <a
+                        href="https://github.com/alexiscarbillet/invest-tools"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold underline"
+                    >
+                        {t("projects.investTools.sourceLink")}
+                    </a>
                 </section>
             </div>
         </>
