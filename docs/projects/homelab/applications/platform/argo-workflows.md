@@ -1,13 +1,13 @@
 ---
 title: "Argo Workflows & Events"
-description: "Runs the self-healing workflows, the AI triage and the scheduled checks."
+description: "Runs the self-healing workflows and the scheduled checks."
 ---
 
 # Argo Workflows & Events
 
 ![Argo logo](../../../../assets/logos/argo.svg){ .platform-logo }
 
-Runs the self-healing workflows, the AI triage and the scheduled checks.
+Runs the self-healing workflows and the scheduled checks.
 
 ## Key features
 

@@ -13,7 +13,7 @@ A showcase of my projects and contributions.
 
     ---
 
-    A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing, local AI and custom apps.
+    A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing and custom apps.
 
     [:octicons-arrow-right-24: Details](homelab/index.md)
 

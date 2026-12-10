@@ -1,11 +1,11 @@
 ---
 title: Homelab
-description: "A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing, local AI and custom apps."
+description: "A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing and custom apps."
 ---
 
 # Homelab
 
-A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing, local AI and 11 custom apps for our household.
+A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing and 11 custom apps for our household.
 
 ## At a glance
 
@@ -16,7 +16,7 @@ A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps
 | GitOps | Ansible for the host, Argo CD for everything in the cluster |
 | Apps | 11 household apps, certificate sign-in, no passwords |
 | Observability | VictoriaMetrics, VictoriaLogs, VictoriaTraces, Grafana, 51 alert rules |
-| Self-healing | 8 workflows triggered by alerts, plus a local LLM for triage |
+| Self-healing | 8 workflows triggered by alerts |
 | Backups | restic, local and off-site on Cloudflare R2, checked automatically |
 
 <div class="grid cards" markdown>

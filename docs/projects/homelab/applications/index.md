@@ -41,7 +41,7 @@ Built for our home, one repository each.
 | --- | --- |
 | [K3s](platform/k3s.md) | The Kubernetes distribution: a single binary, one node for the control plane and every workload. |
 | [Argo CD](platform/argo-cd.md) | GitOps controller: everything in the cluster is declared in Git and synced by Argo CD. |
-| [Argo Workflows & Events](platform/argo-workflows.md) | Runs the self-healing workflows, the AI triage and the scheduled checks. |
+| [Argo Workflows & Events](platform/argo-workflows.md) | Runs the self-healing workflows and the scheduled checks. |
 | [Cilium](platform/cilium.md) | eBPF networking: pod network, kube-proxy replacement and network policies. |
 | [Traefik](platform/traefik.md) | Ingress controller (bundled with K3s), terminating TLS and verifying client certificates. |
 | [cert-manager](platform/cert-manager.md) | Issues the lab's TLS certificates from an internal CA. |
@@ -54,7 +54,6 @@ Built for our home, one repository each.
 | [Alertmanager](platform/alertmanager.md) | Routes every alert to our phones and to the self-healing workflows. |
 | [Grafana](platform/grafana.md) | Dashboards as code, loaded from a Helm chart of JSON files. |
 | [ntfy](platform/ntfy.md) | Push notifications to our phones. |
-| [Ollama](platform/ollama.md) | A local LLM that reads alerts and runbooks and reports what to do. |
 | [Trivy Operator](platform/trivy-operator.md) | Scans every running image for vulnerabilities, misconfigurations and secrets. |
 | [Falco](platform/falco.md) | Runtime threat detection from kernel events. |
 | [Tetragon](platform/tetragon.md) | eBPF security observability: process and file events with Kubernetes context. |

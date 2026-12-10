@@ -65,7 +65,6 @@ nav = [
           { "Alertmanager" = "projects/homelab/applications/platform/alertmanager.md" },
           { "Grafana" = "projects/homelab/applications/platform/grafana.md" },
           { "ntfy" = "projects/homelab/applications/platform/ntfy.md" },
-          { "Ollama" = "projects/homelab/applications/platform/ollama.md" },
           { "Trivy Operator" = "projects/homelab/applications/platform/trivy-operator.md" },
           { "Falco" = "projects/homelab/applications/platform/falco.md" },
           { "Tetragon" = "projects/homelab/applications/platform/tetragon.md" },

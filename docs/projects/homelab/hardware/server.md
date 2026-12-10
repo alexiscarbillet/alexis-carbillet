@@ -26,6 +26,5 @@ The server is the single [K3s](../applications/platform/k3s.md) node: the contro
 - **Network and identity:** [Cilium](../applications/platform/cilium.md), [Traefik](../applications/platform/traefik.md), [cert-manager](../applications/platform/cert-manager.md) and the [nginx mTLS proxies](../applications/platform/nginx-mtls-proxies.md).
 - **Observability:** [VictoriaMetrics](../applications/platform/victoriametrics.md), [VictoriaLogs](../applications/platform/victorialogs.md), [VictoriaTraces](../applications/platform/victoriatraces.md), the [exporters](../applications/platform/exporters.md), [Alertmanager](../applications/platform/alertmanager.md), [Grafana](../applications/platform/grafana.md) and [ntfy](../applications/platform/ntfy.md).
 - **Security:** [Trivy Operator](../applications/platform/trivy-operator.md), [Falco](../applications/platform/falco.md) and [Tetragon](../applications/platform/tetragon.md).
-- **AI:** [Ollama](../applications/platform/ollama.md), for alert triage.
 - **Backups:** [restic](../applications/platform/restic.md).
 
