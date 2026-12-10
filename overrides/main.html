@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <script>
+    // The previous React site used hash URLs (/#/resume). Send them to the new pages.
+    (function () {
+      var hash = window.location.hash;
+      if (hash.indexOf("#/") !== 0) return;
+      var path = hash.slice(1).replace(/\/+$/, "");
+      var map = {
+        "": "/",
+        "/resume": "/resume/",
+        "/certifications": "/resume/",
+        "/diplomas": "/resume/",
+        "/education": "/resume/",
+        "/consulting": "/consulting/",
+        "/teaching": "/teaching/",
+        "/killercoda": "/teaching/killercoda/",
+        "/teaching/killercoda": "/teaching/killercoda/",
+        "/training/cka": "/teaching/killercoda/cka/",
+        "/training/linux": "/teaching/killercoda/linux/",
+        "/podcasts": "/teaching/podcasts/",
+        "/teaching/podcasts": "/teaching/podcasts/",
+        "/ai-podcasts": "/teaching/podcasts/ai/",
+        "/cloud-podcasts": "/teaching/podcasts/cloud/",
+        "/projects": "/projects/",
+        "/projects/ai": "/projects/ai/",
+        "/projects/ai-newsletter": "/projects/ai/newsletter/",
+        "/projects/invest-tools": "/projects/ai/invest-tools/",
+        "/projects/homelab": "/projects/homelab/",
+        "/projects/archive": "/projects/archive/",
+        "/websites": "/projects/archive/websites/",
+        "/projects/android": "/projects/archive/android/",
+        "/projects/devops": "/projects/archive/devops/",
+        "/projects/docker": "/projects/archive/devops/docker/",
+        "/projects/helm": "/projects/archive/devops/helm/",
+        "/projects/firefox": "/projects/archive/devops/firefox/",
+        "/projects/vscode": "/projects/archive/devops/vscode/",
+        "/projects/scripts": "/projects/archive/devops/scripts/"
+      };
+      var target = map[path];
+      if (!target && path.indexOf("/projects/homelab/") === 0) target = path + "/";
+      window.location.replace(target || "/");
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9364684337389377" crossorigin="anonymous"></script>
+{% endblock %}

@@ -1,0 +1,22 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - run: pip install -r requirements.txt ghp-import
+      - run: zensical build --clean
+      # Publish the built site to the gh-pages branch, which GitHub Pages already serves.
+      - run: ghp-import --no-jekyll --push --force site

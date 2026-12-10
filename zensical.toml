@@ -1,0 +1,166 @@
+[project]
+site_name = "Alexis Carbillet"
+site_url = "https://alexis-carbillet.com/"
+site_description = "Cloud & AI engineer with 10+ years of experience. Resume, consulting services, training scenarios, podcasts and projects."
+site_author = "Alexis Carbillet"
+copyright = "Copyright &copy; Alexis Carbillet. All rights reserved."
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["assets/stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Resume" = "resume.md" },
+  { "Consulting" = "consulting.md" },
+  { "Teaching" = [
+    "teaching/index.md",
+    { "Killercoda" = [
+      "teaching/killercoda/index.md",
+      { "CKA" = "teaching/killercoda/cka.md" },
+      { "Linux" = "teaching/killercoda/linux.md" },
+    ] },
+    { "Podcasts" = [
+      "teaching/podcasts/index.md",
+      { "Artificial Intelligence" = "teaching/podcasts/ai.md" },
+      { "Cloud Computing" = "teaching/podcasts/cloud.md" },
+    ] },
+  ] },
+  { "Projects" = [
+    "projects/index.md",
+    { "Homelab" = [
+      "projects/homelab/index.md",
+      { "Hardware" = [
+        "projects/homelab/hardware/index.md",
+        { "Lenovo M75q-1 Tiny" = "projects/homelab/hardware/server.md" },
+        { "Raspberry Pi Zero W" = "projects/homelab/hardware/raspberry-pi.md" },
+      ] },
+      { "Applications" = [
+        "projects/homelab/applications/index.md",
+        { "Household" = [
+          { "Recipes" = "projects/homelab/applications/household/recipes.md" },
+          { "Library" = "projects/homelab/applications/household/library.md" },
+          { "Notes" = "projects/homelab/applications/household/notes.md" },
+          { "Journal" = "projects/homelab/applications/household/journal.md" },
+          { "Workout" = "projects/homelab/applications/household/workout.md" },
+          { "Career" = "projects/homelab/applications/household/career.md" },
+          { "Bucket List" = "projects/homelab/applications/household/bucketlist.md" },
+          { "Travel Map" = "projects/homelab/applications/household/map.md" },
+          { "One Chicago" = "projects/homelab/applications/household/one-chicago.md" },
+          { "Games" = "projects/homelab/applications/household/games.md" },
+          { "Writing" = "projects/homelab/applications/household/writing.md" },
+        ] },
+        { "Platform" = [
+          { "K3s" = "projects/homelab/applications/platform/k3s.md" },
+          { "Argo CD" = "projects/homelab/applications/platform/argo-cd.md" },
+          { "Argo Workflows & Events" = "projects/homelab/applications/platform/argo-workflows.md" },
+          { "Cilium" = "projects/homelab/applications/platform/cilium.md" },
+          { "Traefik" = "projects/homelab/applications/platform/traefik.md" },
+          { "cert-manager" = "projects/homelab/applications/platform/cert-manager.md" },
+          { "nginx mTLS proxies" = "projects/homelab/applications/platform/nginx-mtls-proxies.md" },
+          { "Sealed Secrets" = "projects/homelab/applications/platform/sealed-secrets.md" },
+          { "VictoriaMetrics" = "projects/homelab/applications/platform/victoriametrics.md" },
+          { "VictoriaLogs" = "projects/homelab/applications/platform/victorialogs.md" },
+          { "VictoriaTraces" = "projects/homelab/applications/platform/victoriatraces.md" },
+          { "Exporters" = "projects/homelab/applications/platform/exporters.md" },
+          { "Alertmanager" = "projects/homelab/applications/platform/alertmanager.md" },
+          { "Grafana" = "projects/homelab/applications/platform/grafana.md" },
+          { "ntfy" = "projects/homelab/applications/platform/ntfy.md" },
+          { "Ollama" = "projects/homelab/applications/platform/ollama.md" },
+          { "Trivy Operator" = "projects/homelab/applications/platform/trivy-operator.md" },
+          { "Falco" = "projects/homelab/applications/platform/falco.md" },
+          { "Tetragon" = "projects/homelab/applications/platform/tetragon.md" },
+          { "restic" = "projects/homelab/applications/platform/restic.md" },
+        ] },
+      ] },
+    ] },
+    { "AI" = [
+      "projects/ai/index.md",
+      { "AI Newsletter" = "projects/ai/newsletter.md" },
+      { "Invest Tools" = "projects/ai/invest-tools.md" },
+    ] },
+    { "Archive" = [
+      "projects/archive/index.md",
+      { "Websites" = "projects/archive/websites.md" },
+      { "DevOps" = [
+        "projects/archive/devops/index.md",
+        { "Docker" = "projects/archive/devops/docker.md" },
+        { "Helm" = "projects/archive/devops/helm.md" },
+        { "Firefox" = "projects/archive/devops/firefox.md" },
+        { "VSCode" = "projects/archive/devops/vscode.md" },
+        { "Scripts" = "projects/archive/devops/scripts.md" },
+      ] },
+      { "Android" = "projects/archive/android.md" },
+    ] },
+  ] },
+]
+
+[project.theme]
+language = "en"
+custom_dir = "overrides"
+logo = "assets/images/logo.png"
+favicon = "assets/images/favicon.png"
+features = [
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/alexiscarbillet"
+name = "GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/alexis-carbillet/"
+name = "LinkedIn"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/terminal"
+link = "https://killercoda.com/alexis-carbillet"
+name = "Killercoda"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true

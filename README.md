@@ -1,12 +1,24 @@
-# React + Vite
+# alexis-carbillet.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal website of Alexis Carbillet, built with [Zensical](https://zensical.org).
 
-Currently, two official plugins are available:
+## Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `zensical.toml`: site configuration and navigation
+- `docs/`: pages in Markdown, plus images, `CNAME`, `ads.txt` and `robots.txt`
+- `overrides/main.html`: AdSense script and redirects from the old `/#/...` URLs
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+python -m venv .venv
+.venv/Scripts/pip install -r requirements.txt   # Windows
+# .venv/bin/pip install -r requirements.txt     # macOS / Linux
+.venv/Scripts/zensical serve
+```
+
+Then open http://localhost:8000.
+
+## Deploy
+
+Every push to `main` builds the site and publishes it to the `gh-pages` branch through `.github/workflows/deploy.yml`.

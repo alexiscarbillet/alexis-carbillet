@@ -1,0 +1,61 @@
+---
+title: "Applications"
+description: "Everything running on the cluster: household apps and the platform behind them."
+---
+
+# Applications
+
+
+Everything running on the cluster, as of December 2026. Each page lists what is deployed (images, resource requests and limits, storage), its backups and its sources.
+
+## Household apps
+
+Built for our home, one repository each.
+
+| App | What | Stack |
+| --- | --- | --- |
+| [Recipes](household/recipes.md) | The household recipe manager, a Mealie-based app adapted for the homelab. | Mealie, FastAPI, Nuxt |
+| [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
+| [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Journal](household/journal.md) | A private monthly and yearly journal, one per person. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Workout](household/workout.md) | A strength and running log with equipment profiles for home and the gym. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Career](household/career.md) | A roadmap page with shared, server-side progress and certificate-based roles. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Bucket List](household/bucketlist.md) | A shared tracker for life goals, experiences and travel destinations. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Travel Map](household/map.md) | A travel atlas: a self-hosted 3D globe to mark countries and regions visited. | Node.js 24, three.js, globe.gl |
+| [One Chicago](household/one-chicago.md) | A chronological watch tracker for Chicago Fire, Chicago P.D. and Chicago Med. | Node.js 24, node:sqlite, TVMaze API |
+| [Games](household/games.md) | The household's games in one app, with one account for all of them. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Writing](household/writing.md) | A private book of our writing, rendered by mdBook. | Node.js 24, mdBook, OpenTelemetry |
+
+## How every app is deployed
+
+- **Chart:** the shared `homelab-app` Helm chart in the GitOps repository (recipes and the library's database have their own).
+- **Image:** built by GitHub Actions, scanned with Trivy, published to GHCR as `sha-<commit>`. Argo CD Image Updater rolls it out; an admission policy refuses any other tag.
+- **Sign-in:** Traefik verifies the client certificate and passes its identity to the app. No passwords, no login page.
+- **Network:** a CiliumNetworkPolicy only lets Traefik and the metrics scraper in.
+- **Runtime:** non-root, read-only root filesystem, all capabilities dropped, `RuntimeDefault` seccomp.
+- **Telemetry:** Prometheus metrics on a separate port, JSON logs, OpenTelemetry traces.
+
+## Platform
+
+| Component | Role |
+| --- | --- |
+| [K3s](platform/k3s.md) | The Kubernetes distribution: a single binary, one node for the control plane and every workload. |
+| [Argo CD](platform/argo-cd.md) | GitOps controller: everything in the cluster is declared in Git and synced by Argo CD. |
+| [Argo Workflows & Events](platform/argo-workflows.md) | Runs the self-healing workflows, the AI triage and the scheduled checks. |
+| [Cilium](platform/cilium.md) | eBPF networking: pod network, kube-proxy replacement and network policies. |
+| [Traefik](platform/traefik.md) | Ingress controller (bundled with K3s), terminating TLS and verifying client certificates. |
+| [cert-manager](platform/cert-manager.md) | Issues the lab's TLS certificates from an internal CA. |
+| [nginx mTLS proxies](platform/nginx-mtls-proxies.md) | Certificate sign-in in front of the platform UIs that have none of their own. |
+| [Sealed Secrets](platform/sealed-secrets.md) | Encrypted secrets that can live in Git. |
+| [VictoriaMetrics](platform/victoriametrics.md) | Metrics storage and scraping, and the alert rules. |
+| [VictoriaLogs](platform/victorialogs.md) | Every container log and Kubernetes event, searchable in one place. |
+| [VictoriaTraces](platform/victoriatraces.md) | OpenTelemetry traces from every household app. |
+| [Exporters](platform/exporters.md) | Metrics from the node, the cluster, the endpoints and the certificates. |
+| [Alertmanager](platform/alertmanager.md) | Routes every alert to our phones and to the self-healing workflows. |
+| [Grafana](platform/grafana.md) | Dashboards as code, loaded from a Helm chart of JSON files. |
+| [ntfy](platform/ntfy.md) | Push notifications to our phones. |
+| [Ollama](platform/ollama.md) | A local LLM that reads alerts and runbooks and reports what to do. |
+| [Trivy Operator](platform/trivy-operator.md) | Scans every running image for vulnerabilities, misconfigurations and secrets. |
+| [Falco](platform/falco.md) | Runtime threat detection from kernel events. |
+| [Tetragon](platform/tetragon.md) | eBPF security observability: process and file events with Kubernetes context. |
+| [restic](platform/restic.md) | Backups of every app volume, kept locally and off-site. |
