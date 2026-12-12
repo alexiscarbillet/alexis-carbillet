@@ -13,15 +13,12 @@ Push notifications to our phones.
 
 - **Alert delivery:** Alertmanager sends warnings and critical alerts as push notifications.
 - **Self-hosted:** no third-party notification service.
+- **Independent of the server:** it runs on the [Raspberry Pi](../../hardware/raspberry-pi.md), so alerts stay readable when the server is down.
+- **Server check:** the Pi sends an urgent notification when the server's heartbeat stops.
 
-## Deployed resources
+## Deployment
 
-Namespace `observability`, as of December 2026.
-
-| Workload / container | Kind | Image | Requests | Limits |
-| --- | --- | --- | --- | --- |
-| ntfy / ntfy | Deployment | `binwiederhier/ntfy:v2.38.3` | cpu 5m, memory 24Mi | memory 96Mi |
-
+Runs on the Raspberry Pi, outside the cluster, and is configured by Ansible.
 
 ## Sources
 

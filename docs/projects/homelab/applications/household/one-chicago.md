@@ -1,22 +1,20 @@
 ---
 title: "One Chicago"
-description: "A chronological watch tracker for Chicago Fire, Chicago P.D. and Chicago Med."
+description: "A chronological watch tracker for Chicago Fire, Chicago P.D. and Chicago Med, with a button to start watching on the TV."
 ---
 
 # One Chicago
 
-A chronological watch tracker for Chicago Fire, Chicago P.D. and Chicago Med.
+Chicago Fire, Chicago P.D. and Chicago Med share characters and stories that jump from one show to another. This app puts their episodes in a single watch order, remembers where we are, and opens the next one on the TV.
 
-**Stack:** `Node.js 24` `node:sqlite` `TVMaze API`
-
-## Notes
-
-Importing our watch history waits for the Raspberry Pi (see Plans).
+**Stack:** `Node.js 24` `node:sqlite` `TVMaze API` `Roku ECP`
 
 ## Key features
 
 - **One timeline:** episodes of the three shows in airing order, with crossover events kept together.
 - **Episode data:** aired episode metadata from TVMaze plus a locally maintained crossover map.
+- **Watch on the TV:** one button opens the next episode in Prime Video on the Roku.
+- **Progress:** watched episodes per show and overall, shared by the household.
 - **Admin reset:** only the admin role can reset progress.
 
 ## Deployed resources
