@@ -18,7 +18,7 @@ Push notifications to our phones.
 
 ## Deployment
 
-Runs on the Raspberry Pi, outside the cluster, and is configured by Ansible.
+Runs on the [Raspberry Pi](../../hardware/raspberry-pi.md), outside the cluster, and is configured by Ansible.
 
 ## Sources
 

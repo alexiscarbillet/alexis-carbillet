@@ -20,8 +20,8 @@ A Raspberry Pi Zero W runs the few services that must keep working when the serv
 
 ## What runs here
 
-- **DNS:** Pi-hole for the lab names and ad blocking, with Unbound as a validating resolver.
-- **A way in:** WireGuard, to reach the server when the cluster itself is not answering.
-- **Monitoring:** node-exporter, scraped like the server, so its alerts go through the same observability stack.
-- **Alerts:** [ntfy](../applications/platform/ntfy.md), so the alerts already sent stay readable when the server is down.
+- **DNS:** [Pi-hole](../applications/raspberry-pi/pi-hole.md) for the lab names and ad blocking, with [Unbound](../applications/raspberry-pi/unbound.md) as a validating resolver.
+- **A way in:** [WireGuard](../applications/raspberry-pi/wireguard.md), to reach the server when the cluster itself is not answering.
+- **Monitoring:** [exporters](../applications/raspberry-pi/exporters.md), scraped like the server, so their alerts go through the same observability stack.
+- **Alerts:** [ntfy](../applications/raspberry-pi/ntfy.md), so the alerts already sent stay readable when the server is down.
 - **Server check:** the server sends a regular heartbeat; when it stops, the Pi sends the alert that the server no longer can.

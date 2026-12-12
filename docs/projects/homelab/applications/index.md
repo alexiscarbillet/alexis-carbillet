@@ -1,12 +1,12 @@
 ---
 title: "Applications"
-description: "Everything running on the cluster: household apps and the platform behind them."
+description: "Everything running in the homelab: household apps, the platform behind them and the Raspberry Pi services."
 ---
 
 # Applications
 
 
-Everything running on the cluster, as of December 2026. Each page lists what is deployed (images, resource requests and limits, storage), its backups and its sources.
+Everything running on the cluster and on the Raspberry Pi, as of December 2026. Each page lists what is deployed (images, resource requests and limits, storage), its backups and its sources.
 
 ## Household apps
 
@@ -53,8 +53,19 @@ Built for our home, one repository each.
 | [Exporters](platform/exporters.md) | Metrics from the node, the cluster, the endpoints and the certificates. |
 | [Alertmanager](platform/alertmanager.md) | Routes every alert to our phones and to the self-healing workflows. |
 | [Grafana](platform/grafana.md) | Dashboards as code, loaded from a Helm chart of JSON files. |
-| [ntfy](platform/ntfy.md) | Push notifications to our phones. |
 | [Trivy Operator](platform/trivy-operator.md) | Scans every running image for vulnerabilities, misconfigurations and secrets. |
 | [Falco](platform/falco.md) | Runtime threat detection from kernel events. |
 | [Tetragon](platform/tetragon.md) | eBPF security observability: process and file events with Kubernetes context. |
 | [restic](platform/restic.md) | Backups of every app volume, kept locally and off-site. |
+
+## Raspberry Pi
+
+Services that keep working when the server is down. They run directly on the [Raspberry Pi](../hardware/raspberry-pi.md), outside the cluster.
+
+| Service | Role |
+| --- | --- |
+| [Pi-hole](raspberry-pi/pi-hole.md) | DNS for the lab names, with ad and tracker blocking for our devices. |
+| [Unbound](raspberry-pi/unbound.md) | The validating DNS resolver behind Pi-hole. |
+| [WireGuard](raspberry-pi/wireguard.md) | A VPN into the home network that does not depend on the cluster. |
+| [ntfy](raspberry-pi/ntfy.md) | Push notifications to our phones, and an alert when the server stops answering. |
+| [Pi exporters](raspberry-pi/exporters.md) | The small services that turn the Raspberry Pi, its DNS and its VPN into metrics. |

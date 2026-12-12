@@ -11,7 +11,7 @@ Routes every alert to our phones and to the self-healing workflows.
 
 ## Key features
 
-- **Two receivers:** push notifications through [ntfy](ntfy.md), and a webhook to [Argo Events](argo-workflows.md) that starts the matching self-healing workflow.
+- **Two receivers:** push notifications through [ntfy](../raspberry-pi/ntfy.md), and a webhook to [Argo Events](argo-workflows.md) that starts the matching self-healing workflow.
 - **Grouping:** related alerts arrive as one notification instead of a burst.
 - **One inbox for security:** [Falco](falco.md) events reach it through Falcosidekick.
 - **Certificate sign-in:** the UI is behind an [nginx mTLS proxy](nginx-mtls-proxies.md).
