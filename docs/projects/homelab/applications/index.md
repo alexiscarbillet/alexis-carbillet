@@ -24,6 +24,7 @@ Built for our home, one repository each.
 | [Travel Map](household/map.md) | A travel atlas: a self-hosted 3D globe to mark countries and regions visited. | Node.js 24, three.js, globe.gl |
 | [One Chicago](household/one-chicago.md) | A chronological watch tracker for Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice, with a button to start watching on the TV. | Node.js 24, node:sqlite, TVMaze API |
 | [Movies](household/movies.md) | Movies to watch and movies seen: what is in theatres and on streaming, our ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
+| [Series](household/series.md) | TV series: where each of us is, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
 | [Games](household/games.md) | The household's games in one app, with one account for all of them. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Writing](household/writing.md) | A private book of our writing, rendered by mdBook. | Node.js 24, mdBook, OpenTelemetry |
 
