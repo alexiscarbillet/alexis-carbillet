@@ -11,9 +11,11 @@ A private monthly and yearly journal, one per person.
 
 ## Key features
 
-- **One journal per person:** each person signs in with their own client certificate and only sees their own entries.
-- **Prompts and themes:** prompt templates for the monthly review and a theme per user.
-- **Recoverable entries:** deleted entries can be restored.
+- **One journal per person:** each person signs in with their own client certificate and only sees their own entries. One of us can also write in the other's journal, at their request.
+- **Prompts and themes:** prompt templates for the monthly and yearly reviews, and a theme per user.
+- **Questions that change:** each entry starts from the prompts, then its questions can be changed, removed or added, so one month or year can ask different questions from another.
+- **Names:** each person is shown with a name chosen in the app.
+- **Trash:** deleted entries can be restored for seven days, or deleted for good.
 
 ## Deployed resources
 

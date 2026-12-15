@@ -18,6 +18,7 @@ Built for our home, one repository each.
 | [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
 | [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Journal](household/journal.md) | A private monthly and yearly journal, one per person. | Node.js 24, node:sqlite, OpenTelemetry |
+| [Resolutions](household/resolutions.md) | New Year resolutions for two: our own, the other's, and how far we are. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Workout](household/workout.md) | A strength and running log with equipment profiles for home and the gym. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Career](household/career.md) | A roadmap page with shared, server-side progress and certificate-based roles. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Bucket List](household/bucketlist.md) | A shared tracker for life goals, experiences and travel destinations. | Node.js 24, node:sqlite, OpenTelemetry |
