@@ -1,0 +1,48 @@
+---
+title: "Inventory"
+description: "A catalog of our physical belongings, with photos and purchase receipts."
+---
+
+# Inventory
+
+A catalog of our physical belongings: what we own, with photos and the receipts that go with it. It shares its code with the [Library](library.md), with a separate database and storage.
+
+**Stack:** `Koillection` `Symfony` `FrankenPHP` `PostgreSQL 18`
+
+## Notes
+
+Based on Koillection (MIT, license kept), from the same fork as the Library. Updates from upstream Koillection are merged into both apps together.
+
+## Key features
+
+- **Collections:** items with photos, a description and custom metadata, categories and tags.
+- **Receipts:** purchase receipts stored next to their item, on their own volume, and visible only to the administrator.
+- **Roles from the certificate:** the administrator edits; other members of the household can read the catalog.
+- **Database dumps:** a CronJob dumps the database before each backup, and a self-healing workflow reruns it if one goes missing.
+
+## Deployed resources
+
+Namespace `apps`, as of December 2026.
+
+| Workload / container | Kind | Image | Requests | Limits |
+| --- | --- | --- | --- | --- |
+| inventory / homelab-app | Deployment | `ghcr.io/alexiscarbillet/homelab-inventory` | cpu 50m, memory 256Mi | cpu 1, memory 1Gi |
+| inventory-postgres / postgres | Deployment | `ghcr.io/alexiscarbillet/homelab-postgres` | cpu 25m, memory 64Mi | cpu 500m, memory 512Mi |
+
+| Volume | Size | Storage class |
+| --- | --- | --- |
+| inventory-postgres-data | 5Gi | local-path |
+| inventory-postgres-dumps | 2Gi | local-path |
+| inventory-uploads | 5Gi | local-path |
+| inventory-receipts | 2Gi | local-path |
+
+## Backups & self-healing
+
+- `inventory-postgres-dump`: a `pg_dump` CronJob, kept on its own volume.
+- Data volumes backed up by restic, and restoring the database is tested regularly.
+- Self-healing: crash loops and stuck rollouts restart the workload.
+
+## Sources
+
+- Repository: [homelab-inventory](https://github.com/alexiscarbillet/homelab-inventory)
+- Deployed by: `homelab-gitops` (private)

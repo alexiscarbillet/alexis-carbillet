@@ -16,6 +16,7 @@ Built for our home, one repository each.
 | --- | --- | --- |
 | [Recipes](household/recipes.md) | The household recipe manager, a Mealie-based app adapted for the homelab. | Mealie, FastAPI, Nuxt |
 | [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
+| [Inventory](household/inventory.md) | A catalog of our physical belongings, with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
 | [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Journal](household/journal.md) | A private monthly and yearly journal, one per person. | Node.js 24, node:sqlite, OpenTelemetry |
 | [Resolutions](household/resolutions.md) | New Year resolutions for two: our own, the other's, and how far we are. | Node.js 24, node:sqlite, OpenTelemetry |

@@ -16,7 +16,7 @@ Based on Koillection (MIT, license kept). The image runs `apt-get upgrade` at bu
 ## Key features
 
 - **Collections:** organized around eBooks and game platforms, each item with images, a description and custom metadata.
-- **PostgreSQL:** the only app with its own database server, deployed from the shared `postgres` chart.
+- **PostgreSQL:** its own database server, deployed from the shared `postgres` chart, like the [Inventory](inventory.md).
 - **Database dumps:** a CronJob dumps the database before each backup, and a self-healing workflow reruns it if one goes missing.
 
 ## Deployed resources

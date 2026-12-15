@@ -39,6 +39,7 @@ nav = [
         { "Household" = [
           { "Recipes" = "projects/homelab/applications/household/recipes.md" },
           { "Library" = "projects/homelab/applications/household/library.md" },
+          { "Inventory" = "projects/homelab/applications/household/inventory.md" },
           { "Notes" = "projects/homelab/applications/household/notes.md" },
           { "Journal" = "projects/homelab/applications/household/journal.md" },
           { "Resolutions" = "projects/homelab/applications/household/resolutions.md" },
