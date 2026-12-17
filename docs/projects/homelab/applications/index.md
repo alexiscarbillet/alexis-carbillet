@@ -14,7 +14,7 @@ Built for our home, one repository each.
 
 | App | What | Stack |
 | --- | --- | --- |
-| ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | Our cookbook and drinks list: suggestions from a taste survey, a dish of the day, wine pairings and photos. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | Our cookbook and drinks list: suggestions from a taste survey, recipes from what is in the fridge, a guide to ingredients, wine pairings and photos. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/library.svg){ .app-icon } [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
 | ![](../../../assets/app-icons/inventory.svg){ .app-icon } [Inventory](household/inventory.md) | A catalog of our physical belongings, with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
 | ![](../../../assets/app-icons/notes.svg){ .app-icon } [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |

@@ -1,6 +1,6 @@
 ---
 title: "Recipes"
-description: "Our cookbook and drinks list: suggestions from a taste survey, a dish of the day, wine pairings and photos taken while cooking."
+description: "Our cookbook and drinks list: suggestions from a taste survey, recipes from what is in the fridge, a guide to ingredients and cuts of meat, wine pairings and photos taken while cooking."
 ---
 
 # Recipes
@@ -13,7 +13,10 @@ Our cookbook and drinks list, written for two people who like to try new cuisine
 
 ## Key features
 
-- **A collection to start from:** about 1,150 recipes and drinks, kept as JSON files in a private Git repository that the app fetches on a schedule. Most were imported from TheMealDB and TheCocktailDB with a converter that guesses the course, level, diets and techniques. Recipes can also be written or edited in the app.
+- **A collection to start from:** about 1,200 recipes and drinks, kept as JSON files in a private Git repository that the app fetches on a schedule. Most were imported from TheMealDB and TheCocktailDB with a converter that guesses the course, level, diets and techniques, and some were written by hand to cover more cuisines, pastries and breads. Recipes can also be written or edited in the app.
+- **Sections:** tabs for recipes, pastries and cakes, bread and drinks, each with its own search and filters. Tags (course, cuisine, kind of dish, main spirit of a cocktail) open the list filtered by them.
+- **What is in the fridge:** a shared list of what is in the fridge, with use-by dates, and of what is always in the cupboard. It shows the recipes that can be cooked now, then those missing one or two ingredients, the ones that use food going off soonest first. Ingredient lines are compared word by word, with plurals and synonyms (courgette and zucchini), so amounts and descriptions do not get in the way.
+- **Ingredients to discover:** about 260 notes with a tip each: spices, herbs, edible flowers, flours, grains, ferments, vegetables, fruit, nuts, mushrooms and cuts of beef, pork, lamb and poultry, each with the recipes that use it. Every cut of meat comes with a drawing of the animal showing where it is from.
 - **Suggestions:** each person answers a short taste survey (cuisines loved or to discover, techniques to learn, how much challenge, weeknight time, ingredients to avoid, drinks). Suggestions for one person or both are scored from it, from the ratings each gave and from what was cooked lately, and each one shows why it was picked.
 - **Today:** a recipe, a drink and an ingredient of the day, the same for both, never a recent repeat nor one with an ingredient either person avoids.
 - **Drinks and pairings:** cocktails, mocktails, wine, beer, tea, coffee and more, with the glass and garnish. A dish without a drink of its own gets a wine and an alcohol-free suggestion with the reason, and a Pairings tab explains the principles.
