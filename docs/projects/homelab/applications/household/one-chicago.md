@@ -5,6 +5,8 @@ description: "A chronological watch tracker for Chicago Fire, Chicago P.D., Chic
 
 # One Chicago
 
+![One Chicago icon](../../../../assets/app-icons/one-chicago.svg){ .platform-logo }
+
 Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice share characters and stories that jump from one show to another. This app puts their episodes in a single watch order, remembers where we are, and opens the next one on the TV.
 
 **Stack:** `Node.js 24` `node:sqlite` `TVMaze API` `Roku ECP`

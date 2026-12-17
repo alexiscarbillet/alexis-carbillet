@@ -5,6 +5,8 @@ description: "A strength and running log with equipment profiles for home and th
 
 # Workout
 
+![Workout icon](../../../../assets/app-icons/workout.svg){ .platform-logo }
+
 A strength and running log with equipment profiles for home and the gym.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

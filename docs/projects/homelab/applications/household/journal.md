@@ -5,6 +5,8 @@ description: "A private monthly and yearly journal, one per person."
 
 # Journal
 
+![Journal icon](../../../../assets/app-icons/journal.svg){ .platform-logo }
+
 A private monthly and yearly journal, one per person.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

@@ -5,6 +5,8 @@ description: "New Year resolutions for two: our own, the other's, and how far we
 
 # Resolutions
 
+![Resolutions icon](../../../../assets/app-icons/resolutions.svg){ .platform-logo }
+
 New Year resolutions that do not stop at the first week of January. Each of us writes our own resolutions for the year and can read the other's, and the ones that can be counted are tracked through the year.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

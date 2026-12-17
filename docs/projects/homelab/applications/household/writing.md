@@ -5,6 +5,8 @@ description: "A private book of our writing, rendered by mdBook."
 
 # Writing
 
+![Writing icon](../../../../assets/app-icons/writing.svg){ .platform-logo }
+
 A private book of our writing, rendered by mdBook.
 
 **Stack:** `Node.js 24` `mdBook` `OpenTelemetry`

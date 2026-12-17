@@ -14,22 +14,22 @@ Built for our home, one repository each.
 
 | App | What | Stack |
 | --- | --- | --- |
-| [Recipes](household/recipes.md) | The household recipe manager, a Mealie-based app adapted for the homelab. | Mealie, FastAPI, Nuxt |
-| [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
-| [Inventory](household/inventory.md) | A catalog of our physical belongings, with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
-| [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Journal](household/journal.md) | A private monthly and yearly journal, one per person. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Resolutions](household/resolutions.md) | New Year resolutions for two: our own, the other's, and how far we are. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Gifts](household/gifts.md) | Gift ideas for two: each keeps a list, and neither sees the other's. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Workout](household/workout.md) | A strength and running log with equipment profiles for home and the gym. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Career](household/career.md) | A roadmap page with shared, server-side progress and certificate-based roles. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Bucket List](household/bucketlist.md) | A shared tracker for life goals, experiences and travel destinations. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Travel Map](household/map.md) | A travel atlas: a self-hosted 3D globe to mark countries and regions visited. | Node.js 24, three.js, globe.gl |
-| [One Chicago](household/one-chicago.md) | A chronological watch tracker for Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice, with a button to start watching on the TV. | Node.js 24, node:sqlite, TVMaze API |
-| [Movies](household/movies.md) | Movies to watch and movies seen: what is in theatres and on streaming, our ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
-| [Series](household/series.md) | TV series: where each of us is, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
-| [Games](household/games.md) | The household's games in one app, with one account for all of them. | Node.js 24, node:sqlite, OpenTelemetry |
-| [Writing](household/writing.md) | A private book of our writing, rendered by mdBook. | Node.js 24, mdBook, OpenTelemetry |
+| ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | The household recipe manager, a Mealie-based app adapted for the homelab. | Mealie, FastAPI, Nuxt |
+| ![](../../../assets/app-icons/library.svg){ .app-icon } [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
+| ![](../../../assets/app-icons/inventory.svg){ .app-icon } [Inventory](household/inventory.md) | A catalog of our physical belongings, with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
+| ![](../../../assets/app-icons/notes.svg){ .app-icon } [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/journal.svg){ .app-icon } [Journal](household/journal.md) | A private monthly and yearly journal, one per person. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/resolutions.svg){ .app-icon } [Resolutions](household/resolutions.md) | New Year resolutions for two: our own, the other's, and how far we are. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/gifts.svg){ .app-icon } [Gifts](household/gifts.md) | Gift ideas for two: each keeps a list, and neither sees the other's. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/workout.svg){ .app-icon } [Workout](household/workout.md) | A strength and running log with equipment profiles for home and the gym. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/career.svg){ .app-icon } [Career](household/career.md) | A roadmap page with shared, server-side progress and certificate-based roles. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/bucketlist.svg){ .app-icon } [Bucket List](household/bucketlist.md) | A shared tracker for life goals, experiences and travel destinations. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/map.svg){ .app-icon } [Travel Map](household/map.md) | A travel atlas: a self-hosted 3D globe to mark countries and regions visited. | Node.js 24, three.js, globe.gl |
+| ![](../../../assets/app-icons/one-chicago.svg){ .app-icon } [One Chicago](household/one-chicago.md) | A chronological watch tracker for Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice, with a button to start watching on the TV. | Node.js 24, node:sqlite, TVMaze API |
+| ![](../../../assets/app-icons/movies.svg){ .app-icon } [Movies](household/movies.md) | Movies to watch and movies seen: what is in theatres and on streaming, our ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
+| ![](../../../assets/app-icons/series.svg){ .app-icon } [Series](household/series.md) | TV series: where each of us is, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
+| ![](../../../assets/app-icons/games.svg){ .app-icon } [Games](household/games.md) | The household's games in one app, with one account for all of them. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/writing.svg){ .app-icon } [Writing](household/writing.md) | A private book of our writing, rendered by mdBook. | Node.js 24, mdBook, OpenTelemetry |
 
 ## How every app is deployed
 

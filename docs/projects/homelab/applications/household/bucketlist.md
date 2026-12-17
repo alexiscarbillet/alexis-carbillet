@@ -5,6 +5,8 @@ description: "A shared tracker for life goals, experiences and travel destinatio
 
 # Bucket List
 
+![Bucket List icon](../../../../assets/app-icons/bucketlist.svg){ .platform-logo }
+
 A shared tracker for life goals, experiences and travel destinations.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

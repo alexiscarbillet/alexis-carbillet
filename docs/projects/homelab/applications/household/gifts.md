@@ -5,6 +5,8 @@ description: "Gift ideas for two: each keeps a list, and neither sees the other'
 
 # Gifts
 
+![Gifts icon](../../../../assets/app-icons/gifts.svg){ .platform-logo }
+
 Gift ideas written down as they come, all year, so that a birthday or Christmas never starts from a blank page. Each of us keeps a list, for the other or for anyone else, and never sees the other's.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

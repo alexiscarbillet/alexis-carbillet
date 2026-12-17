@@ -5,6 +5,8 @@ description: "A catalog of our physical belongings, with photos and purchase rec
 
 # Inventory
 
+![Inventory icon](../../../../assets/app-icons/inventory.svg){ .platform-logo }
+
 A catalog of our physical belongings: what we own, with photos and the receipts that go with it. It shares its code with the [Library](library.md), with a separate database and storage.
 
 **Stack:** `Koillection` `Symfony` `FrankenPHP` `PostgreSQL 18`

@@ -5,6 +5,8 @@ description: "Movies to watch and movies seen: what is in theatres and on stream
 
 # Movies
 
+![Movies icon](../../../../assets/app-icons/movies.svg){ .platform-logo }
+
 What should we watch tonight? This app lists what is in theatres and on our streaming services, remembers what each of us has seen and liked, and suggests the next one.
 
 **Stack:** `Node.js 24` `node:sqlite` `TMDB API` `OpenTelemetry`

@@ -29,7 +29,7 @@
   white-space: nowrap;
 }
 
-/* Logo of the technology at the top of each homelab platform page */
+/* Logo at the top of each homelab page: the technology for the platform, the homepage icon for the household apps */
 .md-typeset img.platform-logo {
   float: right;
   height: 4.5rem;
@@ -39,4 +39,11 @@
 }
 [data-md-color-scheme="slate"] .md-typeset img.platform-logo--mono {
   filter: invert(1);
+}
+
+/* Household apps: the homepage icon next to each name in the applications table */
+.md-typeset img.app-icon {
+  height: 1.4rem;
+  vertical-align: middle;
+  margin-right: 0.4rem;
 }

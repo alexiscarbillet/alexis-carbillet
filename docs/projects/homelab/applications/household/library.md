@@ -5,6 +5,8 @@ description: "A catalog for our digital media: eBooks and video games, with imag
 
 # Library
 
+![Library icon](../../../../assets/app-icons/library.svg){ .platform-logo }
+
 A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags.
 
 **Stack:** `Koillection` `Symfony` `FrankenPHP` `PostgreSQL 18`

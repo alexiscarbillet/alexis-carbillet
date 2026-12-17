@@ -5,6 +5,8 @@ description: "A roadmap page with shared, server-side progress and certificate-b
 
 # Career
 
+![Career icon](../../../../assets/app-icons/career.svg){ .platform-logo }
+
 A roadmap page with shared, server-side progress and certificate-based roles.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

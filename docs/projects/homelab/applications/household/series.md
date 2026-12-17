@@ -5,6 +5,8 @@ description: "TV series: where each of us is, new episodes, ratings, and suggest
 
 # Series
 
+![Series icon](../../../../assets/app-icons/series.svg){ .platform-logo }
+
 Which episode were we at? This app remembers the season and episode each of us has reached, tells us when new episodes are out, and suggests the next series. It is the sibling of [Movies](movies.md).
 
 **Stack:** `Node.js 24` `node:sqlite` `TMDB API` `OpenTelemetry`

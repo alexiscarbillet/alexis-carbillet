@@ -5,6 +5,8 @@ description: "The household's games in one app, with one account for all of them
 
 # Games
 
+![Games icon](../../../../assets/app-icons/games.svg){ .platform-logo }
+
 The household's games in one app, with one account for all of them.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

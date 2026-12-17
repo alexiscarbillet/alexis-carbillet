@@ -5,6 +5,8 @@ description: "Shared sticky-style notes for the household."
 
 # Notes
 
+![Notes icon](../../../../assets/app-icons/notes.svg){ .platform-logo }
+
 Shared sticky-style notes for the household.
 
 **Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`

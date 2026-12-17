@@ -5,6 +5,8 @@ description: "The household recipe manager, a Mealie-based app adapted for the h
 
 # Recipes
 
+![Recipes icon](../../../../assets/app-icons/recipes.svg){ .platform-logo }
+
 The household recipe manager, a Mealie-based app adapted for the homelab.
 
 **Stack:** `Mealie` `FastAPI` `Nuxt` `SQLite` `nginx`

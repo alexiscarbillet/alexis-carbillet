@@ -5,6 +5,8 @@ description: "A travel atlas: a self-hosted 3D globe to mark countries and regio
 
 # Travel Map
 
+![Travel Map icon](../../../../assets/app-icons/map.svg){ .platform-logo }
+
 A travel atlas: a self-hosted 3D globe to mark countries and regions visited.
 
 **Stack:** `Node.js 24` `three.js` `globe.gl` `Vite` `node:sqlite`
