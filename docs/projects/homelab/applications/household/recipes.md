@@ -1,25 +1,26 @@
 ---
 title: "Recipes"
-description: "The household recipe manager, a Mealie-based app adapted for the homelab."
+description: "Our cookbook and drinks list: suggestions from a taste survey, a dish of the day, wine pairings and photos taken while cooking."
 ---
 
 # Recipes
 
 ![Recipes icon](../../../../assets/app-icons/recipes.svg){ .platform-logo }
 
-The household recipe manager, a Mealie-based app adapted for the homelab.
+Our cookbook and drinks list, written for two people who like to try new cuisines and learn new techniques. It replaced an adapted Mealie in December 2026: a smaller app of our own fits better than a large upstream project to keep in step with.
 
-**Stack:** `Mealie` `FastAPI` `Nuxt` `SQLite` `nginx`
-
-## Notes
-
-Upstream code lives in the repository so it can be adapted without publishing a fork of the upstream project. The nginx sidecar is the only way in: the Mealie container itself is not exposed.
+**Stack:** `Node.js 24` `node:sqlite` `OpenTelemetry`
 
 ## Key features
 
-- **Recipe import:** paste a URL and the recipe, ingredients and steps are parsed into the editor.
-- **Adapted editor:** the upstream editor, URL importer and ingredient/tag workflows are changed to fit how we cook.
-- **Certificate sign-in:** an nginx sidecar maps the verified client certificate to the user, so there are no passwords.
+- **A collection to start from:** about 1,150 recipes and drinks, kept as JSON files in a private Git repository that the app fetches on a schedule. Most were imported from TheMealDB and TheCocktailDB with a converter that guesses the course, level, diets and techniques. Recipes can also be written or edited in the app.
+- **Suggestions:** each person answers a short taste survey (cuisines loved or to discover, techniques to learn, how much challenge, weeknight time, ingredients to avoid, drinks). Suggestions for one person or both are scored from it, from the ratings each gave and from what was cooked lately, and each one shows why it was picked.
+- **Today:** a recipe, a drink and an ingredient of the day, the same for both, never a recent repeat nor one with an ingredient either person avoids.
+- **Drinks and pairings:** cocktails, mocktails, wine, beer, tea, coffee and more, with the glass and garnish. A dish without a drink of its own gets a wine and an alcohol-free suggestion with the reason, and a Pairings tab explains the principles.
+- **Cooking:** a serving scaler, ingredients to tick off, and a cook mode with one step at a time in large type that keeps the screen awake.
+- **Photos:** pictures taken while cooking, shrunk in the browser before upload, which also drops the camera's location data. The first one becomes the recipe's picture.
+- **Per person:** ratings, comments, a "made it" log, favorites and private lists, with names chosen in the app.
+- **Certificate sign-in:** the verified client certificate says who is cooking, so there are no passwords.
 
 ## Deployed resources
 
@@ -27,8 +28,7 @@ Namespace `apps`, as of December 2026.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |
-| recipes / mealie | Deployment | `ghcr.io/alexiscarbillet/homelab-recipes:sha-9d4a6a4` | cpu 50m, memory 256Mi | cpu 1, memory 1Gi |
-| recipes / proxy | Deployment | `nginxinc/nginx-unprivileged:1.30-alpine-slim` | cpu 10m, memory 16Mi | memory 64Mi |
+| recipes / homelab-app | Deployment | `ghcr.io/alexiscarbillet/homelab-recipes` | cpu 25m, memory 64Mi | cpu 500m, memory 256Mi |
 
 | Volume | Size | Storage class |
 | --- | --- | --- |
@@ -36,8 +36,8 @@ Namespace `apps`, as of December 2026.
 
 ## Backups & self-healing
 
-- Data volume backed up by restic.
-- Self-healing: crash loops and stuck rollouts restart the workload.
+- Data volume (database and uploaded photos) backed up by restic. The imported collection lives in Git.
+- Self-healing: crash loops and stuck rollouts restart the workload. An alert fires when the collection has not been fetched for an hour.
 
 ## Sources
 

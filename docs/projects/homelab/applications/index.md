@@ -14,7 +14,7 @@ Built for our home, one repository each.
 
 | App | What | Stack |
 | --- | --- | --- |
-| ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | The household recipe manager, a Mealie-based app adapted for the homelab. | Mealie, FastAPI, Nuxt |
+| ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | Our cookbook and drinks list: suggestions from a taste survey, a dish of the day, wine pairings and photos. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/library.svg){ .app-icon } [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
 | ![](../../../assets/app-icons/inventory.svg){ .app-icon } [Inventory](household/inventory.md) | A catalog of our physical belongings, with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
 | ![](../../../assets/app-icons/notes.svg){ .app-icon } [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
@@ -33,7 +33,7 @@ Built for our home, one repository each.
 
 ## How every app is deployed
 
-- **Chart:** the shared `homelab-app` Helm chart in the GitOps repository (recipes and the library's database have their own).
+- **Chart:** the shared `homelab-app` Helm chart in the GitOps repository (the library's database has its own).
 - **Image:** built by GitHub Actions, scanned with Trivy, published to GHCR as `sha-<commit>`. Argo CD Image Updater rolls it out; an admission policy refuses any other tag.
 - **Sign-in:** Traefik verifies the client certificate and passes its identity to the app. No passwords, no login page.
 - **Network:** a CiliumNetworkPolicy only lets Traefik and the metrics scraper in.
