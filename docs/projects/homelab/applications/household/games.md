@@ -11,7 +11,8 @@ The household's games in one app, with one account for all of them.
 
 ## Key features
 
-- **Nine games:** chess puzzles and live games, sudoku, word tiles, crossword, word search, hangman, tic-tac-toe, number target and darts 501.
+- **Seventeen games:** chess, checkers, four in a row, reversi, sea battle, word tiles, tic-tac-toe, word of the day, crossword, word search, hangman, sudoku, nonogram, minesweeper, 2048, number target and solitaire.
+- **Two players, two devices:** chess, checkers, four in a row, reversi, sea battle and word tiles can be played against another person, each on their own device, with moves arriving live. All but chess can also be played against the computer.
 - **Three languages:** word games in English, French and Spanish.
 - **Saved progress:** every board is saved as you play.
 
@@ -21,7 +22,7 @@ Namespace `apps`, as of December 2026.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |
-| games / homelab-app | Deployment | `ghcr.io/alexiscarbillet/homelab-games:sha-d4de486` | cpu 25m, memory 96Mi | cpu 1, memory 384Mi |
+| games / homelab-app | Deployment | `ghcr.io/alexiscarbillet/homelab-games:sha-546add9` | cpu 25m, memory 96Mi | cpu 1, memory 384Mi |
 
 | Volume | Size | Storage class |
 | --- | --- | --- |
