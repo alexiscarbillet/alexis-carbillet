@@ -14,7 +14,7 @@ A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps
 | Hardware | One Lenovo ThinkCentre M75q-1 Tiny (Ryzen 5 PRO, 16 GB, NVMe), about 35 W, and a Raspberry Pi Zero W |
 | Kubernetes | K3s v1.37.2, single node |
 | GitOps | Ansible for the host, Argo CD for everything in the cluster |
-| Apps | 15 household apps, certificate sign-in, no passwords |
+| Apps | 16 household apps, certificate sign-in, no passwords |
 | Observability | VictoriaMetrics, VictoriaLogs, VictoriaTraces, Grafana, 51 alert rules |
 | Self-healing | 8 workflows triggered by alerts |
 | Backups | restic, local and off-site on Cloudflare R2, checked automatically |
