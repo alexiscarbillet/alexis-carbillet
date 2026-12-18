@@ -46,7 +46,6 @@ nav = [
           { "Gifts" = "projects/homelab/applications/household/gifts.md" },
           { "Lockpicking" = "projects/homelab/applications/household/lockpicking.md" },
           { "Workout" = "projects/homelab/applications/household/workout.md" },
-          { "Career" = "projects/homelab/applications/household/career.md" },
           { "Bucket List" = "projects/homelab/applications/household/bucketlist.md" },
           { "Travel Map" = "projects/homelab/applications/household/map.md" },
           { "One Chicago" = "projects/homelab/applications/household/one-chicago.md" },
