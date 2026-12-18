@@ -1,0 +1,49 @@
+/* Round profile photo on the home page */
+.profile-photo {
+  border-radius: 50%;
+  margin: 0 0 1rem 1.5rem;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .profile-photo {
+    float: none !important;
+    display: block;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+/* "Completed" marker on homelab pages */
+.status-done {
+  color: var(--md-accent-fg-color);
+}
+
+/* Spotify players */
+.spotify-embed {
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+/* Inline code used as technology tags */
+.md-typeset .grid.cards code,
+.md-typeset p > code {
+  white-space: nowrap;
+}
+
+/* Logo at the top of each homelab page: the technology for the platform, the homepage icon for the household apps */
+.md-typeset img.platform-logo {
+  float: right;
+  height: 4.5rem;
+  max-width: 12rem;
+  object-fit: contain;
+  margin: 0 0 1rem 1.5rem;
+}
+[data-md-color-scheme="slate"] .md-typeset img.platform-logo--mono {
+  filter: invert(1);
+}
+
+/* Household apps: the homepage icon next to each name in the applications table */
+.md-typeset img.app-icon {
+  height: 1.4rem;
+  vertical-align: middle;
+  margin-right: 0.4rem;
+}
