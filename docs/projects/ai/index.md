@@ -21,7 +21,7 @@ Projects built with artificial intelligence: automated newsletters and investmen
 
     ---
 
-    Automated daily stock market briefing and Forex conversion matrix powered by Yahoo Finance and Google Gemini AI.
+    Weekday Nasdaq-100 and TSX newsletters with Google Gemini AI recommendations, plus Forex, earnings and dividend reports.
 
     [:octicons-arrow-right-24: Details](invest-tools.md)
 
