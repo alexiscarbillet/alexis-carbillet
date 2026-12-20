@@ -14,7 +14,8 @@ GitOps controller: everything in the cluster is declared in Git and synced by Ar
 - **App of apps:** two root Applications (infrastructure, apps) create everything else.
 - **Automated sync:** prune and self-heal on: a manual change in the cluster is reverted.
 - **Image Updater:** watches GHCR and bumps each app to its newest `sha-` image.
-- **Certificate sign-in:** Dex reads the identity verified by an mTLS proxy, so the UI has no passwords.
+- **Certificate sign-in:** Dex reads the identity verified by an mTLS proxy.
+- **Admin password on top:** the [admin gate](admin-gate.md) asks the admin for a password once every 12 hours, shared with Argo Workflows and Alertmanager.
 
 ## Deployed resources
 

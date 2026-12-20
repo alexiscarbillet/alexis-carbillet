@@ -51,6 +51,7 @@ Built for our home, one repository each.
 | [Traefik](platform/traefik.md) | Ingress controller (bundled with K3s), terminating TLS and verifying client certificates. |
 | [cert-manager](platform/cert-manager.md) | Issues the lab's TLS certificates from an internal CA. |
 | [nginx mTLS proxies](platform/nginx-mtls-proxies.md) | Certificate sign-in in front of the platform UIs that have none of their own. |
+| [Admin gate](platform/admin-gate.md) | A password on top of the certificate for the admin tools that can change the lab. |
 | [Sealed Secrets](platform/sealed-secrets.md) | Encrypted secrets that can live in Git. |
 | [VictoriaMetrics](platform/victoriametrics.md) | Metrics storage and scraping, and the alert rules. |
 | [VictoriaLogs](platform/victorialogs.md) | Every container log and Kubernetes event, searchable in one place. |
@@ -62,6 +63,7 @@ Built for our home, one repository each.
 | [Falco](platform/falco.md) | Runtime threat detection from kernel events. |
 | [Tetragon](platform/tetragon.md) | eBPF security observability: process and file events with Kubernetes context. |
 | [restic](platform/restic.md) | Backups of every app volume, kept locally and off-site. |
+| [Tailscale](platform/tailscale.md) | Remote access from the phones, without opening a port on the router. |
 
 ## Raspberry Pi
 

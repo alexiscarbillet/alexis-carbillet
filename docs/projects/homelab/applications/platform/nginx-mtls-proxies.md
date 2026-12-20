@@ -12,7 +12,8 @@ Certificate sign-in in front of the platform UIs that have none of their own.
 ## Key features
 
 - **One small proxy per UI:** Alertmanager, Argo CD, Argo Workflows, Grafana, VictoriaLogs and VictoriaMetrics.
-- **Same identity as the apps:** Traefik verifies the client certificate, and the proxy passes the verified user on, so no UI needs a password.
+- **Same identity as the apps:** Traefik verifies the client certificate, and the proxy passes the verified user on.
+- **A password for the admin tools:** in front of Argo CD, Argo Workflows and Alertmanager, the [admin gate](admin-gate.md) also asks for the admin password; household members are refused.
 - **Unprivileged:** the `nginx-unprivileged` image, read-only, with a tiny footprint.
 
 ## Deployed resources

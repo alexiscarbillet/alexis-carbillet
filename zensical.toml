@@ -62,6 +62,7 @@ nav = [
           { "Traefik" = "projects/homelab/applications/platform/traefik.md" },
           { "cert-manager" = "projects/homelab/applications/platform/cert-manager.md" },
           { "nginx mTLS proxies" = "projects/homelab/applications/platform/nginx-mtls-proxies.md" },
+          { "Admin gate" = "projects/homelab/applications/platform/admin-gate.md" },
           { "Sealed Secrets" = "projects/homelab/applications/platform/sealed-secrets.md" },
           { "VictoriaMetrics" = "projects/homelab/applications/platform/victoriametrics.md" },
           { "VictoriaLogs" = "projects/homelab/applications/platform/victorialogs.md" },
@@ -73,6 +74,7 @@ nav = [
           { "Falco" = "projects/homelab/applications/platform/falco.md" },
           { "Tetragon" = "projects/homelab/applications/platform/tetragon.md" },
           { "restic" = "projects/homelab/applications/platform/restic.md" },
+          { "Tailscale" = "projects/homelab/applications/platform/tailscale.md" },
         ] },
         { "Raspberry Pi" = [
           { "Pi-hole" = "projects/homelab/applications/raspberry-pi/pi-hole.md" },

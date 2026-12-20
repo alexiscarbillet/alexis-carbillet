@@ -12,10 +12,12 @@ A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps
 | | |
 | --- | --- |
 | Hardware | One Lenovo ThinkCentre M75q-1 Tiny (Ryzen 5 PRO, 16 GB, NVMe), about 35 W, and a Raspberry Pi Zero W |
-| Kubernetes | K3s v1.37.2, single node |
+| Kubernetes | K3s v1.37.3, single node |
 | GitOps | Ansible for the host, Argo CD for everything in the cluster |
 | Apps | 16 household apps, certificate sign-in, no passwords |
-| Observability | VictoriaMetrics, VictoriaLogs, VictoriaTraces, Grafana, 51 alert rules |
+| Admin tools | Certificate plus a password for the tools that can change the lab ([admin gate](applications/platform/admin-gate.md)) |
+| Remote access | Tailscale, with its own metrics, dashboard and alerts |
+| Observability | VictoriaMetrics, VictoriaLogs, VictoriaTraces, Grafana, 57 dashboards, 95 alert rules |
 | Self-healing | 8 workflows triggered by alerts |
 | Backups | restic, local and off-site on Cloudflare R2, checked automatically |
 
@@ -42,6 +44,6 @@ A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps
 ## Principles
 
 - **Everything in Git.** Ansible for the host, Argo CD for the cluster; manual changes are reverted.
-- **No passwords.** Every person and device has a client certificate; apps read the verified identity.
+- **Certificates, not passwords.** Every person and device has a client certificate; apps read the verified identity. Only the admin tools that can change the lab (Argo CD, Argo Workflows, Alertmanager) also ask for a password, kept in a password manager.
 - **Fix the cause, not the symptom.** Automatic fixes are counted, and a fix that keeps running is reported instead of retried.
 - **Honest numbers.** Vulnerability counts only include what can be fixed, with written exceptions.

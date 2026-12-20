@@ -14,6 +14,7 @@ Shared sticky-style notes for the household.
 ## Key features
 
 - **Notes:** create, edit and color notes, shared between household members.
+- **Markdown:** headings, lists, links, code and task lists, with Write and Preview tabs; ticking a task saves it straight from the card.
 - **Inspired by Memos and Kept:** a clean custom project, not a fork.
 
 ## Deployed resources

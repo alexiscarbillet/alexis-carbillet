@@ -15,6 +15,9 @@ A strength and running log with equipment profiles for home and the gym.
 
 - **Per-person log:** one private log per person, signed in by certificate.
 - **Equipment profiles:** the exercises offered depend on where the workout happens (home or gym).
+- **Programs:** saved routines, logged as done in one click or adjusted before logging.
+- **Exercise discovery:** search and filter by muscle and equipment, see what you have not tried yet, or let it pick one.
+- **Body map:** a front and back diagram of the muscles worked this week.
 
 ## Deployed resources
 
