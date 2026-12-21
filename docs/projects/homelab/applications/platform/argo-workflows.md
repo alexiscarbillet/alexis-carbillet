@@ -17,7 +17,7 @@ Runs the self-healing workflows and the scheduled checks.
 
 ## Deployed resources
 
-Namespace `argocd`, as of December 2026.
+Namespace `argocd`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

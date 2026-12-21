@@ -18,9 +18,15 @@ The household's games in one app, with one account for all of them.
 - **Three languages:** word games in English, French and Spanish.
 - **Saved progress:** every board is saved as you play.
 
+## Screenshots
+
+*A local copy of the app, with no games played yet.*
+
+![The games home page: filters by category, the three daily games, then the games to play together](../../../../assets/images/screenshots/games-home.png){ loading=lazy }
+
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

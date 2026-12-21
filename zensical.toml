@@ -7,11 +7,13 @@ copyright = "Copyright &copy; Alexis Carbillet. All rights reserved."
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["assets/stylesheets/extra.css"]
+extra_javascript = ["assets/javascripts/contact.js", "assets/javascripts/language.js"]
 
 nav = [
   { "Home" = "index.md" },
   { "Resume" = "resume.md" },
   { "Consulting" = "consulting.md" },
+  { "Contact" = "contact.md" },
   { "Teaching" = [
     "teaching/index.md",
     { "Killercoda" = [
@@ -24,6 +26,12 @@ nav = [
       { "Artificial Intelligence" = "teaching/podcasts/ai.md" },
       { "Cloud Computing" = "teaching/podcasts/cloud.md" },
     ] },
+  ] },
+  { "Articles" = [
+    "articles/index.md",
+    { "Certificates instead of passwords" = "articles/certificate-sign-in.md" },
+    { "Alerts that fix themselves" = "articles/self-healing-alerts.md" },
+    { "Tested backups" = "articles/tested-backups.md" },
   ] },
   { "Projects" = [
     "projects/index.md",
@@ -160,6 +168,21 @@ name = "LinkedIn"
 icon = "fontawesome/solid/terminal"
 link = "https://killercoda.com/alexis-carbillet"
 name = "Killercoda"
+
+[[project.extra.alternate]]
+name = "English"
+link = "/"
+lang = "en"
+
+[[project.extra.alternate]]
+name = "Français"
+link = "/fr/"
+lang = "fr"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/envelope"
+link = "mailto:contact@alexis-carbillet.com"
+name = "contact@alexis-carbillet.com"
 
 [project.markdown_extensions]
 abbr = {}

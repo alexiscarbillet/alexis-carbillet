@@ -15,3 +15,6 @@ site/
 # Leftovers from the old React build
 node_modules/
 dist/
+
+# French build: a copy of docs/assets, made by build_site.py
+docs-fr/assets/

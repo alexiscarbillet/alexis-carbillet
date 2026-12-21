@@ -1,0 +1,207 @@
+# French site: the same pages as zensical.toml, from docs-fr/, built into site/fr/.
+# Keep the navigation in step with zensical.toml (same files, French titles).
+[project]
+site_name = "Alexis Carbillet"
+site_url = "https://alexis-carbillet.com/fr/"
+site_description = "Alexis Carbillet, SRE principal à Montréal : plateformes infonuagiques sur GCP et Azure, Kubernetes, observabilité, sécurité et ingénierie de l'IA. CV, services-conseils, laboratoire maison et formation."
+site_author = "Alexis Carbillet"
+copyright = "Copyright &copy; Alexis Carbillet. Tous droits réservés."
+docs_dir = "docs-fr"
+site_dir = "site/fr"
+extra_css = ["assets/stylesheets/extra.css"]
+extra_javascript = ["assets/javascripts/contact.js", "assets/javascripts/language.js"]
+
+nav = [
+  { "Accueil" = "index.md" },
+  { "CV" = "resume.md" },
+  { "Services-conseils" = "consulting.md" },
+  { "Contact" = "contact.md" },
+  { "Formation" = [
+    "teaching/index.md",
+    { "Killercoda" = [
+      "teaching/killercoda/index.md",
+      { "CKA" = "teaching/killercoda/cka.md" },
+      { "Linux" = "teaching/killercoda/linux.md" },
+    ] },
+    { "Balados" = [
+      "teaching/podcasts/index.md",
+      { "Intelligence artificielle" = "teaching/podcasts/ai.md" },
+      { "Infonuagique" = "teaching/podcasts/cloud.md" },
+    ] },
+  ] },
+  { "Articles" = [
+    "articles/index.md",
+    { "Des certificats plutôt que des mots de passe" = "articles/certificate-sign-in.md" },
+    { "Des alertes qui se réparent seules" = "articles/self-healing-alerts.md" },
+    { "Des sauvegardes testées" = "articles/tested-backups.md" },
+  ] },
+  { "Projets" = [
+    "projects/index.md",
+    { "Laboratoire maison" = [
+      "projects/homelab/index.md",
+      { "Matériel" = [
+        "projects/homelab/hardware/index.md",
+        { "Lenovo M75q-1 Tiny" = "projects/homelab/hardware/server.md" },
+        { "Raspberry Pi Zero W" = "projects/homelab/hardware/raspberry-pi.md" },
+      ] },
+      { "Applications" = [
+        "projects/homelab/applications/index.md",
+        { "Maison" = [
+          { "Accueil du labo" = "projects/homelab/applications/household/home.md" },
+          { "Recettes" = "projects/homelab/applications/household/recipes.md" },
+          { "Inventaire" = "projects/homelab/applications/household/inventory.md" },
+          { "Notes" = "projects/homelab/applications/household/notes.md" },
+          { "Journal" = "projects/homelab/applications/household/journal.md" },
+          { "Résolutions" = "projects/homelab/applications/household/resolutions.md" },
+          { "Cadeaux" = "projects/homelab/applications/household/gifts.md" },
+          { "Crochetage" = "projects/homelab/applications/household/lockpicking.md" },
+          { "Entraînement" = "projects/homelab/applications/household/workout.md" },
+          { "Compagnie du chat" = "projects/homelab/applications/household/cat.md" },
+          { "Liste de rêves" = "projects/homelab/applications/household/bucketlist.md" },
+          { "Carte de voyages" = "projects/homelab/applications/household/map.md" },
+          { "One Chicago" = "projects/homelab/applications/household/one-chicago.md" },
+          { "Films" = "projects/homelab/applications/household/movies.md" },
+          { "Séries" = "projects/homelab/applications/household/series.md" },
+          { "Balados" = "projects/homelab/applications/household/podcasts.md" },
+          { "Planificateur de voyages" = "projects/homelab/applications/household/travel.md" },
+          { "Jeux" = "projects/homelab/applications/household/games.md" },
+          { "Écriture" = "projects/homelab/applications/household/writing.md" },
+        ] },
+        { "Plateforme" = [
+          { "K3s" = "projects/homelab/applications/platform/k3s.md" },
+          { "Argo CD" = "projects/homelab/applications/platform/argo-cd.md" },
+          { "Argo Workflows & Events" = "projects/homelab/applications/platform/argo-workflows.md" },
+          { "Cilium" = "projects/homelab/applications/platform/cilium.md" },
+          { "Traefik" = "projects/homelab/applications/platform/traefik.md" },
+          { "cert-manager" = "projects/homelab/applications/platform/cert-manager.md" },
+          { "Mandataires nginx mTLS" = "projects/homelab/applications/platform/nginx-mtls-proxies.md" },
+          { "Contrôle d'administration" = "projects/homelab/applications/platform/admin-gate.md" },
+          { "Sealed Secrets" = "projects/homelab/applications/platform/sealed-secrets.md" },
+          { "VictoriaMetrics" = "projects/homelab/applications/platform/victoriametrics.md" },
+          { "VictoriaLogs" = "projects/homelab/applications/platform/victorialogs.md" },
+          { "VictoriaTraces" = "projects/homelab/applications/platform/victoriatraces.md" },
+          { "Exportateurs" = "projects/homelab/applications/platform/exporters.md" },
+          { "Alertmanager" = "projects/homelab/applications/platform/alertmanager.md" },
+          { "Grafana" = "projects/homelab/applications/platform/grafana.md" },
+          { "Trivy Operator" = "projects/homelab/applications/platform/trivy-operator.md" },
+          { "Falco" = "projects/homelab/applications/platform/falco.md" },
+          { "Tetragon" = "projects/homelab/applications/platform/tetragon.md" },
+          { "restic" = "projects/homelab/applications/platform/restic.md" },
+          { "Tailscale" = "projects/homelab/applications/platform/tailscale.md" },
+        ] },
+        { "Raspberry Pi" = [
+          { "Pi-hole" = "projects/homelab/applications/raspberry-pi/pi-hole.md" },
+          { "Unbound" = "projects/homelab/applications/raspberry-pi/unbound.md" },
+          { "WireGuard" = "projects/homelab/applications/raspberry-pi/wireguard.md" },
+          { "ntfy" = "projects/homelab/applications/raspberry-pi/ntfy.md" },
+          { "Exportateurs du Pi" = "projects/homelab/applications/raspberry-pi/exporters.md" },
+        ] },
+      ] },
+    ] },
+    { "IA" = [
+      "projects/ai/index.md",
+      { "Infolettre IA" = "projects/ai/newsletter.md" },
+      { "Invest Tools" = "projects/ai/invest-tools.md" },
+      { "Company Scout" = "projects/ai/company-scout.md" },
+    ] },
+    { "Archives" = [
+      "projects/archive/index.md",
+      { "Sites web" = "projects/archive/websites.md" },
+      { "DevOps" = [
+        "projects/archive/devops/index.md",
+        { "Docker" = "projects/archive/devops/docker.md" },
+        { "Helm" = "projects/archive/devops/helm.md" },
+        { "Firefox" = "projects/archive/devops/firefox.md" },
+        { "VSCode" = "projects/archive/devops/vscode.md" },
+        { "Scripts" = "projects/archive/devops/scripts.md" },
+      ] },
+      { "Android" = "projects/archive/android.md" },
+    ] },
+  ] },
+]
+
+[project.theme]
+language = "fr"
+custom_dir = "overrides"
+logo = "assets/images/logo.png"
+favicon = "assets/images/favicon.png"
+features = [
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Passer en mode clair"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "teal"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Passer en mode sombre"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/alexiscarbillet"
+name = "GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/alexis-carbillet/"
+name = "LinkedIn"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/terminal"
+link = "https://killercoda.com/alexis-carbillet"
+name = "Killercoda"
+
+[[project.extra.alternate]]
+name = "English"
+link = "/"
+lang = "en"
+
+[[project.extra.alternate]]
+name = "Français"
+link = "/fr/"
+lang = "fr"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/envelope"
+link = "mailto:contact@alexis-carbillet.com"
+name = "contact@alexis-carbillet.com"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true

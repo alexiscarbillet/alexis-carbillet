@@ -17,7 +17,7 @@ Backups of every app volume, kept locally and off-site.
 
 ## Deployed resources
 
-Namespace `backups`, as of December 2026.
+Namespace `backups`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

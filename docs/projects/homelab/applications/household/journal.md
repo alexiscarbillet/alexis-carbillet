@@ -21,7 +21,7 @@ A private monthly and yearly journal, one per person.
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

@@ -17,7 +17,7 @@ Scans every running image for vulnerabilities, misconfigurations and secrets.
 
 ## Deployed resources
 
-Namespace `security`, as of December 2026.
+Namespace `security`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

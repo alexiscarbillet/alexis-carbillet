@@ -21,7 +21,7 @@ The page our browsers and phones open first: a tile for each household app, with
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

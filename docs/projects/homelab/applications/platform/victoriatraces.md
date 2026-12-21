@@ -16,7 +16,7 @@ OpenTelemetry traces from every household app.
 
 ## Deployed resources
 
-Namespace `observability`, as of December 2026.
+Namespace `observability`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

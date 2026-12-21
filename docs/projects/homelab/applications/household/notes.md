@@ -19,7 +19,7 @@ Shared sticky-style notes for the household.
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

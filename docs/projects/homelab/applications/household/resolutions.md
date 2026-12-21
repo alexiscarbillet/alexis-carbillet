@@ -21,7 +21,7 @@ New Year resolutions that do not stop at the first week of January. Each of us w
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

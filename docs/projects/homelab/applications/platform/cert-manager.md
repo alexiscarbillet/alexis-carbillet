@@ -16,7 +16,7 @@ Issues the lab's TLS certificates from an internal CA.
 
 ## Deployed resources
 
-Namespace `networking`, as of December 2026.
+Namespace `networking`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

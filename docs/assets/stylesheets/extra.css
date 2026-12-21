@@ -61,3 +61,58 @@
 .diagram .d-frame-label { text-transform: none; letter-spacing: 0; }
 .diagram .d-arrow { stroke: var(--md-default-fg-color--light); stroke-width: 1.6; }
 .diagram .d-headfill { fill: var(--md-default-fg-color--light); }
+
+/* Contact form */
+.contact-form {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 40rem;
+  margin: 1rem 0;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 1px;
+}
+
+.contact-form button {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.contact-optional,
+.contact-note {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 600px) {
+  .contact-row {
+    grid-template-columns: 1fr;
+  }
+}

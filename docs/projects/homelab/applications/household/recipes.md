@@ -27,7 +27,7 @@ Our cookbook and drinks list, written for two people who like to try new cuisine
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

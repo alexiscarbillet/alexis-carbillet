@@ -17,7 +17,7 @@ The Kubernetes distribution: a single binary, one node for the control plane and
 
 ## Deployed resources
 
-Namespace `kube-system`, as of December 2026.
+Namespace `kube-system`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

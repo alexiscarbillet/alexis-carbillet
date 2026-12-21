@@ -18,7 +18,7 @@ Routes every alert to our phones and to the self-healing workflows.
 
 ## Deployed resources
 
-Namespace `observability`, as of December 2026.
+Namespace `observability`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

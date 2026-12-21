@@ -31,7 +31,7 @@ Every app already asks for a client certificate, but a certificate lives in the 
 
 ## Deployed resources
 
-Namespace `kube-system`, as of December 2026.
+Namespace `kube-system`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

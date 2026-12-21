@@ -24,7 +24,7 @@ Based on Koillection (MIT, license kept). Updates from upstream Koillection are 
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

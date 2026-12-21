@@ -24,7 +24,7 @@ A journal for lockpicking as a hobby: the locks opened and the proof, the practi
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

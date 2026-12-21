@@ -21,7 +21,7 @@ Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice share characters and
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

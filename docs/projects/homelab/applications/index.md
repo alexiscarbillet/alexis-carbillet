@@ -6,7 +6,7 @@ description: "Everything running in the homelab: household apps, the platform be
 # Applications
 
 
-Everything running on the cluster and on the Raspberry Pi, as of December 2026. Each page lists what is deployed (images, resource requests and limits, storage), its backups and its sources.
+Everything running on the cluster and on the Raspberry Pi. Each page lists what is deployed (images, resource requests and limits, storage), its backups and its sources.
 
 ## Household apps
 

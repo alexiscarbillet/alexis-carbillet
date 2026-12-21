@@ -19,9 +19,17 @@ Where are we going, what do we do each day, where do we sleep, and where is that
 - **Tickets:** PDF files and photos of up to 10 MB, attached to the trip, a stay or an activity. The server checks what each file really is and serves it with a strict content policy.
 - **No outside service:** the map is drawn from country outlines shipped with the app, and the place search runs on 34,000 cities kept on the server. A pasted Google Maps or OpenStreetMap link gives its coordinates.
 
+## Screenshots
+
+*Made-up demo data on a local copy of the app.*
+
+![A trip to Lisbon and Porto: the days with their stays, times, activities and costs](../../../../assets/images/screenshots/travel-days.png){ loading=lazy }
+
+![The same trip on the map: the route from Lisbon to Sintra and Porto, with distances](../../../../assets/images/screenshots/travel-map.png){ loading=lazy }
+
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

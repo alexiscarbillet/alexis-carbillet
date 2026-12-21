@@ -5,7 +5,7 @@ description: Interactive Killercoda training scenarios and podcasts on AI and cl
 
 # Teaching
 
-Interactive training scenarios and podcasts to learn cloud, Kubernetes, Linux and AI.
+Free material I made to learn Kubernetes, Linux, cloud and AI: browser labs you can break safely, and short podcast series.
 
 <div class="grid cards" markdown>
 
@@ -13,7 +13,7 @@ Interactive training scenarios and podcasts to learn cloud, Kubernetes, Linux an
 
     ---
 
-    Interactive training scenarios for certification prep.
+    23 hands-on labs that run in the browser: 11 for the CKA exam and 12 for Linux administration.
 
     [:octicons-arrow-right-24: Details](killercoda/index.md)
 
@@ -21,7 +21,7 @@ Interactive training scenarios and podcasts to learn cloud, Kubernetes, Linux an
 
     ---
 
-    Listen to my podcasts on AI and cloud computing.
+    Two Spotify series, 18 episodes: AI explained for everyone, and how the hyperscalers compare.
 
     [:octicons-arrow-right-24: Details](podcasts/index.md)
 

@@ -9,7 +9,8 @@ description: Fractional SRE, cloud platform, security and AI engineering for Can
 
 You raised your seed or Series A and the product works. Now the infrastructure has to hold: more customers, a first security questionnaire, an on-call rotation nobody wants, an AI feature to ship. A full-time principal engineer is not in the budget yet. I fill that gap with about **10 hours a week of hands-on senior work**, contracted through my Quebec corporation.
 
-[:fontawesome-brands-linkedin: Talk to me on LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
+[:fontawesome-solid-envelope: Write to me](contact.md){ .md-button .md-button--primary }
+[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button }
 [Read my resume :octicons-arrow-right-24:](resume.md){ .md-button }
 
 <div class="grid cards" markdown>
@@ -153,7 +154,7 @@ From my roles so far, all on my [resume](resume.md):
 
 ## How an engagement goes
 
-1. **A first conversation.** On LinkedIn, then a short video call: where you are, what hurts, what success looks like.
+1. **A first conversation.** By [email](contact.md) or on LinkedIn, then a short video call: where you are, what hurts, what success looks like.
 2. **A written proposal.** Scope, deliverables, schedule and price, before any work starts.
 3. **The work.** In your accounts and repositories, through pull requests your team can review, with a short written update every week.
 4. **Handover.** Documentation, runbooks and a session with your team, so nothing depends on me afterwards.
@@ -178,7 +179,8 @@ From my roles so far, all on my [resume](resume.md):
 
 !!! tip "Let's talk"
 
-    Tell me in a few lines where you are and what is getting in the way. I answer on LinkedIn.
+    Tell me in a few lines where you are and what is getting in the way, at [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com) or with the [contact form](contact.md).
 
-    [:fontawesome-brands-linkedin: Message me on LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
+    [:fontawesome-solid-envelope: Write to me](contact.md){ .md-button .md-button--primary }
+    [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button }
     [:fontawesome-brands-github: See my GitHub](https://github.com/alexiscarbillet){ .md-button }

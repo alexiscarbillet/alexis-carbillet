@@ -15,7 +15,8 @@ Today I am a Principal SRE at ARTM, on the orchestration platform and, before th
 
 Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 apps for our household, write [Killercoda scenarios](teaching/killercoda/index.md) to practise for the CKA, and take a few [consulting](consulting.md) engagements with Canadian startups.
 
-[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
+[:fontawesome-solid-envelope: Contact](contact.md){ .md-button .md-button--primary }
+[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
 [:fontawesome-solid-terminal: Killercoda](https://killercoda.com/alexis-carbillet){ .md-button }
 

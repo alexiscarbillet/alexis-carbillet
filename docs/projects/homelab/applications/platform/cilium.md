@@ -17,7 +17,7 @@ eBPF networking: pod network, kube-proxy replacement and network policies.
 
 ## Deployed resources
 
-Namespace `kube-system`, as of December 2026.
+Namespace `kube-system`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

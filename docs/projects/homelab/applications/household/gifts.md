@@ -22,7 +22,7 @@ Gift ideas written down as they come, all year, so that a birthday or Christmas 
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

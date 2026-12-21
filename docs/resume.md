@@ -5,10 +5,11 @@ description: Explore Alexis Carbillet's professional resume. Principal SRE & AI 
 
 # Resume
 
-Principal Site Reliability Engineer specializing in cloud infrastructure, AI-enabled automation, and enterprise observability. Proven track record designing secure, multi-cloud solutions and improving platform reliability with Terraform, Kubernetes, GitHub Actions, and custom tooling.
+Principal Site Reliability Engineer with more than ten years in cloud infrastructure, reliability and AI. Designs and runs multi-cloud platforms on GCP and Azure: infrastructure as code with OpenTofu, Kubernetes, observability, identity and security. Before that, ran OVHcloud's public cloud across more than 40 regions, and built AI products from edge facial recognition to speech recognition.
 
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
+[:fontawesome-solid-envelope: Contact](contact.md){ .md-button }
 [Consulting :octicons-arrow-right-24:](consulting.md){ .md-button }
 
 ## :fontawesome-solid-briefcase: Professional Experience
@@ -62,8 +63,7 @@ Principal Site Reliability Engineer specializing in cloud infrastructure, AI-ena
 
 - Engineered **ICEsecure**, a low-latency, edge-based multi-camera facial recognition system built with TensorFlow and deployed on GCP for access management.
 - Architected **ICEassist**, an AI-powered voice recognition system for public transit accessibility, deployed on iOS and Android.
-- Managed cross-functional development sprints and reported technical progress to executive stakeholders.
-- Led customer integrations and demos, presenting AI capabilities to non-technical leadership.
+- Led customer integrations and demos, and reported progress to executive stakeholders.
 
 #### Sysadmin
 
@@ -82,7 +82,7 @@ Principal Site Reliability Engineer specializing in cloud infrastructure, AI-ena
 | Orchestration | Kubernetes, Argo CD, KEDA, OpenStack |
 | CI/CD | GitHub Actions, Digger, Argo Workflows |
 | Observability | OpenTelemetry, Prometheus, Thanos, VictoriaMetrics, Grafana, OpenSearch, Sentry |
-| Security | IAM, Entra ID, mTLS, vulnerability triage |
+| Security | IAM, Entra ID, workload identity federation, Microsoft Sentinel and Defender, Google Security Command Center, step-ca, mTLS, AppSec triage |
 | Software | Python, Go, Bash, JavaScript, React, HTMX |
 | AI | LLMs, agents, speech and image recognition, predictive models |
 
@@ -132,24 +132,31 @@ Principal Site Reliability Engineer specializing in cloud infrastructure, AI-ena
 
 ## :fontawesome-solid-graduation-cap: Education & Degrees
 
-| Degree | Institution |
-| ------ | ----------- |
-| Master in AI & Data Science | [IMT Mines Alès](https://www.imt-mines-ales.fr/en) |
+| Degree | Institution | Year |
+| ------ | ----------- | ---- |
+| Master in AI & Data Science | [IMT Mines Alès](https://www.imt-mines-ales.fr/en) | 2020 |
+
+## :fontawesome-solid-language: Languages
+
+| Language | Level |
+| -------- | ----- |
+| French | Native |
+| English | Proficient |
+| Spanish | Intermediate |
+| Russian | Elementary |
+| Italian | Beginner |
 
 ## :fontawesome-solid-certificate: Certifications & Credentials
 
 | Certification | Issuer | Year |
 | ------------- | ------ | ---- |
-| [Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) | Google Cloud Platform | 2026 |
-| [Meta Android Developer](https://www.coursera.org/account/accomplishments/professional-cert/2QRFZWI6SKK8) | Meta | 2025 |
-| [Meta Front-End Developer](https://www.coursera.org/account/accomplishments/professional-cert/AKWNTQX58XTD) | Meta | 2025 |
-| [Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification) | Microsoft Azure | 2025 |
-| [Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) | Google Cloud Platform | 2025 |
-| [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/5ffbeedbd537410a9cd0f1e4ed1956bc) | Amazon Web Services | 2024 |
+| [Certified Kubernetes Administrator (CKA)](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) | Cloud Native Computing Foundation | 2024 |
 | [Google Cybersecurity Professional](https://www.coursera.org/account/accomplishments/professional-cert/4G8V8SJ8KL43) | Google | 2024 |
-| [Certified Kubernetes Administrator](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) | Cloud Native Computing Foundation | 2024 |
+| [Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) | Google Cloud | 2026 |
 | [Cryptography](https://www.coursera.org/account/accomplishments/verify/8WBQFLPL2ZAX) | Stanford University | 2020 |
+| Cloud foundations: [Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification), [AWS Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/5ffbeedbd537410a9cd0f1e4ed1956bc), [Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) | Microsoft, AWS, Google Cloud | 2024–2025 |
+| Development: [Meta Android Developer](https://www.coursera.org/account/accomplishments/professional-cert/2QRFZWI6SKK8), [Meta Front-End Developer](https://www.coursera.org/account/accomplishments/professional-cert/AKWNTQX58XTD) | Meta | 2025 |
 
 !!! tip "Interested in working together?"
 
-    Check out my [consulting services](consulting.md) or connect directly on [LinkedIn](https://www.linkedin.com/in/alexis-carbillet/).
+    Check out my [consulting services](consulting.md) or write to me at [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).

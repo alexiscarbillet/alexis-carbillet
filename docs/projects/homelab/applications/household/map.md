@@ -19,7 +19,7 @@ A travel atlas: a self-hosted 3D globe to mark countries and regions visited.
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

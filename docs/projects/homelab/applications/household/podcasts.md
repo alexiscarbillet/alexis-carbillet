@@ -21,7 +21,7 @@ Which podcasts do we follow, and what is new in them? This app keeps the episode
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

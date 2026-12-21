@@ -19,7 +19,7 @@ GitOps controller: everything in the cluster is declared in Git and synced by Ar
 
 ## Deployed resources
 
-Namespace `argocd`, as of December 2026.
+Namespace `argocd`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

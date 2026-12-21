@@ -16,7 +16,7 @@ eBPF security observability: process and file events with Kubernetes context.
 
 ## Deployed resources
 
-Namespace `security`, as of December 2026.
+Namespace `security`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

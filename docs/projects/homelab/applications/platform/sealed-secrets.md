@@ -16,7 +16,7 @@ Encrypted secrets that can live in Git.
 
 ## Deployed resources
 
-Namespace `argocd`, as of December 2026.
+Namespace `argocd`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

@@ -17,7 +17,7 @@ Every container log and Kubernetes event, searchable in one place.
 
 ## Deployed resources
 
-Namespace `observability`, as of December 2026.
+Namespace `observability`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

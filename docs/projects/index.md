@@ -5,7 +5,7 @@ description: Explore my projects. A Kubernetes homelab, AI tools and archived wo
 
 # Projects
 
-A showcase of my projects and contributions.
+What I build outside work: a Kubernetes homelab that runs 19 household apps, AI tools that run on a schedule, and older projects.
 
 <div class="grid cards" markdown>
 
@@ -21,7 +21,7 @@ A showcase of my projects and contributions.
 
     ---
 
-    Projects built with artificial intelligence: automated newsletters and investment tools.
+    Scheduled AI jobs with Google Gemini: a multi-topic newsletter, market reports and Company Scout, which ranks consulting leads.
 
     [:octicons-arrow-right-24: Details](ai/index.md)
 

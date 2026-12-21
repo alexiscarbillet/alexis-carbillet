@@ -17,7 +17,7 @@ Metrics storage and scraping, and the alert rules.
 
 ## Deployed resources
 
-Namespace `observability`, as of December 2026.
+Namespace `observability`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

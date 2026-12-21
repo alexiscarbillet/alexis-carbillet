@@ -18,7 +18,7 @@ The small services that turn the node, the cluster, the endpoints and the certif
 
 ## Deployed resources
 
-Namespace `observability`, as of December 2026.
+Namespace `observability`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

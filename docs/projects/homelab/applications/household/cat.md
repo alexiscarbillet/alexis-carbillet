@@ -23,7 +23,7 @@ When we leave the cat alone for the day, this app switches on the living room TV
 
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |

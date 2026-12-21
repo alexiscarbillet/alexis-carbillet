@@ -19,9 +19,17 @@ A strength and running log with equipment profiles for home and the gym.
 - **Exercise discovery:** search and filter by muscle and equipment, see what you have not tried yet, or let it pick one.
 - **Body map:** a front and back diagram of the muscles worked this week.
 
+## Screenshots
+
+*Made-up demo data on a local copy of the app.*
+
+![The exercise picker: typing "stepper" narrows the list to the three stepper exercises, with their muscles](../../../../assets/images/screenshots/workout-picker.png){ loading=lazy }
+
+![Workout history: a body map of the muscles worked this week, then each session with its sets, a run and stepper metrics](../../../../assets/images/screenshots/workout-history.png){ loading=lazy }
+
 ## Deployed resources
 
-Namespace `apps`, as of December 2026.
+Namespace `apps`.
 
 | Workload / container | Kind | Image | Requests | Limits |
 | --- | --- | --- | --- | --- |
