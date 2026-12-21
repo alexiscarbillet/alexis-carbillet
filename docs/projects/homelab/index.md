@@ -5,7 +5,7 @@ description: "A low-power single-node Kubernetes homelab, run entirely with Ansi
 
 # Homelab
 
-A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing and 15 custom apps for our household.
+A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps, with self-healing and 19 custom apps for our household.
 
 ## At a glance
 
@@ -14,7 +14,7 @@ A low-power single-node Kubernetes homelab, run entirely with Ansible and GitOps
 | Hardware | One Lenovo ThinkCentre M75q-1 Tiny (Ryzen 5 PRO, 16 GB, NVMe), about 35 W, and a Raspberry Pi Zero W |
 | Kubernetes | K3s v1.37.3, single node |
 | GitOps | Ansible for the host, Argo CD for everything in the cluster |
-| Apps | 16 household apps, certificate sign-in, no passwords |
+| Apps | 19 household apps, certificate sign-in, no passwords |
 | Admin tools | Certificate plus a password for the tools that can change the lab ([admin gate](applications/platform/admin-gate.md)) |
 | Remote access | Tailscale, with its own metrics, dashboard and alerts |
 | Observability | VictoriaMetrics, VictoriaLogs, VictoriaTraces, Grafana, 57 dashboards, 95 alert rules |

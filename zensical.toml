@@ -37,6 +37,7 @@ nav = [
       { "Applications" = [
         "projects/homelab/applications/index.md",
         { "Household" = [
+          { "Homepage" = "projects/homelab/applications/household/home.md" },
           { "Recipes" = "projects/homelab/applications/household/recipes.md" },
           { "Inventory" = "projects/homelab/applications/household/inventory.md" },
           { "Notes" = "projects/homelab/applications/household/notes.md" },
@@ -45,6 +46,7 @@ nav = [
           { "Gifts" = "projects/homelab/applications/household/gifts.md" },
           { "Lockpicking" = "projects/homelab/applications/household/lockpicking.md" },
           { "Workout" = "projects/homelab/applications/household/workout.md" },
+          { "Cat company" = "projects/homelab/applications/household/cat.md" },
           { "Bucket List" = "projects/homelab/applications/household/bucketlist.md" },
           { "Travel Map" = "projects/homelab/applications/household/map.md" },
           { "One Chicago" = "projects/homelab/applications/household/one-chicago.md" },

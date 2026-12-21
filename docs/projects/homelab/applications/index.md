@@ -14,6 +14,7 @@ Built for our home, one repository each.
 
 | App | What | Stack |
 | --- | --- | --- |
+| ![](../../../assets/app-icons/home.svg){ .app-icon } [Homepage](household/home.md) | The landing page: a tile for each app, and the cluster tools for admins. | Dashy, Vue.js |
 | ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | Our cookbook and drinks list: suggestions from a taste survey, recipes from what is in the fridge, a guide to ingredients, wine pairings and photos. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/inventory.svg){ .app-icon } [Inventory](household/inventory.md) | A catalog of everything we own, physical or virtual (goods, eBooks, video games), with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
 | ![](../../../assets/app-icons/notes.svg){ .app-icon } [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
@@ -22,6 +23,7 @@ Built for our home, one repository each.
 | ![](../../../assets/app-icons/gifts.svg){ .app-icon } [Gifts](household/gifts.md) | Gift ideas for two: each keeps a list, and neither sees the other's. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/lockpicking.svg){ .app-icon } [Lockpicking](household/lockpicking.md) | A lockpicking journal: locks opened with proof, training, tools, belts and a yearly goal. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/workout.svg){ .app-icon } [Workout](household/workout.md) | A strength and running log with equipment profiles for home and the gym. | Node.js 24, node:sqlite, OpenTelemetry |
+| ![](../../../assets/app-icons/cat.svg){ .app-icon } [Cat company](household/cat.md) | Company for the cat: the TV plays videos at a low volume while nobody is home. | Node.js 24, node:sqlite, Roku ECP |
 | ![](../../../assets/app-icons/bucketlist.svg){ .app-icon } [Bucket List](household/bucketlist.md) | A shared tracker for life goals, experiences and travel destinations. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/map.svg){ .app-icon } [Travel Map](household/map.md) | A travel atlas: a self-hosted 3D globe to mark countries and regions visited. | Node.js 24, three.js, globe.gl |
 | ![](../../../assets/app-icons/one-chicago.svg){ .app-icon } [One Chicago](household/one-chicago.md) | A chronological watch tracker for Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice, with a button to start watching on the TV. | Node.js 24, node:sqlite, TVMaze API |

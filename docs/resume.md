@@ -94,7 +94,7 @@ Principal Site Reliability Engineer specializing in cloud infrastructure, AI-ena
 
     ---
 
-    K3s run entirely with Ansible and Argo CD: 16 custom household apps, certificate (mTLS) sign-in, VictoriaMetrics observability, self-healing workflows and off-site backups.
+    K3s run entirely with Ansible and Argo CD: 19 custom household apps, certificate (mTLS) sign-in, VictoriaMetrics observability, self-healing workflows and off-site backups.
 
     [:octicons-arrow-right-24: Homelab](projects/homelab/index.md)
 
