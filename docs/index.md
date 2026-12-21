@@ -1,26 +1,22 @@
 ---
-description: Cloud & AI engineer with 10+ years of experience. Explore my projects, certifications, and digital toolkits for IT operations, security, and AI governance.
+description: Alexis Carbillet, Principal SRE in Montreal. Cloud platforms on GCP and Azure, Kubernetes, observability, security and AI engineering, with 10+ years of experience. Resume, consulting, homelab and teaching.
 hide:
   - navigation
   - toc
 ---
 
-# Hi, I'm Alexis Carbillet
+# Alexis Carbillet
 
-![Alexis Carbillet](assets/images/alexis_carbillet.png){ .profile-photo align=right width=220 }
+![Alexis Carbillet](assets/images/alexis_carbillet.jpg){ .profile-photo align=right width=220 height=218 }
 
-I'm a cloud & AI engineer with a passion for building scalable systems and delightful user experiences.
+**Principal Site Reliability Engineer in Montreal.** I build and run cloud platforms that stay up and stay secure: infrastructure as code on GCP and Azure, Kubernetes, observability, identity and access, and AI where it really helps.
 
-My professional resume is available [here](resume.md).
+Today I am a Principal SRE at ARTM, on the orchestration platform and, before that, on cloud security. Before ARTM, I spent four years on OVHcloud's public cloud, across more than 40 regions, and almost six years building AI products at Ice Gateway, from edge computer vision to speech recognition.
 
-I also offer advisory and consulting services in cloud architecture, SRE, and AI engineering. Learn more about my [consulting services](consulting.md).
+Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 apps for our household, write [Killercoda scenarios](teaching/killercoda/index.md) to practise for the CKA, and take a few [consulting](consulting.md) engagements with Canadian startups.
 
-For the curious ones, here is my [GitHub](https://github.com/alexiscarbillet) and my [LinkedIn](https://www.linkedin.com/in/alexis-carbillet/).
-
-I also wrote different scenarios to train people for the CKA certification as well as learn how to use Linux. Here is my [Killercoda](https://killercoda.com/alexis-carbillet).
-
+[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
-[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button }
 [:fontawesome-solid-terminal: Killercoda](https://killercoda.com/alexis-carbillet){ .md-button }
 
 <div class="grid cards" markdown>
@@ -29,7 +25,7 @@ I also wrote different scenarios to train people for the CKA certification as we
 
     ---
 
-    Professional experience, education and certifications.
+    Over ten years in SRE, cloud and AI engineering, a Master's in AI & Data Science, and nine certifications including the CKA.
 
     [:octicons-arrow-right-24: Resume](resume.md)
 
@@ -37,24 +33,40 @@ I also wrote different scenarios to train people for the CKA certification as we
 
     ---
 
-    Cloud infrastructure, SRE and AI engineering consulting.
+    Senior SRE, cloud, security and AI help for Canadian startups, a few hours a week.
 
     [:octicons-arrow-right-24: Consulting](consulting.md)
+
+-   :fontawesome-solid-server:{ .lg .middle } __Homelab__
+
+    ---
+
+    A single-node Kubernetes cluster run with Ansible and GitOps: certificate sign-in, metrics, logs and traces, self-healing and off-site backups.
+
+    [:octicons-arrow-right-24: Homelab](projects/homelab/index.md)
 
 -   :fontawesome-solid-chalkboard-user:{ .lg .middle } __Teaching__
 
     ---
 
-    Interactive training scenarios and podcasts to learn cloud, Kubernetes, Linux and AI.
+    Hands-on Killercoda scenarios for the CKA and Linux, and podcasts on AI and cloud computing.
 
     [:octicons-arrow-right-24: Teaching](teaching/index.md)
 
--   :fontawesome-solid-code:{ .lg .middle } __Projects__
+-   :fontawesome-solid-robot:{ .lg .middle } __AI projects__
 
     ---
 
-    Homelab, AI projects and archived work.
+    An automated AI newsletter, investment reports with Gemini, and a scout for consulting opportunities.
 
-    [:octicons-arrow-right-24: Projects](projects/index.md)
+    [:octicons-arrow-right-24: AI projects](projects/ai/index.md)
+
+-   :fontawesome-solid-box-archive:{ .lg .middle } __Archive__
+
+    ---
+
+    Earlier work: websites, DevOps tooling and Android apps.
+
+    [:octicons-arrow-right-24: Archive](projects/archive/index.md)
 
 </div>

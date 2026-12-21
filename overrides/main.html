@@ -44,5 +44,38 @@
       window.location.replace(target || "/");
     })();
   </script>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9364684337389377" crossorigin="anonymous"></script>
+  {#- Link previews (LinkedIn, Slack, messages) and the person behind the site, for search engines. -#}
+  {%- set preview_title = page.meta.title if page and page.meta and page.meta.title else (page.title if page and page.title else config.site_name) -%}
+  {%- set preview_description = page.meta.description if page and page.meta and page.meta.description else config.site_description -%}
+  {%- set preview_url = page.canonical_url if page and page.canonical_url else config.site_url -%}
+  {%- set is_home = preview_url == config.site_url -%}
+  <meta property="og:type" content="{{ 'profile' if is_home else 'website' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ config.site_name if is_home else preview_title ~ ' · ' ~ config.site_name }}">
+  <meta property="og:description" content="{{ preview_description }}">
+  <meta property="og:url" content="{{ preview_url }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/images/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alexis Carbillet, Principal SRE in Montreal">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- if is_home %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Alexis Carbillet",
+      "jobTitle": "Principal Site Reliability Engineer",
+      "url": "{{ config.site_url }}",
+      "image": "{{ config.site_url }}assets/images/alexis_carbillet.jpg",
+      "address": { "@type": "PostalAddress", "addressLocality": "Montreal", "addressRegion": "QC", "addressCountry": "CA" },
+      "knowsAbout": ["Site reliability engineering", "Cloud infrastructure", "Kubernetes", "Terraform", "Observability", "Cloud security", "AI engineering"],
+      "sameAs": [
+        "https://www.linkedin.com/in/alexis-carbillet/",
+        "https://github.com/alexiscarbillet",
+        "https://killercoda.com/alexis-carbillet"
+      ]
+    }
+  </script>
+  {%- endif %}
 {% endblock %}

@@ -1,7 +1,7 @@
 [project]
 site_name = "Alexis Carbillet"
 site_url = "https://alexis-carbillet.com/"
-site_description = "Cloud & AI engineer with 10+ years of experience. Resume, consulting services, training scenarios, podcasts and projects."
+site_description = "Alexis Carbillet, Principal SRE in Montreal: cloud platforms on GCP and Azure, Kubernetes, observability, security and AI engineering. Resume, consulting, homelab and teaching."
 site_author = "Alexis Carbillet"
 copyright = "Copyright &copy; Alexis Carbillet. All rights reserved."
 docs_dir = "docs"
