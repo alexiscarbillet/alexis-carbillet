@@ -28,6 +28,7 @@ Built for our home, one repository each.
 | ![](../../../assets/app-icons/movies.svg){ .app-icon } [Movies](household/movies.md) | Movies to watch and movies seen: what is in theatres and on streaming, our ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
 | ![](../../../assets/app-icons/series.svg){ .app-icon } [Series](household/series.md) | TV series: where each of us is, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
 | ![](../../../assets/app-icons/podcasts.svg){ .app-icon } [Podcasts](household/podcasts.md) | Podcasts: the episodes each of us has heard, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, Apple Podcasts, RSS |
+| ![](../../../assets/app-icons/travel.svg){ .app-icon } [Travel planner](household/travel.md) | Trips planned together: places on a map, a table for each day, stays, and tickets. | Node.js 24, node:sqlite, SVG maps |
 | ![](../../../assets/app-icons/games.svg){ .app-icon } [Games](household/games.md) | The household's games in one app, with one account for all of them. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/writing.svg){ .app-icon } [Writing](household/writing.md) | A private book of our writing, rendered by mdBook. | Node.js 24, mdBook, OpenTelemetry |
 

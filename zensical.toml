@@ -51,6 +51,7 @@ nav = [
           { "Movies" = "projects/homelab/applications/household/movies.md" },
           { "Series" = "projects/homelab/applications/household/series.md" },
           { "Podcasts" = "projects/homelab/applications/household/podcasts.md" },
+          { "Travel planner" = "projects/homelab/applications/household/travel.md" },
           { "Games" = "projects/homelab/applications/household/games.md" },
           { "Writing" = "projects/homelab/applications/household/writing.md" },
         ] },
