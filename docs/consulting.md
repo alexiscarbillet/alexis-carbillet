@@ -1,147 +1,184 @@
 ---
 title: Consulting
-description: Principal SRE, multi-cloud infrastructure and AI engineering consulting services by Alexis Carbillet. Connect on LinkedIn.
+description: Fractional SRE, cloud platform, security and AI engineering for Canadian startups and small companies. Hands-on senior help, about 10 hours a week, remote or in Montreal, in English or French.
 ---
 
-# Cloud Infrastructure, SRE & AI Engineering Consulting
+# Consulting
 
-:fontawesome-solid-certificate: **Available for select consulting & advisory projects**
+**Senior SRE, cloud, security and AI engineering for Canadian startups, a few hours a week.**
 
-Helping engineering teams and enterprises build resilient multi-cloud platforms, enterprise observability, robust cloud security, and agentic AI automation.
+You raised your seed or Series A and the product works. Now the infrastructure has to hold: more customers, a first security questionnaire, an on-call rotation nobody wants, an AI feature to ship. A full-time principal engineer is not in the budget yet. I fill that gap with about **10 hours a week of hands-on senior work**, contracted through my Quebec corporation.
 
-[:fontawesome-brands-linkedin: Contact me on LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
-[:fontawesome-brands-github: Explore my GitHub](https://github.com/alexiscarbillet){ .md-button }
-
-<div class="grid cards" markdown>
-
--   __10+ years__
-
-    Systems & software experience
-
--   :fontawesome-solid-server: __40+ regions__
-
-    Public cloud regions & 50 local zones managed
-
--   :fontawesome-solid-certificate: __9 certifications__
-
-    Cloud, Kubernetes (CKA), security & AI certified
-
--   :fontawesome-solid-graduation-cap: __Master's degree__
-
-    Master in AI & Data Science (IMT Mines Alès)
-
-</div>
-
-## Consulting Services & Capabilities
-
-Hands-on technical leadership and strategic engineering consulting tailored to your infrastructure and business objectives.
+[:fontawesome-brands-linkedin: Talk to me on LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
+[Read my resume :octicons-arrow-right-24:](resume.md){ .md-button }
 
 <div class="grid cards" markdown>
 
--   :fontawesome-solid-cloud:{ .lg .middle } __Multi-Cloud Architecture & Infrastructure as Code__
+-   :fontawesome-solid-user-gear: __Principal SRE today__
 
-    ---
+    Multi-cloud platform and security on GCP and Azure, in Montreal
 
-    *Scalable, repeatable, and cost-effective multi-cloud infrastructure.*
+-   :fontawesome-solid-server: __40+ cloud regions__
 
-    Architect, migrate, and modernize cloud infrastructure across Azure, GCP, AWS, and OVHcloud. Leveraging Terraform, Helm, and GitOps to build secure, declarative environments.
+    Public cloud run at OVHcloud, plus 50 local zones
 
-    - Multi-cloud landing zones & foundation architecture
-    - Production-ready Terraform & OpenStack / Kubernetes modules
-    - Migration strategies & zero-downtime cutovers
-    - Infrastructure cost auditing & resource optimization
+-   :fontawesome-solid-robot: __AI since 2017__
 
-    `Terraform` `Kubernetes` `AWS` `Azure` `GCP` `OVHcloud` `OpenStack`
+    From edge vision and speech products to LLM agents
 
--   :fontawesome-solid-chart-line:{ .lg .middle } __Site Reliability Engineering & Observability__
+-   :fontawesome-solid-certificate: __CKA, 9 certifications__
 
-    ---
-
-    *Enterprise telemetry, proactive self-healing, and high-availability operations.*
-
-    Design and deploy unified monitoring platforms covering distributed metrics, traces, and logs. Establish SLO/SLI governance, incident response crisis playbooks, and automated remediation.
-
-    - Full-stack observability platforms (Prometheus, Thanos, Grafana, OpenSearch)
-    - Error tracking & application profiling (Sentry, Pyrra, Percona)
-    - Production crisis management & incident response playbooks
-    - Self-healing infrastructure triggers & automated chaos testing
-
-    `Prometheus` `Thanos` `Grafana` `OpenSearch` `Sentry` `Pyrra` `SLO / SLIs`
-
--   :fontawesome-solid-shield-halved:{ .lg .middle } __Enterprise Cloud Security & IAM Governance__
-
-    ---
-
-    *Zero-trust architecture, identity federation, and automated threat detection.*
-
-    Implement cross-environment identity and access management with strict least-privilege enforcement, unified security monitoring, and automated vulnerability triage.
-
-    - Cross-cloud IAM & Workforce Identity Federation (Entra ID + GCP IAM)
-    - Unified SIEM & security monitoring (Azure Sentinel, SCC, Defender)
-    - Agentic AppSec vulnerability triage and auto-remediation workflows
-    - Zero-trust compliance, audit readiness & secret management
-
-    `Entra ID` `GCP IAM` `Azure Sentinel` `Defender` `SCC` `AppSec` `Zero Trust`
-
--   :fontawesome-solid-robot:{ .lg .middle } __Agentic AI & Machine Learning Engineering__
-
-    ---
-
-    *Generative AI solutions, LLM orchestration, and predictive intelligence.*
-
-    Harness modern AI/ML to solve real business bottlenecks: from intelligent agentic workflows and LLM document assistants to edge computer vision and predictive capacity forecasting.
-
-    - Custom agentic orchestrators & LLM workflow automation (Gemini, Claude, GPT)
-    - Predictive AI models for infrastructure capacity and anomaly forecasting
-    - Edge AI systems (audio/speech processing, low-latency computer vision)
-    - Data science pipelines, financial analytics & market intelligence tools
-
-    `GenAI` `LLMs` `Gemini AI` `Predictive ML` `Edge AI` `Python` `Data Science`
-
--   :fontawesome-solid-gears:{ .lg .middle } __DevOps Automation & Custom Platform Tooling__
-
-    ---
-
-    *Eliminating operational toil with tailored utilities and serverless pipelines.*
-
-    Build custom internal developer platforms (IDP), automated CI/CD pipelines, and bespoke operational tooling using modern languages and serverless runtimes.
-
-    - Enterprise GitHub Actions workflows & automated release pipelines
-    - Custom internal APIs & developer tooling (Python, Go, HTMX, Bash)
-    - Containerization (Docker multi-stage) & Helm packaging
-    - Serverless event-driven automation & cron pipelines
-
-    `GitHub Actions` `Python` `Go` `HTMX` `Bash` `Docker` `Helm`
-
--   :fontawesome-solid-magnifying-glass:{ .lg .middle } __Technical Audits, Architecture Reviews & Mentorship__
-
-    ---
-
-    *Independent assessments and actionable roadmaps for engineering leadership.*
-
-    Deep-dive technical reviews of existing cloud architectures, reliability bottlenecks, security postures, and engineering workflows with clear executive and engineering roadmaps.
-
-    - Comprehensive infrastructure resilience & scalability audits
-    - Reliability gap analysis & disaster recovery readiness
-    - Technical mentorship & SRE / Kubernetes hands-on upskilling
-    - Fractional SRE / technical advisory for leadership
-
-    `Architecture Review` `Reliability Audit` `Mentorship` `Disaster Recovery` `Tech Advisory`
+    And a Master's in AI & Data Science (IMT Mines Alès)
 
 </div>
 
-## How We Work Together
+## Is it a good fit?
 
-A structured, transparent consulting approach designed to deliver rapid and measurable technical value.
+<div class="grid" markdown>
 
-1. **Discovery & Scope.** Initial discussion on LinkedIn or video call to assess your technical challenges, architecture state, timeline, and strategic goals.
-2. **Technical Strategy.** A tailored proposal, architectural roadmap, deliverables, and milestones with clear success criteria.
-3. **Execution & Delivery.** Direct hands-on engineering, code delivery (Terraform, CI/CD, Python/Go), infrastructure rollout, and transparent status updates.
-4. **Verification & Knowledge Transfer.** Validation against observability metrics, thorough documentation, and knowledge transfer sessions for your internal team.
+!!! success "A good fit"
 
-!!! success "Ready to discuss your project?"
+    - A Canadian startup, seed to Series B, or a small company
+    - No dedicated SRE, platform or security engineer yet, or one who needs a senior second opinion
+    - You want someone who writes the code and opens the pull requests, not only a slide deck
+    - A defined problem, or a steady few hours a week
 
-    Whether you need a full infrastructure overhaul, an AI-powered automation solution, or a fractional SRE advisor, let's connect on LinkedIn to discuss how I can help.
+!!! failure "Not a fit"
 
-    [:fontawesome-brands-linkedin: Connect on LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
-    [:fontawesome-brands-github: View GitHub profile](https://github.com/alexiscarbillet){ .md-button }
+    - A full-time role or an employment contract: I work B2B only
+    - More than about 10 hours a week, or 24/7 on-call duty
+
+</div>
+
+## What I can help with
+
+<div class="grid cards" markdown>
+
+-   :fontawesome-solid-cloud:{ .lg .middle } __A cloud platform you can trust__
+
+    ---
+
+    *"Our infrastructure was clicked together in a console, and only one person knows how."*
+
+    I move it to code that anyone on the team can read, review and rebuild: Terraform or OpenTofu modules, Kubernetes, CI/CD and GitOps, with separate environments and least-privilege access from day one.
+
+    - Landing zones on GCP, Azure or AWS
+    - Kubernetes (GKE, AKS, EKS, K3s) with Argo CD and Helm
+    - GitHub Actions pipelines: tests, releases, plan and apply
+    - A cost review: what you pay for and do not use
+
+    `Terraform` `OpenTofu` `Kubernetes` `GCP` `Azure` `AWS` `OVHcloud` `OpenStack` `GitHub Actions` `Argo CD`
+
+-   :fontawesome-solid-chart-line:{ .lg .middle } __Reliability and observability__
+
+    ---
+
+    *"We learn about outages from our customers."*
+
+    I set up the metrics, logs and traces that show what is wrong before users do, alerts that are worth waking up for, and a calm way to handle incidents and learn from them.
+
+    - OpenTelemetry, Prometheus or VictoriaMetrics, Grafana, Sentry
+    - SLOs and alerts tied to what users feel
+    - Incident process, runbooks and blameless postmortems
+    - Backups that are restored and tested, and self-healing for known failures
+
+    `SRE` `Observability` `OpenTelemetry` `Prometheus` `Thanos` `Grafana` `SLO / SLI` `Incident response`
+
+-   :fontawesome-solid-shield-halved:{ .lg .middle } __Security and access__
+
+    ---
+
+    *"A big customer just sent us a security questionnaire."*
+
+    I put in place the basics that customers and auditors ask about, and the evidence to show them: who can access what, how secrets are kept, and how threats and vulnerabilities are found and fixed.
+
+    - Single sign-on and least-privilege IAM (Entra ID, Google Cloud IAM, identity federation)
+    - Secrets management, and vulnerability scanning in CI
+    - Security logging and threat detection (Microsoft Sentinel, Defender, Google SCC)
+    - Agentic vulnerability triage that turns findings into fixes
+
+    `Cloud security` `IAM` `Entra ID` `Zero trust` `Sentinel` `AppSec` `DevSecOps`
+
+-   :fontawesome-solid-robot:{ .lg .middle } __AI that runs in production__
+
+    ---
+
+    *"We want AI in the product, but the demo is not a product."*
+
+    I build LLM workflows and agents with the engineering around them: evaluation, cost limits, logging, and infrastructure that scales; or predictive models where an LLM is the wrong tool.
+
+    - Agents and LLM workflows (Gemini, Claude, GPT) with evaluation and guardrails
+    - Document assistants and internal tools on your own data
+    - Forecasting and anomaly detection (capacity, failures, finance)
+    - Speech and image recognition, also on edge devices
+
+    `AI engineering` `LLMs` `Agents` `Machine learning` `Python` `Go` `Edge AI`
+
+</div>
+
+## Ways to work together
+
+<div class="grid cards" markdown>
+
+-   :fontawesome-solid-magnifying-glass:{ .lg .middle } __Review__
+
+    ---
+
+    A fixed scope, agreed upfront. With read-only access, I review your architecture, reliability, security or AI setup and hand over a written report: what to fix first, why, and a plan for the next 90 days.
+
+-   :fontawesome-solid-hammer:{ .lg .middle } __Project__
+
+    ---
+
+    One defined result: infrastructure moved to Terraform, an observability stack, SSO and least-privilege access, an AI agent in production. It ends with documentation and a handover to your team.
+
+-   :fontawesome-solid-user-clock:{ .lg .middle } __Fractional SRE__
+
+    ---
+
+    A few hours every week, month to month: pull request reviews, platform work, on-call and incident coaching, and a senior voice in architecture decisions while you grow the team.
+
+</div>
+
+## Selected work
+
+From my roles so far, all on my [resume](resume.md):
+
+- **Infrastructure as reusable modules.** A monorepo of independent, versioned OpenTofu modules for GCP and Azure, tested with `tofu test`, released automatically from Conventional Commits and published as OCI artifacts. Product teams in a dozen-plus domains build on it.
+- **Cross-cloud identity.** One IAM platform across Azure and GCP with Entra ID and Workforce Identity Federation: least privilege by default, production changes only through just-in-time elevation.
+- **Observability at scale.** A Prometheus, Thanos, Grafana, OpenSearch and Sentry platform for a public cloud in more than 40 regions, with self-healing triggers for common faults, and command of high-severity incident calls.
+- **Agentic security.** An AppSec orchestrator that triages vulnerabilities and drives them to resolution.
+- **AI products.** An edge facial recognition system for access control, and a voice assistant for public transit accessibility on iOS and Android.
+- **In the open.** [My homelab](projects/homelab/index.md) runs everything I recommend at small scale: Kubernetes managed with Ansible and GitOps, certificate sign-in, metrics, logs and traces, self-healing workflows, and tested off-site backups. It is documented on this site.
+
+## How an engagement goes
+
+1. **A first conversation.** On LinkedIn, then a short video call: where you are, what hurts, what success looks like.
+2. **A written proposal.** Scope, deliverables, schedule and price, before any work starts.
+3. **The work.** In your accounts and repositories, through pull requests your team can review, with a short written update every week.
+4. **Handover.** Documentation, runbooks and a session with your team, so nothing depends on me afterwards.
+
+## Practical details
+
+??? question "How much time can you give?"
+
+    About 10 hours a week, alongside my full-time role. I only commit to what fits in that time, and say so upfront when a project needs more.
+
+??? question "Remote or on site? In which language?"
+
+    Remote, or on site in Montreal. In English or French.
+
+??? question "How is it contracted?"
+
+    A B2B contract with my Quebec corporation, invoiced, never employment.
+
+??? question "How do you handle access and confidentiality?"
+
+    I work in your accounts, with the least access the work needs, removed at the end.
+
+!!! tip "Let's talk"
+
+    Tell me in a few lines where you are and what is getting in the way. I answer on LinkedIn.
+
+    [:fontawesome-brands-linkedin: Message me on LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
+    [:fontawesome-brands-github: See my GitHub](https://github.com/alexiscarbillet){ .md-button }
