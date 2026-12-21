@@ -1,23 +1,23 @@
 ---
 title: "Inventory"
-description: "A catalog of our physical belongings, with photos and purchase receipts."
+description: "A catalog of everything we own, physical or virtual, with photos and purchase receipts."
 ---
 
 # Inventory
 
 ![Inventory icon](../../../../assets/app-icons/inventory.svg){ .platform-logo }
 
-A catalog of our physical belongings: what we own, with photos and the receipts that go with it. It shares its code with the [Library](library.md), with a separate database and storage.
+A catalog of everything we own, physical or virtual: household goods, eBooks and video games, with photos and the receipts that go with them. It took in the former Library app in December 2026: two copies of the same code became one, and a one-time job moved the library's database and images into it.
 
 **Stack:** `Koillection` `Symfony` `FrankenPHP` `PostgreSQL 18`
 
 ## Notes
 
-Based on Koillection (MIT, license kept), from the same fork as the Library. Updates from upstream Koillection are merged into both apps together.
+Based on Koillection (MIT, license kept). Updates from upstream Koillection are merged into the fork.
 
 ## Key features
 
-- **Collections:** items with photos, a description and custom metadata, categories and tags.
+- **Collections:** items with photos, a description and custom metadata, categories and tags; household goods next to eBooks and console games (DS, GBA, GameCube, Switch, PSP, Wii), and collections can nest.
 - **Receipts:** purchase receipts stored next to their item, on their own volume, and visible only to the administrator.
 - **Roles from the certificate:** the administrator edits; other members of the household can read the catalog.
 - **Database dumps:** a CronJob dumps the database before each backup, and a self-healing workflow reruns it if one goes missing.

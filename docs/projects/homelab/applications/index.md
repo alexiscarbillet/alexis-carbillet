@@ -15,8 +15,7 @@ Built for our home, one repository each.
 | App | What | Stack |
 | --- | --- | --- |
 | ![](../../../assets/app-icons/recipes.svg){ .app-icon } [Recipes](household/recipes.md) | Our cookbook and drinks list: suggestions from a taste survey, recipes from what is in the fridge, a guide to ingredients, wine pairings and photos. | Node.js 24, node:sqlite, OpenTelemetry |
-| ![](../../../assets/app-icons/library.svg){ .app-icon } [Library](household/library.md) | A catalog for our digital media: eBooks and video games, with images, metadata, categories and tags. | Koillection, Symfony, FrankenPHP |
-| ![](../../../assets/app-icons/inventory.svg){ .app-icon } [Inventory](household/inventory.md) | A catalog of our physical belongings, with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
+| ![](../../../assets/app-icons/inventory.svg){ .app-icon } [Inventory](household/inventory.md) | A catalog of everything we own, physical or virtual (goods, eBooks, video games), with photos and purchase receipts. | Koillection, Symfony, FrankenPHP |
 | ![](../../../assets/app-icons/notes.svg){ .app-icon } [Notes](household/notes.md) | Shared sticky-style notes for the household. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/journal.svg){ .app-icon } [Journal](household/journal.md) | A private monthly and yearly journal, one per person. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/resolutions.svg){ .app-icon } [Resolutions](household/resolutions.md) | New Year resolutions for two: our own, the other's, and how far we are. | Node.js 24, node:sqlite, OpenTelemetry |
@@ -28,12 +27,13 @@ Built for our home, one repository each.
 | ![](../../../assets/app-icons/one-chicago.svg){ .app-icon } [One Chicago](household/one-chicago.md) | A chronological watch tracker for Chicago Fire, Chicago P.D., Chicago Med and Chicago Justice, with a button to start watching on the TV. | Node.js 24, node:sqlite, TVMaze API |
 | ![](../../../assets/app-icons/movies.svg){ .app-icon } [Movies](household/movies.md) | Movies to watch and movies seen: what is in theatres and on streaming, our ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
 | ![](../../../assets/app-icons/series.svg){ .app-icon } [Series](household/series.md) | TV series: where each of us is, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, TMDB API |
+| ![](../../../assets/app-icons/podcasts.svg){ .app-icon } [Podcasts](household/podcasts.md) | Podcasts: the episodes each of us has heard, new episodes, ratings, and suggestions. | Node.js 24, node:sqlite, Apple Podcasts, RSS |
 | ![](../../../assets/app-icons/games.svg){ .app-icon } [Games](household/games.md) | The household's games in one app, with one account for all of them. | Node.js 24, node:sqlite, OpenTelemetry |
 | ![](../../../assets/app-icons/writing.svg){ .app-icon } [Writing](household/writing.md) | A private book of our writing, rendered by mdBook. | Node.js 24, mdBook, OpenTelemetry |
 
 ## How every app is deployed
 
-- **Chart:** the shared `homelab-app` Helm chart in the GitOps repository (the library's database has its own).
+- **Chart:** the shared `homelab-app` Helm chart in the GitOps repository (the inventory's database has its own).
 - **Image:** built by GitHub Actions, scanned with Trivy, published to GHCR as `sha-<commit>`. Argo CD Image Updater rolls it out; an admission policy refuses any other tag.
 - **Sign-in:** Traefik verifies the client certificate and passes its identity to the app. No passwords, no login page.
 - **Network:** a CiliumNetworkPolicy only lets Traefik and the metrics scraper in.
