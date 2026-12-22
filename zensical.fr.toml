@@ -29,12 +29,6 @@ nav = [
       { "Infonuagique" = "teaching/podcasts/cloud.md" },
     ] },
   ] },
-  { "Articles" = [
-    "articles/index.md",
-    { "Des certificats plutôt que des mots de passe" = "articles/certificate-sign-in.md" },
-    { "Des alertes qui se réparent seules" = "articles/self-healing-alerts.md" },
-    { "Des sauvegardes testées" = "articles/tested-backups.md" },
-  ] },
   { "Projets" = [
     "projects/index.md",
     { "Laboratoire maison" = [
