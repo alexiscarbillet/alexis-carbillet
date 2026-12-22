@@ -27,12 +27,6 @@ nav = [
       { "Cloud Computing" = "teaching/podcasts/cloud.md" },
     ] },
   ] },
-  { "Articles" = [
-    "articles/index.md",
-    { "Certificates instead of passwords" = "articles/certificate-sign-in.md" },
-    { "Alerts that fix themselves" = "articles/self-healing-alerts.md" },
-    { "Tested backups" = "articles/tested-backups.md" },
-  ] },
   { "Projects" = [
     "projects/index.md",
     { "Homelab" = [
