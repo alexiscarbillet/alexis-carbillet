@@ -10,7 +10,6 @@ Ingénieur principal en fiabilité des sites (SRE) avec plus de dix ans d'expér
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
 [:fontawesome-solid-envelope: Contact](contact.md){ .md-button }
-[Services-conseils :octicons-arrow-right-24:](consulting.md){ .md-button }
 
 ## :fontawesome-solid-briefcase: Expérience professionnelle
 
@@ -157,6 +156,6 @@ Ingénieur principal en fiabilité des sites (SRE) avec plus de dix ans d'expér
 | Fondamentaux de l'infonuagique : [Azure Fundamentals](https://learn.microsoft.com/fr-ca/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification), [AWS Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/5ffbeedbd537410a9cd0f1e4ed1956bc), [Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) | Microsoft, AWS, Google Cloud | 2024–2025 |
 | Développement : [Meta Android Developer](https://www.coursera.org/account/accomplishments/professional-cert/2QRFZWI6SKK8), [Meta Front-End Developer](https://www.coursera.org/account/accomplishments/professional-cert/AKWNTQX58XTD) | Meta | 2025 |
 
-!!! tip "Envie de travailler ensemble?"
+!!! tip "Envie de me joindre?"
 
-    Consultez mes [services-conseils](consulting.md) ou écrivez-moi à [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).
+    Écrivez-moi à [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).

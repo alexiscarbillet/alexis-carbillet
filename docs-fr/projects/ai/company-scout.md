@@ -21,7 +21,7 @@ Un éclaireur IA hebdomadaire qui trouve des occasions de conseil à temps parti
 
     ---
 
-    La recherche lit mes pages [CV](../../resume.md) et [services-conseils](../../consulting.md) à chaque exécution : mettre ce site à jour met donc les recommandations à jour. Un petit fichier de préférences ajoute ce qu'un CV ne dit pas : les heures, les clients canadiens, les rôles et les exclusions.
+    La recherche lit ma page [CV](../../resume.md) à chaque exécution : mettre ce site à jour met donc les recommandations à jour. Un petit fichier de préférences ajoute ce qu'un CV ne dit pas : les heures, les clients canadiens, les rôles et les exclusions.
 
 -   :fontawesome-solid-magnifying-glass-dollar:{ .lg .middle } __Mandats publiés et pistes de financement__
 
@@ -59,7 +59,7 @@ Un éclaireur IA hebdomadaire qui trouve des occasions de conseil à temps parti
 
 ```text
 [Cron GitHub Actions (samedi matin, Montréal)]
-  ├── 1. Lire mes pages CV et services-conseils sur ce site
+  ├── 1. Lire mon CV sur ce site
   ├── 2. Lire les choix passés dans les billets GitHub (ouverts et fermés)
   ├── 3. Récupérer les mandats publiés (API et flux d'emploi) et les pistes (financement au Canada)
   ├── 4. Filtres par règles : déjà vu, âge, contrat ou temps partiel, Canada, rôle technique, conflit

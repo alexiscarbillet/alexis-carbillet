@@ -1,5 +1,5 @@
 ---
-description: "Alexis Carbillet, SRE principal à Montréal. Plateformes infonuagiques sur GCP et Azure, Kubernetes, observabilité, sécurité et ingénierie de l'IA, avec plus de 10 ans d'expérience. CV, services-conseils, laboratoire maison et formation."
+description: "Alexis Carbillet, SRE principal à Montréal. Plateformes infonuagiques sur GCP et Azure, Kubernetes, observabilité, sécurité et ingénierie de l'IA, avec plus de 10 ans d'expérience. CV, laboratoire maison et formation."
 hide:
   - navigation
   - toc
@@ -13,7 +13,7 @@ hide:
 
 Aujourd'hui, je suis SRE principal à l'ARTM, sur la plateforme d'orchestration et, avant cela, en sécurité infonuagique. Avant l'ARTM, j'ai passé quatre ans sur le nuage public d'OVHcloud, dans plus de 40 régions, et près de six ans à concevoir des produits d'IA chez Ice Gateway, de la vision par ordinateur embarquée à la reconnaissance vocale.
 
-En dehors du travail, j'exploite un [laboratoire Kubernetes maison](projects/homelab/index.md) avec 19 applications pour notre foyer, j'écris des [scénarios Killercoda](teaching/killercoda/index.md) pour se préparer au CKA, et j'accepte quelques [mandats de conseil](consulting.md) auprès de jeunes pousses canadiennes.
+En dehors du travail, j'exploite un [laboratoire Kubernetes maison](projects/homelab/index.md) avec 19 applications pour notre foyer et j'écris des [scénarios Killercoda](teaching/killercoda/index.md) pour se préparer au CKA.
 
 [:fontawesome-solid-envelope: Contact](contact.md){ .md-button .md-button--primary }
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button }
@@ -29,14 +29,6 @@ En dehors du travail, j'exploite un [laboratoire Kubernetes maison](projects/hom
     Plus de dix ans en SRE, infonuagique et ingénierie de l'IA, une maîtrise en IA et science des données, et neuf certifications dont le CKA.
 
     [:octicons-arrow-right-24: CV](resume.md)
-
--   :fontawesome-solid-handshake:{ .lg .middle } __Services-conseils__
-
-    ---
-
-    De l'aide senior en SRE, infonuagique, sécurité et IA pour les jeunes pousses canadiennes, quelques heures par semaine.
-
-    [:octicons-arrow-right-24: Services-conseils](consulting.md)
 
 -   :fontawesome-solid-server:{ .lg .middle } __Laboratoire maison__
 

@@ -10,7 +10,6 @@ Principal Site Reliability Engineer with more than ten years in cloud infrastruc
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
 [:fontawesome-solid-envelope: Contact](contact.md){ .md-button }
-[Consulting :octicons-arrow-right-24:](consulting.md){ .md-button }
 
 ## :fontawesome-solid-briefcase: Professional Experience
 
@@ -157,6 +156,6 @@ Principal Site Reliability Engineer with more than ten years in cloud infrastruc
 | Cloud foundations: [Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification), [AWS Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/5ffbeedbd537410a9cd0f1e4ed1956bc), [Cloud Digital Leader](https://cloud.google.com/learn/certification/cloud-digital-leader) | Microsoft, AWS, Google Cloud | 2024–2025 |
 | Development: [Meta Android Developer](https://www.coursera.org/account/accomplishments/professional-cert/2QRFZWI6SKK8), [Meta Front-End Developer](https://www.coursera.org/account/accomplishments/professional-cert/AKWNTQX58XTD) | Meta | 2025 |
 
-!!! tip "Interested in working together?"
+!!! tip "Want to get in touch?"
 
-    Check out my [consulting services](consulting.md) or write to me at [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).
+    Write to me at [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).

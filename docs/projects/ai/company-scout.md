@@ -21,7 +21,7 @@ A weekly AI scout that finds part-time consulting opportunities with Canadian st
 
     ---
 
-    The matching reads my [resume](../../resume.md) and [consulting](../../consulting.md) pages at every run, so updating this website updates the recommendations. A small preferences file adds what a resume does not say: hours, Canadian clients, roles and exclusions.
+    The matching reads my [resume](../../resume.md) page at every run, so updating this website updates the recommendations. A small preferences file adds what a resume does not say: hours, Canadian clients, roles and exclusions.
 
 -   :fontawesome-solid-magnifying-glass-dollar:{ .lg .middle } __Posted gigs and funding leads__
 
@@ -59,7 +59,7 @@ A weekly AI scout that finds part-time consulting opportunities with Canadian st
 
 ```text
 [GitHub Actions Cron (Saturday morning, Montreal)]
-  ├── 1. Read my resume and consulting pages from this website
+  ├── 1. Read my resume from this website
   ├── 2. Read past picks from GitHub issues (open and closed)
   ├── 3. Fetch posted gigs (job board APIs and feeds) and leads (Canadian funding news)
   ├── 4. Rule filters: seen, age, contract or part-time, Canada, tech role, conflict of interest
