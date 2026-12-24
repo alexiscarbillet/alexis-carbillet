@@ -11,7 +11,7 @@ Un éclaireur IA hebdomadaire qui trouve des occasions de conseil à temps parti
 
 ## Aperçu du projet
 
-**Company Scout** cherche un mandat d'appoint d'environ **10 heures par semaine** pour ma société de conseil, auprès de **jeunes pousses canadiennes**. Chaque samedi matin, un flux **GitHub Actions** planifié lit mon CV directement sur ce site, recueille les mandats publiés et l'actualité du financement des jeunes pousses canadiennes, les filtre avec des règles simples, et demande à **Google Gemini** de noter ce qui reste. Les **5 meilleures** deviennent des billets GitHub, chacun avec la raison pour laquelle l'occasion convient et un message prêt à envoyer. Fermer un billet avec une étiquette (postulé, en entrevue, pas intéressé) garantit qu'il ne revient jamais.
+**Company Scout** cherche un mandat d'appoint d'environ **10 heures par semaine**, auprès de **jeunes pousses canadiennes**. Chaque samedi matin, un flux **GitHub Actions** planifié lit mon CV directement sur ce site, recueille les mandats publiés et l'actualité du financement des jeunes pousses canadiennes, les filtre avec des règles simples, et demande à **Google Gemini** de noter ce qui reste. Les **5 meilleures** deviennent des billets GitHub, chacun avec la raison pour laquelle l'occasion convient et un message prêt à envoyer. Fermer un billet avec une étiquette (postulé, en entrevue, pas intéressé) garantit qu'il ne revient jamais.
 
 ## Fonctionnalités principales
 
@@ -21,7 +21,7 @@ Un éclaireur IA hebdomadaire qui trouve des occasions de conseil à temps parti
 
     ---
 
-    La recherche lit mes pages [CV](../../resume.md) et [services-conseils](../../consulting.md) à chaque exécution : mettre ce site à jour met donc les recommandations à jour. Un petit fichier de préférences ajoute ce qu'un CV ne dit pas : les heures, les clients canadiens, les rôles et les exclusions.
+    La recherche lit mon [CV](../../resume.md) à chaque exécution : mettre ce site à jour met donc les recommandations à jour. Un petit fichier de préférences ajoute ce qu'un CV ne dit pas : les heures, les clients canadiens, les rôles et les exclusions.
 
 -   :fontawesome-solid-magnifying-glass-dollar:{ .lg .middle } __Mandats publiés et pistes de financement__
 
@@ -59,7 +59,7 @@ Un éclaireur IA hebdomadaire qui trouve des occasions de conseil à temps parti
 
 ```text
 [Cron GitHub Actions (samedi matin, Montréal)]
-  ├── 1. Lire mes pages CV et services-conseils sur ce site
+  ├── 1. Lire mon CV sur ce site
   ├── 2. Lire les choix passés dans les billets GitHub (ouverts et fermés)
   ├── 3. Récupérer les mandats publiés (API et flux d'emploi) et les pistes (financement au Canada)
   ├── 4. Filtres par règles : déjà vu, âge, contrat ou temps partiel, Canada, rôle technique, conflit

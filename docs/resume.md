@@ -10,7 +10,6 @@ Principal Site Reliability Engineer with more than ten years in cloud infrastruc
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
 [:fontawesome-solid-envelope: Contact](contact.md){ .md-button }
-[Consulting :octicons-arrow-right-24:](consulting.md){ .md-button }
 
 ## :fontawesome-solid-briefcase: Professional Experience
 
@@ -159,4 +158,4 @@ Principal Site Reliability Engineer with more than ten years in cloud infrastruc
 
 !!! tip "Interested in working together?"
 
-    Check out my [consulting services](consulting.md) or write to me at [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).
+    Write to me at [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).

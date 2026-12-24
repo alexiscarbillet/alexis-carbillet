@@ -11,7 +11,7 @@ A weekly AI scout that finds part-time consulting opportunities with Canadian st
 
 ## Project overview
 
-**Company Scout** looks for a side engagement of about **10 hours a week** for my consulting company, aimed at **Canadian startups**. Every Saturday morning, a scheduled **GitHub Actions** workflow reads my resume straight from this website, collects published gigs and Canadian startup funding news, filters them with simple rules, and asks **Google Gemini** to score what remains. The **top 5** become GitHub issues, each with the reason it fits and a ready-to-use pitch. Closing an issue with a label (applied, interviewing, not interested) makes sure it never comes back.
+**Company Scout** looks for a side engagement of about **10 hours a week**, aimed at **Canadian startups**. Every Saturday morning, a scheduled **GitHub Actions** workflow reads my resume straight from this website, collects published gigs and Canadian startup funding news, filters them with simple rules, and asks **Google Gemini** to score what remains. The **top 5** become GitHub issues, each with the reason it fits and a ready-to-use pitch. Closing an issue with a label (applied, interviewing, not interested) makes sure it never comes back.
 
 ## Key features
 
@@ -21,7 +21,7 @@ A weekly AI scout that finds part-time consulting opportunities with Canadian st
 
     ---
 
-    The matching reads my [resume](../../resume.md) and [consulting](../../consulting.md) pages at every run, so updating this website updates the recommendations. A small preferences file adds what a resume does not say: hours, Canadian clients, roles and exclusions.
+    The matching reads my [resume](../../resume.md) at every run, so updating this website updates the recommendations. A small preferences file adds what a resume does not say: hours, Canadian clients, roles and exclusions.
 
 -   :fontawesome-solid-magnifying-glass-dollar:{ .lg .middle } __Posted gigs and funding leads__
 
@@ -59,7 +59,7 @@ A weekly AI scout that finds part-time consulting opportunities with Canadian st
 
 ```text
 [GitHub Actions Cron (Saturday morning, Montreal)]
-  ├── 1. Read my resume and consulting pages from this website
+  ├── 1. Read my resume from this website
   ├── 2. Read past picks from GitHub issues (open and closed)
   ├── 3. Fetch posted gigs (job board APIs and feeds) and leads (Canadian funding news)
   ├── 4. Rule filters: seen, age, contract or part-time, Canada, tech role, conflict of interest

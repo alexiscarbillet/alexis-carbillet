@@ -10,7 +10,6 @@ Ingénieur principal en fiabilité des sites (SRE) avec plus de dix ans d'expér
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button .md-button--primary }
 [:fontawesome-brands-github: GitHub](https://github.com/alexiscarbillet){ .md-button }
 [:fontawesome-solid-envelope: Contact](contact.md){ .md-button }
-[Services-conseils :octicons-arrow-right-24:](consulting.md){ .md-button }
 
 ## :fontawesome-solid-briefcase: Expérience professionnelle
 
@@ -159,4 +158,4 @@ Ingénieur principal en fiabilité des sites (SRE) avec plus de dix ans d'expér
 
 !!! tip "Envie de travailler ensemble?"
 
-    Consultez mes [services-conseils](consulting.md) ou écrivez-moi à [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).
+    Écrivez-moi à [contact@alexis-carbillet.com](mailto:contact@alexis-carbillet.com).

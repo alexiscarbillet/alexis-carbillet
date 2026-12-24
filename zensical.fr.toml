@@ -3,7 +3,7 @@
 [project]
 site_name = "Alexis Carbillet"
 site_url = "https://alexis-carbillet.com/fr/"
-site_description = "Alexis Carbillet, SRE principal à Montréal : plateformes infonuagiques sur GCP et Azure, Kubernetes, observabilité, sécurité et ingénierie de l'IA. CV, services-conseils, laboratoire maison et formation."
+site_description = "Alexis Carbillet, SRE principal à Montréal : plateformes infonuagiques sur GCP et Azure, Kubernetes, observabilité, sécurité et ingénierie de l'IA. CV, laboratoire maison et formation."
 site_author = "Alexis Carbillet"
 copyright = "Copyright &copy; Alexis Carbillet. Tous droits réservés."
 docs_dir = "docs-fr"
@@ -14,7 +14,6 @@ extra_javascript = ["assets/javascripts/contact.js", "assets/javascripts/languag
 nav = [
   { "Accueil" = "index.md" },
   { "CV" = "resume.md" },
-  { "Services-conseils" = "consulting.md" },
   { "Contact" = "contact.md" },
   { "Formation" = [
     "teaching/index.md",
