@@ -101,7 +101,7 @@ Principal Site Reliability Engineer with more than ten years in cloud infrastruc
 
     ---
 
-    AI-generated newsletters, investment reports and a weekly consulting-lead scout, built with Gemini.
+    AI-generated newsletters and investment reports, built with Gemini.
 
     [:octicons-arrow-right-24: AI projects](projects/ai/index.md)
 

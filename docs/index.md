@@ -50,7 +50,7 @@ Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 ap
 
     ---
 
-    An automated AI newsletter, investment reports with Gemini, and a scout for consulting opportunities.
+    An automated AI newsletter and investment reports with Gemini.
 
     [:octicons-arrow-right-24: AI projects](projects/ai/index.md)
 

@@ -1,11 +1,11 @@
 ---
 title: "IA"
-description: "Projets d'IA : une infolettre IA automatisée, des outils d'investissement propulsés par l'IA et un éclaireur d'occasions de conseil."
+description: "Projets d'IA : une infolettre IA automatisée et des outils d'investissement propulsés par l'IA."
 ---
 
 # Projets d'IA
 
-Des projets construits avec l'intelligence artificielle : des infolettres automatisées, des outils d'investissement et un éclaireur d'occasions.
+Des projets construits avec l'intelligence artificielle : des infolettres automatisées et des outils d'investissement.
 
 <div class="grid cards" markdown>
 
@@ -24,13 +24,5 @@ Des projets construits avec l'intelligence artificielle : des infolettres automa
     Des infolettres Nasdaq-100 et TSX chaque jour de semaine, avec des recommandations de Google Gemini, ainsi que des rapports sur les devises, les résultats et les dividendes.
 
     [:octicons-arrow-right-24: Détails](invest-tools.md)
-
--   :fontawesome-solid-magnifying-glass-dollar:{ .lg .middle } __Company Scout__
-
-    ---
-
-    Un éclaireur IA hebdomadaire qui classe, selon mon CV, les 5 meilleures occasions de conseil à temps partiel auprès de jeunes pousses canadiennes.
-
-    [:octicons-arrow-right-24: Détails](company-scout.md)
 
 </div>

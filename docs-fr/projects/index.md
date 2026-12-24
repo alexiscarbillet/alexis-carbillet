@@ -21,7 +21,7 @@ Ce que je construis en dehors du travail : un laboratoire Kubernetes maison qui 
 
     ---
 
-    Des tâches d'IA planifiées avec Google Gemini : une infolettre multisujet, des rapports de marché et Company Scout, qui classe des pistes de conseil.
+    Des tâches d'IA planifiées avec Google Gemini : une infolettre multisujet et des rapports de marché.
 
     [:octicons-arrow-right-24: Détails](ai/index.md)
 

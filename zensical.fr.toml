@@ -95,7 +95,6 @@ nav = [
       "projects/ai/index.md",
       { "Infolettre IA" = "projects/ai/newsletter.md" },
       { "Invest Tools" = "projects/ai/invest-tools.md" },
-      { "Company Scout" = "projects/ai/company-scout.md" },
     ] },
     { "Archives" = [
       "projects/archive/index.md",

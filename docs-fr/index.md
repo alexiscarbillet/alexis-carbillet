@@ -50,7 +50,7 @@ En dehors du travail, j'exploite un [laboratoire Kubernetes maison](projects/hom
 
     ---
 
-    Une infolettre IA automatisée, des rapports d'investissement avec Gemini, et un éclaireur d'occasions de conseil.
+    Une infolettre IA automatisée et des rapports d'investissement avec Gemini.
 
     [:octicons-arrow-right-24: Projets d'IA](projects/ai/index.md)
 
