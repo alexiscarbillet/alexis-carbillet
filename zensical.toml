@@ -1,7 +1,7 @@
 [project]
 site_name = "Alexis Carbillet"
 site_url = "https://alexis-carbillet.com/"
-site_description = "Alexis Carbillet, Principal SRE in Montreal: cloud platforms on GCP and Azure, Kubernetes, observability, security and AI engineering. Resume, consulting, homelab and teaching."
+site_description = "Alexis Carbillet, Principal SRE in Montreal: cloud platforms on GCP and Azure, Kubernetes, observability, security and AI engineering. Resume, homelab and teaching."
 site_author = "Alexis Carbillet"
 copyright = "Copyright &copy; Alexis Carbillet. All rights reserved."
 docs_dir = "docs"
@@ -12,7 +12,6 @@ extra_javascript = ["assets/javascripts/contact.js", "assets/javascripts/languag
 nav = [
   { "Home" = "index.md" },
   { "Resume" = "resume.md" },
-  { "Consulting" = "consulting.md" },
   { "Contact" = "contact.md" },
   { "Teaching" = [
     "teaching/index.md",
@@ -94,7 +93,6 @@ nav = [
       "projects/ai/index.md",
       { "AI Newsletter" = "projects/ai/newsletter.md" },
       { "Invest Tools" = "projects/ai/invest-tools.md" },
-      { "Company Scout" = "projects/ai/company-scout.md" },
     ] },
     { "Archive" = [
       "projects/archive/index.md",

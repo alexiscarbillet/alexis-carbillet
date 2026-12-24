@@ -21,7 +21,7 @@ What I build outside work: a Kubernetes homelab that runs 19 household apps, AI 
 
     ---
 
-    Scheduled AI jobs with Google Gemini: a multi-topic newsletter, market reports and Company Scout, which ranks consulting leads.
+    Scheduled AI jobs with Google Gemini: a multi-topic newsletter and market reports.
 
     [:octicons-arrow-right-24: Details](ai/index.md)
 

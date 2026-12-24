@@ -1,5 +1,5 @@
 ---
-description: Alexis Carbillet, Principal SRE in Montreal. Cloud platforms on GCP and Azure, Kubernetes, observability, security and AI engineering, with 10+ years of experience. Resume, consulting, homelab and teaching.
+description: Alexis Carbillet, Principal SRE in Montreal. Cloud platforms on GCP and Azure, Kubernetes, observability, security and AI engineering, with 10+ years of experience. Resume, homelab and teaching.
 hide:
   - navigation
   - toc
@@ -13,7 +13,7 @@ hide:
 
 Today I am a Principal SRE at ARTM, on the orchestration platform and, before that, on cloud security. Before ARTM, I spent four years on OVHcloud's public cloud, across more than 40 regions, and almost six years building AI products at Ice Gateway, from edge computer vision to speech recognition.
 
-Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 apps for our household, write [Killercoda scenarios](teaching/killercoda/index.md) to practise for the CKA, and take a few [consulting](consulting.md) engagements with Canadian startups.
+Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 apps for our household and write [Killercoda scenarios](teaching/killercoda/index.md) to practise for the CKA.
 
 [:fontawesome-solid-envelope: Contact](contact.md){ .md-button .md-button--primary }
 [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/alexis-carbillet/){ .md-button }
@@ -29,14 +29,6 @@ Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 ap
     Over ten years in SRE, cloud and AI engineering, a Master's in AI & Data Science, and nine certifications including the CKA.
 
     [:octicons-arrow-right-24: Resume](resume.md)
-
--   :fontawesome-solid-handshake:{ .lg .middle } __Consulting__
-
-    ---
-
-    Senior SRE, cloud, security and AI help for Canadian startups, a few hours a week.
-
-    [:octicons-arrow-right-24: Consulting](consulting.md)
 
 -   :fontawesome-solid-server:{ .lg .middle } __Homelab__
 
@@ -58,7 +50,7 @@ Outside work, I run a [Kubernetes homelab](projects/homelab/index.md) with 19 ap
 
     ---
 
-    An automated AI newsletter, investment reports with Gemini, and a scout for consulting opportunities.
+    An automated AI newsletter and investment reports with Gemini.
 
     [:octicons-arrow-right-24: AI projects](projects/ai/index.md)
 
