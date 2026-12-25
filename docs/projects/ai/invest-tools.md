@@ -7,8 +7,6 @@ description: Weekday Nasdaq-100 and TSX newsletters with Gemini AI recommendatio
 
 Weekday Nasdaq-100 and TSX newsletters with Gemini AI recommendations, plus Forex, earnings and dividend reports, powered by Yahoo Finance.
 
-[:fontawesome-brands-github: Open source](https://github.com/alexiscarbillet/invest-tools){ .md-button }
-
 `Python 3.11` `Google Gemini AI` `Yahoo Finance API` `GitHub Actions` `Jinja2 HTML` `Nasdaq-100` `S&P/TSX`
 
 ## Project overview
@@ -57,8 +55,6 @@ Weekday Nasdaq-100 and TSX newsletters with Gemini AI recommendations, plus Fore
   └── 6. Dispatch Encrypted SMTP Digest to Inbox (list also in the run summary)
 ```
 
-!!! success "Open source"
+!!! info "Private repository"
 
-    The code is public on GitHub. API keys and email settings stay in GitHub Actions secrets, never in the repository.
-
-    [:fontawesome-brands-github: View on GitHub](https://github.com/alexiscarbillet/invest-tools){ .md-button }
+    The code is in a private repository. API keys and email settings stay in GitHub Actions secrets, never in the repository.

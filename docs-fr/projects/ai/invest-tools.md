@@ -7,8 +7,6 @@ description: "Des infolettres Nasdaq-100 et TSX chaque jour de semaine avec les 
 
 Des infolettres Nasdaq-100 et TSX chaque jour de semaine avec les recommandations de Gemini, et des rapports sur les devises, les résultats et les dividendes, à partir de Yahoo Finance.
 
-[:fontawesome-brands-github: Code source ouvert](https://github.com/alexiscarbillet/invest-tools){ .md-button }
-
 `Python 3.11` `Google Gemini AI` `Yahoo Finance API` `GitHub Actions` `Jinja2 HTML` `Nasdaq-100` `S&P/TSX`
 
 ## Aperçu du projet
@@ -57,8 +55,6 @@ Des infolettres Nasdaq-100 et TSX chaque jour de semaine avec les recommandation
   └── 6. Envoyer le résumé par SMTP chiffré (la liste est aussi dans le résumé d'exécution)
 ```
 
-!!! success "Code source ouvert"
+!!! info "Dépôt privé"
 
-    Le code est public sur GitHub. Les clés d'API et les paramètres de courriel restent dans les secrets de GitHub Actions, jamais dans le dépôt.
-
-    [:fontawesome-brands-github: Voir sur GitHub](https://github.com/alexiscarbillet/invest-tools){ .md-button }
+    Le code se trouve dans un dépôt privé. Les clés d'API et les paramètres de courriel restent dans les secrets de GitHub Actions, jamais dans le dépôt.
