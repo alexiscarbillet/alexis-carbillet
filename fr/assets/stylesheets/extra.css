@@ -1,0 +1,118 @@
+/* Round profile photo on the home page */
+.profile-photo {
+  border-radius: 50%;
+  margin: 0 0 1rem 1.5rem;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset img.profile-photo {
+    float: none !important;
+    display: block;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+/* "Completed" marker on homelab pages */
+.status-done {
+  color: var(--md-accent-fg-color);
+}
+
+/* Spotify players */
+.spotify-embed {
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+/* Inline code used as technology tags */
+.md-typeset .grid.cards code,
+.md-typeset p > code {
+  white-space: nowrap;
+}
+
+/* Logo at the top of each homelab page: the technology for the platform, the homepage icon for the household apps */
+.md-typeset img.platform-logo {
+  float: right;
+  height: 4.5rem;
+  max-width: 12rem;
+  object-fit: contain;
+  margin: 0 0 1rem 1.5rem;
+}
+[data-md-color-scheme="slate"] .md-typeset img.platform-logo--mono {
+  filter: invert(1);
+}
+
+/* Household apps: the homepage icon next to each name in the applications table */
+.md-typeset img.app-icon {
+  height: 1.4rem;
+  vertical-align: middle;
+  margin-right: 0.4rem;
+}
+
+/* Diagrams drawn as inline SVG (Mermaid does not render with Zensical): theme colours, so they follow light and dark. */
+.md-typeset .diagram-figure { margin: 1.5em 0; overflow-x: auto; }
+.md-typeset svg.diagram { display: block; width: 100%; min-width: 640px; height: auto; font-family: var(--md-text-font-family, sans-serif); }
+.diagram .d-box { fill: var(--md-default-bg-color); stroke: var(--md-default-fg-color--lighter); stroke-width: 1.5; }
+.diagram .d-accent { fill: var(--md-accent-fg-color--transparent); stroke: var(--md-accent-fg-color); stroke-width: 2; }
+.diagram .d-frame { fill: var(--md-code-bg-color); stroke: var(--md-default-fg-color--lighter); stroke-dasharray: 6 5; }
+.diagram .d-title { fill: var(--md-default-fg-color); font-size: 14.5px; font-weight: 700; text-anchor: middle; }
+.diagram .d-sub { fill: var(--md-default-fg-color--light); font-size: 12px; text-anchor: middle; }
+.diagram .d-label { fill: var(--md-default-fg-color--light); font-size: 11.5px; text-anchor: middle; }
+.diagram .d-lane, .diagram .d-frame-label { fill: var(--md-default-fg-color--light); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.diagram .d-frame-label { text-transform: none; letter-spacing: 0; }
+.diagram .d-arrow { stroke: var(--md-default-fg-color--light); stroke-width: 1.6; }
+.diagram .d-headfill { fill: var(--md-default-fg-color--light); }
+
+/* Contact form */
+.contact-form {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 40rem;
+  margin: 1rem 0;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.3rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 1px;
+}
+
+.contact-form button {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.contact-optional,
+.contact-note {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 600px) {
+  .contact-row {
+    grid-template-columns: 1fr;
+  }
+}
